@@ -1,0 +1,890 @@
+<title>Spau Altafulla</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Spau, spa capilar y masajes en Altafulla (Tarragona). Spa capilar con KUBO, masajes terapéuticos y detox, masaje Kobido y rituales faciales y corporales. Reserva online.">
+<meta name="keywords" content="spa Altafulla, spa capilar Altafulla, head spa Tarragona, masajes Altafulla, masaje descontracturante Altafulla, spa Torredembarra, massatges Altafulla, tratamiento capilar Altafulla, masaje en pareja Altafulla, ritual en pareja Tarragona, spa en pareja Altafulla, spa privado Altafulla, alquilar spa grupo Tarragona, ritual egipcio Altafulla">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,100,1;1,9..144,300..800,100,1&family=Jost:wght@300;400;500&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DaySpa",
+  "name": "Spau · Spa capilar y masajes",
+  "description": "Spa capilar y masajes en Altafulla, Tarragona. Spa capilar con KUBO y barros, masajes terapéuticos y detox, masaje Kobido, rituales faciales y corporales.",
+  "image": "img/te-yukiro.webp",
+  "address": {"@type": "PostalAddress","streetAddress": "Carrer de l'Hostal 5","addressLocality": "Altafulla","addressRegion": "Tarragona","postalCode": "43893","addressCountry": "ES"},
+  "geo": {"@type": "GeoCoordinates","latitude": 41.1406401,"longitude": 1.3752177},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens": "09:00","closes": "21:00"}],
+  "priceRange": "40€ - 85€",
+  "areaServed": ["Altafulla","Torredembarra","Tamarit","Tarragona","La Pobla de Montornès"],
+  "aggregateRating": {"@type": "AggregateRating","ratingValue": "5.0","reviewCount": "10"},
+  "knowsLanguage": ["es","ca"],
+  "sameAs": ["https://www.instagram.com/spau.altafulla/"]
+}
+</script>
+<style>
+/* Layout: the stone arch of Spau's window is the motif. Full-bleed candle-lit hero, then a slow
+   editorial scroll: manifesto on linen, three rituals as alternating arched photographs, a
+   menu set like a printed carta on cocoa, Paula, reviews, the facade, and a clay footer with
+   the mint logo (as on the spa's own wall). Single warm theme, chosen deliberately. */
+:root{
+  --linen:#F7F2EB;
+  --sand:#EDE3D6;       /* piedra de la fachada */
+  --ink:#2B1B17;        /* cacao profundo */
+  --oxblood:#8E2229;    /* logo y marcos de la fachada */
+  --clay:#6B2A20;       /* granate del cuadro de barro agrietado */
+  --mint:#AFCDA4;       /* logo sobre barro */
+  --brass:#B38E58;      /* cuencos tibetanos */
+  --gold:#C9A24E;       /* dorado de la marca (propuesta de logo) */
+  --gold-grad:linear-gradient(120deg,#EBD596 0%,#C9A24E 38%,#9C7430 62%,#E2C47E 100%);
+  --muted:#76635A;
+  --rule:#D9CBBB;
+  --on-ink:#F2E9DE;
+  --on-ink-muted:#BFAE9F;
+  --ff-display:"Fraunces", "Iowan Old Style", Georgia, serif;
+  --ff-body:"Jost", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  --step--1:.8125rem; --step-0:1.0625rem; --step-1:1.25rem;
+  --step-2:clamp(1.5rem,2.4vw,2rem); --step-3:clamp(2.2rem,4.6vw,3.6rem); --step-4:clamp(2.9rem,7.4vw,6.2rem);
+  --ease:cubic-bezier(.22,.61,.36,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ink);font-family:var(--ff-body);font-size:var(--step-0);font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ink)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,blockquote,figure{margin:0}
+h1,h2,h3{font-family:var(--ff-display);font-weight:600;line-height:1.04;letter-spacing:-.015em;text-wrap:balance;font-variation-settings:"SOFT" 100,"WONK" 1}
+h1 em,h2 em,h3 em{font-weight:500}
+em{font-style:italic}
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.label{font-family:var(--ff-body);font-size:var(--step--1);letter-spacing:.24em;text-transform:uppercase;font-weight:400}
+:focus-visible{outline:1px solid var(--brass);outline-offset:4px}
+
+/* Logo: "sp / au" apilado como en su rótulo */
+.logo{display:inline-block;line-height:0;color:inherit;text-decoration:none}
+.logo svg{display:block;width:auto;fill:currentColor}
+
+/* Letras S·P·A·U en las esquinas (sistema de la marca) */
+.corners{position:absolute;inset:clamp(18px,2.4vw,32px);pointer-events:none;z-index:3;color:var(--mint)}
+.corners svg{position:absolute;height:clamp(13px,1.25vw,17px);width:auto;fill:currentColor}
+.corners .c1{top:0;left:0}.corners .c2{top:0;right:0}.corners .c3{bottom:0;left:0}.corners .c4{bottom:0;right:0}
+
+/* Header */
+.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;color:var(--on-ink);transition:background .5s var(--ease),color .5s var(--ease),box-shadow .5s}
+.top.solid{background:color-mix(in srgb,var(--linen) 94%,transparent);color:var(--ink);box-shadow:0 1px 0 var(--rule);backdrop-filter:blur(10px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
+.top .logo svg{height:44px}
+.top.solid .logo{color:var(--oxblood)}
+.nav{display:flex;gap:34px}
+.nav a{text-decoration:none;font-size:var(--step--1);letter-spacing:.2em;text-transform:uppercase;opacity:.82;transition:opacity .3s}
+.nav a:hover{opacity:1}
+@media (max-width:960px){.nav{display:none}}
+.top-right{display:flex;align-items:center;gap:18px}
+.langs{display:flex;gap:2px;font-size:.72rem;letter-spacing:.14em}
+.langs a{text-decoration:none;padding:6px 6px;opacity:.6;transition:opacity .3s}
+.langs a:hover{opacity:1}
+.langs a[aria-current="true"]{opacity:1;box-shadow:inset 0 -1px 0 currentColor}
+.top .ig{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid currentColor;opacity:.85;transition:opacity .3s,background .3s}
+.top .ig:hover{opacity:1}
+.top .ig svg{width:19px;height:19px}
+@media (max-width:1180px){.nav{gap:22px}}
+@media (max-width:1100px) and (min-width:961px){.nav a{letter-spacing:.12em}}
+@media (max-width:560px){.top-right{gap:10px}.top-right .btn{display:none}.langs a{padding:6px 4px}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:0 30px;font-family:var(--ff-body);font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;font-weight:400;text-decoration:none;border:1px solid currentColor;transition:background .4s var(--ease),color .4s var(--ease),border-color .4s}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-fill{background:var(--oxblood);border-color:var(--oxblood);color:var(--linen)}
+.btn-fill:hover{background:var(--ink);border-color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--linen);border-color:var(--ink)}
+.btn-mint{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.btn-mint:hover{background:var(--linen);border-color:var(--linen);color:var(--ink)}
+.hero .btn-line{color:var(--on-ink)}
+.hero .btn-line:hover{background:var(--linen);color:var(--ink);border-color:var(--linen)}
+.top .btn{min-height:42px;padding:0 20px}
+.top:not(.solid) .btn{background:transparent;border-color:color-mix(in srgb,var(--on-ink) 60%,transparent);color:var(--on-ink)}
+
+/* Hero */
+.hero{position:relative;min-height:min(100svh,940px);display:flex;align-items:flex-end;color:var(--on-ink);background:var(--ink);overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;transform:scale(1.08);animation:settle 2.8s var(--ease) forwards}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(0deg,rgba(43,27,23,.92) 0%,rgba(43,27,23,.72) 34%,rgba(43,27,23,.18) 68%,rgba(43,27,23,.35) 100%),
+  linear-gradient(90deg,rgba(43,27,23,.45) 0%,rgba(43,27,23,0) 60%)}
+.hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:clamp(56px,9vw,104px);display:grid;gap:30px}
+.hero h1{display:grid;gap:22px}
+.hero h1 .label{color:var(--mint);font-family:var(--ff-body);font-weight:400}
+.hero h1 .display{font-size:var(--step-4);line-height:1.02;max-width:12.5ch}
+.hero h1 .display em{color:var(--mint)}
+.hero .lead{max-width:44ch;color:var(--on-ink-muted);font-size:var(--step-1)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:22px;padding-top:26px;border-top:1px solid rgba(242,233,222,.22);font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
+.hero-meta strong{color:var(--on-ink);font-weight:400}
+.hero-meta .hstars{color:var(--gold);letter-spacing:.12em}
+.rise{opacity:1;animation:rise 1.4s var(--ease) both}
+.rise.d1{animation-delay:.25s}.rise.d2{animation-delay:.45s}.rise.d3{animation-delay:.65s}.rise.d4{animation-delay:.85s}
+@keyframes settle{to{transform:scale(1)}}
+@keyframes rise{from{opacity:.001;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero-img,.rise{animation:none;transform:none}html{scroll-behavior:auto}}
+
+section{padding-block:clamp(84px,11vw,150px)}
+
+/* Cifras */
+.trust{background:var(--clay);color:var(--on-ink);min-height:min(78svh,720px);display:grid;align-items:center;padding-block:clamp(90px,10vw,130px)}
+.trust .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trust-item{display:grid;justify-items:center;text-align:center;align-content:center;gap:14px;padding:10px clamp(12px,3vw,40px)}
+.trust-item + .trust-item{border-left:1px solid rgba(175,205,164,.28)}
+.ring{position:relative;width:clamp(190px,21vw,270px);aspect-ratio:1;max-width:100%;display:grid;place-items:center}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.ring path{fill:none;stroke:var(--mint);stroke-width:5;stroke-linecap:round;opacity:.16;transition:opacity .45s var(--ease),stroke-width .45s var(--ease)}
+.ring path.on{opacity:1;stroke-width:6}
+.ring::after{content:"";position:absolute;inset:16%;border-radius:50%;background:radial-gradient(circle,rgba(175,205,164,.14),transparent 70%);transform:scale(.6);opacity:0;transition:transform 1.4s var(--ease),opacity 1.4s var(--ease)}
+.ring.lit::after{transform:scale(1.15);opacity:1}
+.trust-item b{position:relative;z-index:1;font-family:var(--ff-display);font-weight:700;font-variation-settings:"SOFT" 100,"WONK" 1;font-size:clamp(3.6rem,6.6vw,5.8rem);line-height:.88;color:var(--mint);letter-spacing:-.035em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trust-item b small{font-size:.3em;margin-left:.18em;letter-spacing:0;font-weight:500}
+.trust-stars{display:flex;gap:6px;color:var(--mint);font-size:1.5rem;line-height:1;height:1.6rem}
+.trust-stars i{font-style:normal;display:inline-block;transition:opacity .3s var(--ease),transform .55s cubic-bezier(.34,1.8,.5,1)}
+.trust-stars i.off{opacity:.12;transform:scale(.4) rotate(-40deg)}
+.trust-item{transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.trust.pre .trust-item{opacity:.001;transform:translateY(30px)}
+.trust .trust-item:nth-child(2){transition-delay:.15s}.trust .trust-item:nth-child(3){transition-delay:.3s}
+.trust-kicker{font-size:var(--step--1);letter-spacing:.24em;text-transform:uppercase;color:var(--mint);height:1.6rem;display:flex;align-items:center}
+.trust-txt{font-size:var(--step--1);letter-spacing:.2em;text-transform:uppercase;color:var(--on-ink-muted);line-height:1.6;max-width:22ch}
+@media (max-width:760px){.trust .wrap{grid-template-columns:1fr;row-gap:44px}.trust-item + .trust-item{border-left:0;border-top:1px solid rgba(175,205,164,.28);padding-top:44px}}
+
+/* Secciones que se apilan al bajar */
+section.panel,footer.panel{position:sticky;top:0;transform-origin:50% 0}
+.panel + .panel{border-radius:34px 34px 0 0;box-shadow:0 -30px 70px -10px rgba(43,27,23,.38)}
+@media (max-width:760px){.panel + .panel{border-radius:24px 24px 0 0}}
+
+/* Manifiesto */
+.manifesto .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,110px);align-items:start}
+.manifesto .label{color:var(--oxblood)}
+.manifesto h2{font-size:var(--step-3);margin-top:22px}
+.manifesto h2 em{color:var(--clay)}
+.manifesto .body{display:grid;gap:22px;color:var(--muted);font-size:1.12rem;max-width:58ch}
+.manifesto .body p:first-child{font-family:var(--ff-display);font-size:var(--step-2);line-height:1.4;color:var(--ink);font-weight:400;font-variation-settings:"SOFT" 100}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px;border-top:1px solid var(--rule)}
+.fact{padding:22px 18px 0 0;display:grid;gap:4px}
+.fact + .fact{padding-left:20px;border-left:1px solid var(--rule)}
+.fact b{font-family:var(--ff-display);font-weight:300;font-size:2.4rem;line-height:1;color:var(--oxblood)}
+.fact span{font-size:var(--step--1);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:860px){.manifesto .wrap{grid-template-columns:1fr}}
+@media (max-width:480px){.facts{grid-template-columns:1fr}.fact + .fact{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:18px;margin-top:18px}}
+
+/* Rituales */
+.rituals{background:var(--sand)}
+.sec-head{display:grid;gap:18px;max-width:720px;margin-bottom:clamp(56px,8vw,96px)}
+.sec-head .label{color:var(--oxblood)}
+.sec-head h2{font-size:var(--step-3)}
+.sec-head p{color:var(--muted);max-width:56ch}
+.ritual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,7vw,110px);align-items:center}
+.ritual + .ritual{margin-top:clamp(72px,10vw,130px)}
+.ritual:nth-of-type(even) .arch{order:2}
+.arch{position:relative;border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:4/5;max-width:100%;background:var(--rule)}
+.arch img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.ritual:hover .arch img{transform:scale(1.04)}
+.arch::after{content:"";position:absolute;inset:14px 14px 0;border:1px solid rgba(247,242,235,.55);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}
+.ritual-text{display:grid;gap:20px;max-width:480px}
+.ritual-text .label{color:var(--gold)}
+.ritual-text h3{font-size:var(--step-3)}
+.ritual-text h3 em{color:var(--oxblood)}
+.ritual-text p{color:var(--muted)}
+.ritual-text ul{list-style:none;padding:0;margin:4px 0 0;border-top:1px solid var(--rule)}
+.ritual-text li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--rule);font-size:.98rem}
+.ritual-text li span:last-child{font-family:var(--ff-display);font-size:1.15rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.more{justify-self:start;font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;text-decoration:none;padding-bottom:6px;border-bottom:1px solid var(--oxblood);color:var(--oxblood);margin-top:6px}
+@media (max-width:860px){.ritual{grid-template-columns:1fr}.ritual:nth-of-type(even) .arch{order:0}.arch{aspect-ratio:4/4.4;max-height:560px}}
+
+/* Ritual en pareja */
+.pareja{background:var(--oxblood);color:var(--on-ink);overflow:hidden}
+.pareja .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,7vw,100px);align-items:center}
+.pareja-text{display:grid;gap:22px;max-width:560px}
+.pareja .label{color:var(--mint)}
+.pareja h2{font-size:var(--step-4);line-height:.98}
+.pareja h2 em{color:var(--mint)}
+.pareja-lead{font-size:var(--step-1);color:var(--on-ink)}
+.pareja-list{list-style:none;padding:0;margin:0;border-top:1px solid rgba(242,233,222,.22)}
+.pareja-list li{padding:14px 0 14px 26px;border-bottom:1px solid rgba(242,233,222,.22);position:relative;color:var(--on-ink-muted)}
+.pareja-list li::before{content:"";position:absolute;left:0;top:1.35em;width:10px;height:10px;border-radius:50%;border:1px solid var(--mint)}
+.pareja .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.pareja .btn-line{color:var(--on-ink)}
+.pareja .btn-line:hover{background:var(--linen);color:var(--ink);border-color:var(--linen)}
+.pareja-art{position:relative;max-width:420px;width:100%;justify-self:center}
+.pareja-art svg{width:100%;height:auto;overflow:visible}
+.pareja-art path,.pareja-art line{fill:none;stroke:var(--mint);stroke-width:2}
+.pareja-art .a1{fill:rgba(175,205,164,.10);animation:sway 7s ease-in-out infinite}
+.pareja-art .a2{animation:sway 7s ease-in-out infinite reverse}
+.pareja-art .two{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);font-family:var(--ff-display);font-weight:700;font-variation-settings:"SOFT" 100,"WONK" 1;font-size:clamp(6rem,14vw,11rem);line-height:1;color:var(--mint)}
+@keyframes sway{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+@media (prefers-reduced-motion:reduce){.pareja-art path{animation:none}}
+@media (max-width:860px){.pareja .wrap{grid-template-columns:1fr}.pareja-art{max-width:280px;order:-1}}
+.ritual-text li.hl{border-bottom-color:var(--oxblood)}
+.ritual-text li.hl a{color:var(--oxblood);font-weight:400}
+.badge{font-style:normal;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;background:var(--oxblood);color:var(--linen);padding:3px 9px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.item.featured{background:rgba(175,205,164,.08);border:1px solid rgba(175,205,164,.35);padding:20px 22px;margin-block:8px}
+.item.featured h3::after{content:"Nuevo";font-family:var(--ff-body);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;background:var(--mint);color:var(--ink);padding:3px 9px;border-radius:999px;margin-left:10px;vertical-align:3px}
+
+
+/* Dorado de la marca */
+.gold-text{padding-right:.12em;margin-right:-.12em;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.corners.gold{color:var(--gold)}
+
+/* Rituales del Nilo */
+.nilo{background:var(--ink);color:var(--on-ink);position:relative;overflow:hidden}
+.nilo::before{content:"";position:absolute;inset:0;background:url(img/tex-barro.webp) center/cover;opacity:.55}
+.nilo::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 75% 40%,rgba(201,162,78,.16),transparent 70%),linear-gradient(90deg,rgba(30,18,16,.92) 0%,rgba(30,18,16,.55) 60%,rgba(30,18,16,.35) 100%)}
+.nilo .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(40px,7vw,100px);align-items:center}
+.nilo-text{display:grid;gap:24px;max-width:580px}
+.nilo .label{color:var(--gold)}
+.nilo h2{font-size:var(--step-4);line-height:.98}
+.nilo-lead{font-family:var(--ff-display);font-size:var(--step-1);line-height:1.5;font-weight:400;font-variation-settings:"SOFT" 100;color:var(--on-ink)}
+.nilo-steps{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:0;border-top:1px solid rgba(201,162,78,.35)}
+.nilo-steps li{display:grid;grid-template-columns:54px 1fr;gap:4px 16px;padding:18px 0;border-bottom:1px solid rgba(201,162,78,.35)}
+.nilo-steps b{grid-row:span 2;font-family:var(--ff-display);font-weight:500;font-size:1.9rem;line-height:1;color:var(--gold)}
+.nilo-steps strong{font-family:var(--ff-display);font-weight:600;font-size:1.25rem;font-variation-settings:"SOFT" 100,"WONK" 1}
+.nilo-steps span{color:var(--on-ink-muted);font-size:.98rem}
+.nilo .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.btn-gold{background:var(--gold-grad);border-color:transparent;color:var(--ink);font-weight:500}
+.btn-gold:hover{filter:brightness(1.08)}
+.nilo .btn-line{color:var(--on-ink)}
+.nilo .btn-line:hover{background:var(--linen);color:var(--ink);border-color:var(--linen)}
+.nilo-art{position:relative;justify-self:center;width:100%;max-width:440px}
+.nilo-art .arch{aspect-ratio:3/4.3;background:#1d6f73;box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.nilo-art .arch img{object-position:50% 20%}
+.nilo-art .arch::after{border-color:rgba(235,213,150,.7)}
+.nilo-art::before{content:"";position:absolute;inset:-18px -18px 0;border:1px solid rgba(201,162,78,.45);border-bottom:0;border-radius:999px 999px 0 0}
+.nilo-art figcaption{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);white-space:nowrap;background:var(--gold-grad);color:var(--ink);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;padding:8px 18px;border-radius:999px}
+@media (max-width:860px){.nilo .wrap{grid-template-columns:1fr}.nilo-art{max-width:300px;order:-1;margin-top:20px}.nilo::after{background:linear-gradient(180deg,rgba(30,18,16,.6),rgba(30,18,16,.92) 45%)}}
+
+/* Spai */
+.spai{background:#211713;color:var(--on-ink);position:relative;overflow:hidden}
+.spai::before{content:"";position:absolute;inset:0;background:url(img/tex-helechos.webp) center/cover;opacity:.5}
+.spai::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(33,23,19,.94) 0%,rgba(33,23,19,.7) 55%,rgba(33,23,19,.45) 100%)}
+.spai .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,7vw,100px);align-items:center}
+.spai-text{display:grid;gap:22px;max-width:560px;justify-self:end}
+.spai .label{color:var(--gold)}
+.spai h2{font-size:var(--step-4);line-height:.98}
+.spai h2 em{color:var(--mint)}
+.spai-lead{font-size:var(--step-1)}
+.spai-list{list-style:none;padding:0;margin:0;border-top:1px solid rgba(242,233,222,.2)}
+.spai-list li{padding:14px 0 14px 26px;border-bottom:1px solid rgba(242,233,222,.2);position:relative;color:var(--on-ink-muted)}
+.spai-list li::before{content:"";position:absolute;left:0;top:1.35em;width:9px;height:9px;transform:rotate(45deg);background:var(--gold)}
+.spai .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.spai-art{display:grid;justify-items:center;gap:22px}
+.spai-arches{display:flex;align-items:flex-end;gap:clamp(8px,1.4vw,16px)}
+.spai-arches i{display:block;width:clamp(38px,5.2vw,64px);height:clamp(90px,12vw,150px);border:1.5px solid var(--gold);border-bottom:0;border-radius:999px 999px 0 0;background:rgba(201,162,78,.07);animation:rise 4.8s ease-in-out infinite}
+.spai-arches i:nth-child(2){animation-delay:.25s}.spai-arches i:nth-child(3){animation-delay:.5s;height:clamp(110px,14vw,180px);background:rgba(201,162,78,.16)}.spai-arches i:nth-child(4){animation-delay:.75s}.spai-arches i:nth-child(5){animation-delay:1s}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.spai-five{text-align:center;font-family:var(--ff-display);font-weight:700;font-variation-settings:"SOFT" 100,"WONK" 1;font-size:clamp(5rem,11vw,8.5rem);line-height:.8}
+.spai-five small{display:block;font-family:var(--ff-body);font-weight:400;font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;text-align:center;color:var(--on-ink-muted);margin-top:14px;-webkit-text-fill-color:var(--on-ink-muted)}
+@media (prefers-reduced-motion:reduce){.spai-arches i{animation:none}}
+@media (max-width:860px){.spai .wrap{grid-template-columns:1fr}.spai-text{justify-self:start}.spai::after{background:linear-gradient(180deg,rgba(33,23,19,.6),rgba(33,23,19,.94) 45%)}}
+.ritual-text .flow{font-size:.9rem;letter-spacing:.06em;color:var(--clay)}
+
+/* Carta */
+.carta{background:var(--clay);color:var(--on-ink);position:relative;overflow:hidden}
+.carta::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 10%,rgba(175,205,164,.10),transparent 70%),radial-gradient(60% 50% at 0% 100%,rgba(43,27,23,.45),transparent 70%);pointer-events:none}
+.carta .wrap{position:relative}
+.carta .sec-head .label{color:var(--mint)}
+.carta .sec-head p{color:var(--on-ink-muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px 30px;margin-bottom:46px;border-bottom:1px solid rgba(242,233,222,.16)}
+.tab{font:inherit;font-size:var(--step--1);letter-spacing:.2em;text-transform:uppercase;background:none;border:0;color:var(--on-ink-muted);padding:0 0 16px;cursor:pointer;position:relative}
+.tab[aria-selected="true"]{color:var(--on-ink)}
+.tab[aria-selected="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--mint)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(40px,7vw,100px)}
+.item{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:4px 14px;padding:20px 0;min-width:0}
+.item h3{font-size:1.32rem;font-weight:500;line-height:1.3}
+.item .dots{border-bottom:1px dotted rgba(242,233,222,.3);transform:translateY(-6px);min-width:20px}
+.item .price{font-family:var(--ff-display);font-weight:600;font-size:1.32rem;color:var(--mint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.item .meta{grid-column:1/-1;font-size:.9rem;color:var(--on-ink-muted)}
+@media (max-width:760px){.menu{grid-template-columns:1fr}.item{grid-template-columns:1fr auto}.item .dots{display:none}}
+/* Banner oferta de Navidad (precio en XMAS_PRICE, en el script) */
+.xmas-bar{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;padding:9px 20px;background:var(--oxblood);color:var(--linen);text-decoration:none;font-size:.9rem;line-height:1.35;text-align:center;border-bottom:1px solid rgba(201,162,78,.55)}
+.xmas-bar .label{color:#EBD596;font-size:.72rem}
+.xmas-bar b{font-family:var(--ff-display);font-weight:600;font-size:1.05rem;color:#EBD596;white-space:nowrap}
+.xmas-bar .xmas-cta{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:1px}
+.xmas-bar:hover .xmas-cta{color:#EBD596}
+.xmas-bar .star{color:#EBD596}
+@media (max-width:560px){.xmas-bar{font-size:.84rem;gap:4px 10px;padding:8px 14px}.xmas-bar .xmas-cta,.xmas-bar .star{display:none}.xmas-bar .label{font-size:.66rem;letter-spacing:.16em}}
+.xmas-pill{display:inline-flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-self:start;border:1px solid var(--mint);border-radius:999px;padding:8px 18px;font-size:.95rem}
+.xmas-pill b{font-family:var(--ff-display);font-weight:600;color:var(--mint)}
+/* Rituales: intro con el dibujo ayurvédico Cabello · Rostro · Cuerpo */
+.rit-intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,90px);align-items:center;margin-bottom:clamp(64px,9vw,110px)}
+.rit-intro .sec-head{margin-bottom:0}
+.dosha{position:relative;margin:0;justify-self:center;width:min(100%,340px)}
+.dosha svg{display:block;width:100%;height:auto;overflow:visible}
+.dosha path,.dosha circle,.dosha line{fill:none;stroke:var(--gold);stroke-width:1.2}
+.dosha .halo{stroke:var(--oxblood);opacity:.22;stroke-dasharray:2 5}
+.dosha .axis{stroke:var(--oxblood);opacity:.35}
+.dosha .n path{fill:rgba(201,162,78,.10)}
+.dosha .n circle{fill:var(--sand);stroke:var(--oxblood)}
+.dosha .n .dot{fill:var(--oxblood);stroke:none}
+.dosha .base path{fill:rgba(142,34,41,.06);stroke:var(--oxblood);opacity:.6}
+@media (prefers-reduced-motion:no-preference){.dosha .n{transform-box:fill-box;transform-origin:center}.dosha .n1{animation:breathe 7s ease-in-out infinite}.dosha .n2{animation:breathe 7s ease-in-out 1.2s infinite}.dosha .n3{animation:breathe 7s ease-in-out 2.4s infinite}}
+@keyframes breathe{50%{opacity:.7}}
+.dosha a{position:absolute;left:72%;display:grid;text-decoration:none;color:var(--ink);line-height:1.15}
+.dosha a b{font-family:var(--ff-display);font-weight:500;font-size:1.35rem}
+.dosha a small{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.dosha a:hover b{color:var(--oxblood)}
+.dosha .d1{top:14%}.dosha .d2{top:42.5%}.dosha .d3{top:70%}
+@media (max-width:860px){.rit-intro{grid-template-columns:1fr}.dosha{width:min(100%,300px)}}
+.ritual-text .note{font-size:.92rem;color:var(--muted);border-left:2px solid var(--gold);padding-left:14px}
+.ritual-text li small{display:block;font-size:.82rem;color:var(--muted)}
+.item.xmas{background:rgba(235,213,150,.10);border:1px solid rgba(235,213,150,.55);padding:20px 22px;margin-block:8px}
+.item.xmas h3::after{display:none}
+.item.xmas .price{color:#EBD596}
+.carta-note{margin:40px 0 0;padding:16px 20px;border:1px solid rgba(242,233,222,.2);color:var(--on-ink);font-size:.95rem}
+.carta-note strong{color:var(--mint);font-weight:500}
+.carta-foot{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;margin-top:56px;padding-top:34px;border-top:1px solid rgba(242,233,222,.16);color:var(--on-ink-muted);font-size:.95rem}
+.carta .btn-fill{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.carta .btn-fill:hover{background:var(--linen);color:var(--ink);border-color:var(--linen)}
+
+/* Paula */
+.paula{background:var(--linen)}
+.paula .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,8vw,120px);align-items:center}
+.paula blockquote{font-family:var(--ff-display);font-size:var(--step-3);line-height:1.12;font-weight:600;font-variation-settings:"SOFT" 100,"WONK" 1}
+.paula blockquote em{color:var(--oxblood)}
+.paula .sign{margin-top:28px;font-family:var(--ff-display);font-style:italic;font-size:1.6rem;color:var(--clay)}
+.paula .sign small{display:block;font-family:var(--ff-body);font-style:normal;font-size:var(--step--1);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.creds{display:grid;gap:0;border-top:1px solid var(--rule)}
+.creds div{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.creds b{font-family:var(--ff-display);font-weight:600;font-size:1.9rem;color:var(--clay);line-height:1}
+.creds span{color:var(--muted)}
+@media (max-width:860px){.paula .wrap{grid-template-columns:1fr}}
+
+/* Visítanos */
+.visit{background:var(--clay);color:var(--on-ink)}
+.visit .label,.visit h2 em{color:var(--mint)}
+.visit .info,.visit .info div{border-color:rgba(242,233,222,.2)}
+.visit .info dt{color:var(--on-ink-muted)}
+.visit .info a{color:var(--mint)}
+.visit .phone-line{color:var(--on-ink-muted)}
+.visit .phone-line b{color:var(--on-ink)}
+.visit .tag{color:var(--mint);border-color:var(--mint)}
+.visit .btn-fill{background:var(--linen);border-color:var(--linen);color:var(--ink)}
+.visit .btn-fill:hover{background:var(--ink);border-color:var(--ink);color:var(--linen)}
+.visit .arch::after{border-color:rgba(175,205,164,.6)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.visit .arch{aspect-ratio:4/4.6}
+.visit .arch img{object-position:30% 50%}
+.visit h2{font-size:var(--step-3);margin:18px 0 34px}
+.visit .label{color:var(--oxblood)}
+.info{display:grid;gap:0;border-top:1px solid var(--rule);margin:0}
+.info div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.info dt{font-size:var(--step--1);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.info dd{margin:0}
+.info a{color:var(--oxblood)}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.phone-line{margin-top:18px;font-size:.92rem;color:var(--muted)}
+.phone-line b{font-weight:400;color:var(--ink);user-select:all}
+.tag{display:inline-block;margin-left:8px;font-size:.72rem;letter-spacing:.08em;color:var(--oxblood);border:1px dashed var(--oxblood);padding:1px 8px;border-radius:999px;vertical-align:middle}
+@media (max-width:860px){.visit .wrap{grid-template-columns:1fr}.info div{grid-template-columns:1fr;gap:2px}}
+
+/* FAQ */
+.faq{background:var(--linen)}
+.faq .wrap{max-width:920px}
+details{border-bottom:1px solid var(--rule)}
+details:first-of-type{border-top:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:26px 0;font-family:var(--ff-display);font-size:1.4rem;font-weight:500;font-variation-settings:"SOFT" 100}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--ff-body);font-weight:300;color:var(--oxblood);font-size:1.4rem;transition:transform .4s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
+
+/* Footer */
+.foot{background:var(--clay);color:var(--on-ink);padding-block:clamp(70px,9vw,110px) 40px;position:relative;overflow:hidden}
+.foot::before{content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='turbulence' baseFrequency='.012' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 4.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");background-size:1200px 1200px}
+.foot .wrap{position:relative;display:grid;grid-template-columns:1fr;gap:40px;align-items:end}
+.foot-poster{grid-column:1/-1;position:relative;display:grid;place-items:center;min-height:clamp(340px,40vw,470px);border:1px solid rgba(175,205,164,.28);margin-bottom:clamp(20px,4vw,40px)}
+.foot-poster .corners{inset:clamp(14px,2vw,24px);color:var(--gold)}
+.foot-poster{border-color:rgba(201,162,78,.35)!important}
+.foot .logo{color:var(--gold)}
+.foot .logo svg{height:clamp(190px,22vw,270px)}
+.foot-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.foot-cols h3{font-family:var(--ff-body);font-size:var(--step--1);letter-spacing:.22em;text-transform:uppercase;font-weight:400;color:var(--mint);margin-bottom:10px}
+.foot-cols p,.foot-cols a{color:var(--on-ink);font-size:.95rem;text-decoration:none;display:block}
+.foot-base{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:28px;border-top:1px solid rgba(242,233,222,.22);font-size:var(--step--1);letter-spacing:.08em;color:var(--on-ink-muted)}
+@media (max-width:860px){.foot .wrap{grid-template-columns:1fr}.foot-cols{grid-template-columns:1fr}}
+
+/* WhatsApp flotante (escritorio) y barra de reserva (móvil) */
+.float{position:fixed;right:calc(26px + env(safe-area-inset-right,0px));bottom:calc(26px + env(safe-area-inset-bottom,0px));z-index:40;display:grid;justify-items:end;gap:12px}
+.wa-dot{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--oxblood);color:var(--linen);box-shadow:0 12px 30px rgba(43,27,23,.3);transition:transform .4s var(--ease),background .4s}
+.wa-dot svg{width:26px;height:26px}
+.wa-dot:hover{transform:translateY(-2px);background:var(--ink)}
+.ig-dot{background:var(--gold-grad);color:var(--ink)}
+.ig-dot:hover{background:var(--ink);color:var(--gold)}
+.wa{position:relative;display:flex;align-items:center;gap:12px;height:64px;padding:0 26px 0 22px;border-radius:999px;background:var(--mint);color:var(--ink);text-decoration:none;box-shadow:0 16px 38px rgba(43,27,23,.32);transition:background .4s,transform .4s var(--ease)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--mint);animation:ping 2.6s var(--ease) infinite;pointer-events:none}
+@keyframes ping{0%{opacity:.8;transform:scale(1)}80%,100%{opacity:0;transform:scale(1.18)}}
+.wa svg{width:28px;height:28px;flex:none;color:var(--clay)}
+.wa span{white-space:nowrap;font-size:var(--step--1);letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.wa:hover{background:var(--linen);transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.wa::before{animation:none;opacity:0}}
+.mbar{display:none}
+@media (max-width:760px){
+  .float{display:none}
+  .mbar .btn-fill{position:relative}
+  .mbar .btn-fill::before{content:"";position:absolute;inset:0;border:2px solid var(--oxblood);animation:ping 2.6s var(--ease) infinite;pointer-events:none}
+  .mbar{display:grid;grid-template-columns:1fr auto 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--linen);border-top:1px solid var(--rule);gap:10px;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+  .mbar .btn{min-height:48px;padding:0 12px;white-space:nowrap;letter-spacing:.14em}
+  .mbar .wa-m{padding:0 16px;background:var(--mint);border-color:var(--mint);color:var(--ink)}
+  .mbar .wa-m svg{width:22px;height:22px}
+  .mbar .ig-m{padding:0 14px;color:var(--ink)}
+  .mbar .ig-m svg{width:22px;height:22px}
+  .foot{padding-bottom:110px}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="spau-mark" viewBox="226.25 184.65 151.6 185"><path d="M 291.265625 335.859375 C 290.828125 338.0625 290.070312 340.144531 289.042969 342.066406 C 290.105469 340.035156 290.808594 337.941406 291.226562 335.8125 C 290.808594 337.945312 290.101562 340.039062 289.039062 342.070312 C 288.953125 342.226562 288.871094 342.386719 288.78125 342.542969 C 288.539062 342.972656 288.277344 343.394531 288.007812 343.804688 C 287.941406 343.90625 287.878906 344.003906 287.8125 344.101562 C 287.8125 344.101562 287.808594 344.101562 287.808594 344.101562 C 287.535156 344.503906 287.25 344.898438 286.953125 345.285156 C 286.933594 345.304688 286.917969 345.324219 286.902344 345.34375 C 283.730469 349.410156 279.183594 352.472656 273.851562 354.097656 C 273.84375 354.101562 273.835938 354.105469 273.824219 354.109375 C 273.324219 354.257812 272.828125 354.410156 272.316406 354.535156 C 272.296875 354.539062 272.28125 354.546875 272.265625 354.550781 C 272.25 354.554688 272.234375 354.558594 272.222656 354.558594 C 271.738281 354.679688 271.25 354.78125 270.761719 354.878906 C 270.613281 354.90625 270.464844 354.9375 270.3125 354.964844 C 269.921875 355.03125 269.527344 355.089844 269.132812 355.144531 C 268.933594 355.167969 268.738281 355.199219 268.539062 355.222656 C 268 355.285156 267.457031 355.332031 266.914062 355.363281 C 266.871094 355.367188 266.828125 355.367188 266.789062 355.371094 C 266.609375 355.378906 266.429688 355.375 266.246094 355.382812 C 266.425781 355.375 266.605469 355.378906 266.785156 355.371094 C 264.34375 355.511719 261.8125 355.378906 259.230469 354.925781 C 259.03125 354.890625 258.839844 354.839844 258.640625 354.800781 C 260.746094 355.210938 262.914062 355.382812 265.050781 355.410156 C 265.449219 355.414062 265.847656 355.394531 266.246094 355.382812 C 265.847656 355.394531 265.449219 355.414062 265.050781 355.410156 C 262.90625 355.378906 260.734375 355.207031 258.621094 354.796875 C 258.285156 354.730469 257.953125 354.664062 257.625 354.585938 C 257.425781 354.539062 257.226562 354.488281 257.027344 354.433594 C 256.511719 354.296875 256.003906 354.152344 255.511719 353.988281 C 255.46875 353.972656 255.425781 353.957031 255.382812 353.941406 C 254.890625 353.773438 254.414062 353.585938 253.945312 353.386719 C 253.820312 353.332031 253.695312 353.28125 253.574219 353.226562 C 253.117188 353.019531 252.667969 352.800781 252.234375 352.570312 C 252.082031 352.488281 251.9375 352.402344 251.792969 352.3125 C 251.5625 352.175781 251.195312 351.953125 250.964844 351.816406 C 250.746094 351.671875 250.523438 351.527344 250.304688 351.378906 C 249.9375 351.121094 249.578125 350.859375 249.230469 350.578125 C 249.105469 350.476562 248.992188 350.371094 248.871094 350.269531 C 248.523438 349.972656 248.1875 349.664062 247.859375 349.347656 C 247.800781 349.292969 247.742188 349.238281 247.6875 349.179688 C 247.335938 348.824219 247 348.449219 246.671875 348.058594 C 246.589844 347.960938 246.515625 347.859375 246.4375 347.757812 C 246.507812 347.84375 246.566406 347.933594 246.636719 348.019531 C 246.605469 347.980469 246.570312 347.949219 246.539062 347.910156 C 245.550781 346.710938 244.824219 345.4375 244.308594 344.136719 C 244.613281 344.878906 244.980469 345.589844 245.402344 346.277344 C 244.414062 344.65625 243.746094 342.871094 243.535156 340.96875 C 242.371094 330.789062 253.328125 324.636719 263.042969 327.972656 C 264.019531 328.261719 264.953125 328.769531 265.90625 329.125 C 266.101562 329.199219 266.324219 329.148438 266.480469 329.007812 C 266.691406 328.820312 266.953125 328.4375 266.789062 328.175781 L 266.742188 328.128906 C 258.742188 320.660156 245.351562 322.171875 239.367188 331.214844 C 232.402344 341.855469 235.347656 354.699219 245.925781 361.457031 C 254.660156 367.101562 265.964844 368.679688 276.261719 366.617188 C 285.90625 364.753906 295.089844 359.5 300.667969 351.808594 C 302.492188 349.402344 303.878906 346.851562 304.894531 344.210938 C 299.359375 342.601562 294.726562 339.738281 291.265625 335.859375"/><path d="M 255.796875 251.054688 C 241.585938 251.054688 227.253906 243.347656 227.253906 234.074219 C 227.253906 229.496094 230.988281 225.761719 235.566406 225.761719 C 240.742188 225.761719 242.792969 229.617188 243.273438 231.183594 C 245.320312 237.445312 249.414062 245.273438 258.328125 245.273438 C 262.421875 245.273438 266.636719 243.347656 266.636719 239.730469 C 266.636719 227.691406 229.90625 224.796875 229.90625 203.722656 C 229.90625 189.871094 244.355469 186.984375 253.871094 186.984375 C 262.902344 186.984375 279.402344 191.679688 279.402344 199.628906 C 279.402344 203.242188 276.511719 206.128906 272.898438 206.128906 C 270.613281 206.128906 268.324219 204.925781 267.359375 203 C 264.589844 197.457031 261.578125 192.761719 254.351562 192.761719 C 250.859375 192.761719 246.886719 193.96875 246.886719 197.941406 C 246.886719 208.296875 284.101562 211.3125 284.101562 231.421875 C 284.101562 244.066406 272.898438 251.054688 255.796875 251.054688"/><path d="M 307.703125 201.433594 C 307.703125 195.652344 312.761719 191.4375 316.734375 191.4375 C 324.925781 191.4375 329.261719 202.636719 329.261719 217.8125 C 329.261719 232.746094 325.648438 243.945312 316.734375 243.945312 C 312.398438 243.945312 307.703125 240.574219 307.703125 233.710938 Z M 286.988281 250.441406 C 292.617188 251.765625 297.757812 254.203125 301.722656 257.773438 C 304.285156 260.074219 305.914062 261.710938 307.703125 264.757812 L 307.703125 246.476562 C 309.628906 248.164062 314.207031 249.730469 318.300781 249.730469 C 335.882812 249.730469 350.699219 237.320312 350.699219 217.8125 C 350.699219 198.421875 335.28125 185.65625 319.625 185.65625 C 314.914062 185.65625 310.203125 188.074219 307.859375 191.335938 C 307.808594 191.40625 307.703125 191.371094 307.703125 191.285156 L 307.703125 191.195312 C 307.703125 189.136719 306.015625 187.460938 303.957031 187.464844 C 297.703125 187.472656 295.050781 194.449219 286.988281 194.449219 C 285.0625 194.449219 283.738281 195.652344 283.738281 197.335938 C 283.738281 200.589844 286.988281 199.386719 286.988281 210.105469 Z M 286.988281 250.441406"/><path d="M 333.808594 318.632812 C 328.875 318.632812 323.945312 322.242188 325.148438 328.015625 C 325.867188 331.625 323.703125 336.316406 318.652344 336.316406 C 310.351562 336.316406 307.824219 329.941406 307.824219 320.316406 L 307.824219 312.453125 L 307.847656 312.453125 L 307.847656 296.695312 L 307.855469 296.695312 L 307.855469 282.179688 C 307.855469 266.285156 295.933594 255.324219 277.746094 255.324219 C 264.742188 255.324219 255.707031 263.511719 255.707031 270.5 C 255.707031 274.472656 258.839844 276.523438 261.730469 276.523438 C 264.742188 276.523438 267.992188 275.316406 267.992188 270.738281 C 267.992188 265.199219 271.242188 261.105469 277.746094 261.105469 C 282.445312 261.105469 285.335938 263.996094 285.335938 267.488281 C 285.335938 273.390625 280.277344 277.605469 271.726562 281.460938 C 263.054688 285.433594 250.890625 291.574219 250.890625 303.015625 C 250.890625 312.773438 257.515625 319.394531 267.269531 319.394531 C 275.21875 319.394531 280.035156 316.144531 282.804688 312.289062 C 283.167969 311.808594 283.289062 311.207031 283.289062 310.605469 C 283.289062 309.160156 281.722656 308.433594 280.519531 309.277344 C 275.21875 313.011719 271.484375 306.992188 271.605469 300.007812 C 271.605469 294.828125 273.652344 289.046875 279.675781 284.832031 C 282.925781 282.421875 285.453125 280.496094 287.140625 278.566406 L 287.140625 286.308594 L 287.136719 286.308594 L 287.136719 313.101562 C 287.136719 331.144531 300.246094 342.089844 318.652344 342.089844 C 332.84375 342.089844 342.109375 334.753906 342.109375 326.8125 C 342.109375 322.363281 338.378906 318.632812 333.808594 318.632812"/><path d="M 373.59375 301.445312 L 373.59375 260.496094 C 373.59375 258.449219 371.910156 256.765625 369.863281 256.765625 C 363.597656 256.765625 360.949219 263.75 352.761719 263.75 C 350.953125 263.75 349.628906 264.957031 349.628906 266.640625 C 349.628906 269.890625 352.878906 268.6875 352.878906 279.285156 L 352.878906 298.191406 C 352.878906 303.851562 347.820312 307.347656 343.125 307.347656 C 338.910156 307.347656 334.816406 304.578125 334.816406 298.191406 L 334.816406 262.105469 C 334.816406 260.058594 333.128906 258.375 331.082031 258.375 C 324.820312 258.375 322.167969 265.359375 313.980469 265.359375 C 312.175781 265.359375 310.847656 266.566406 310.847656 268.25 C 310.847656 271.5 314.148438 271.671875 314.101562 280.894531 L 314.101562 294.339844 C 314.101562 306.976562 318.578125 314.140625 324.988281 317.171875 C 327.238281 315.5625 330.066406 314.640625 333.023438 314.640625 C 336.054688 314.640625 338.828125 315.734375 340.972656 317.542969 C 345.40625 315.992188 349.582031 313.195312 352.878906 309.515625 L 352.878906 314.453125 C 352.878906 315.777344 353.964844 316.980469 355.410156 316.980469 L 373.59375 316.980469 C 375.523438 316.980469 376.847656 315.65625 376.847656 314.089844 C 376.847656 310.839844 373.59375 312.042969 373.59375 301.445312"/></symbol><symbol id="spau-lockup" viewBox="226.25 184.65 160 205"><path d="M 291.265625 335.859375 C 290.828125 338.0625 290.070312 340.144531 289.042969 342.066406 C 290.105469 340.035156 290.808594 337.941406 291.226562 335.8125 C 290.808594 337.945312 290.101562 340.039062 289.039062 342.070312 C 288.953125 342.226562 288.871094 342.386719 288.78125 342.542969 C 288.539062 342.972656 288.277344 343.394531 288.007812 343.804688 C 287.941406 343.90625 287.878906 344.003906 287.8125 344.101562 C 287.8125 344.101562 287.808594 344.101562 287.808594 344.101562 C 287.535156 344.503906 287.25 344.898438 286.953125 345.285156 C 286.933594 345.304688 286.917969 345.324219 286.902344 345.34375 C 283.730469 349.410156 279.183594 352.472656 273.851562 354.097656 C 273.84375 354.101562 273.835938 354.105469 273.824219 354.109375 C 273.324219 354.257812 272.828125 354.410156 272.316406 354.535156 C 272.296875 354.539062 272.28125 354.546875 272.265625 354.550781 C 272.25 354.554688 272.234375 354.558594 272.222656 354.558594 C 271.738281 354.679688 271.25 354.78125 270.761719 354.878906 C 270.613281 354.90625 270.464844 354.9375 270.3125 354.964844 C 269.921875 355.03125 269.527344 355.089844 269.132812 355.144531 C 268.933594 355.167969 268.738281 355.199219 268.539062 355.222656 C 268 355.285156 267.457031 355.332031 266.914062 355.363281 C 266.871094 355.367188 266.828125 355.367188 266.789062 355.371094 C 266.609375 355.378906 266.429688 355.375 266.246094 355.382812 C 266.425781 355.375 266.605469 355.378906 266.785156 355.371094 C 264.34375 355.511719 261.8125 355.378906 259.230469 354.925781 C 259.03125 354.890625 258.839844 354.839844 258.640625 354.800781 C 260.746094 355.210938 262.914062 355.382812 265.050781 355.410156 C 265.449219 355.414062 265.847656 355.394531 266.246094 355.382812 C 265.847656 355.394531 265.449219 355.414062 265.050781 355.410156 C 262.90625 355.378906 260.734375 355.207031 258.621094 354.796875 C 258.285156 354.730469 257.953125 354.664062 257.625 354.585938 C 257.425781 354.539062 257.226562 354.488281 257.027344 354.433594 C 256.511719 354.296875 256.003906 354.152344 255.511719 353.988281 C 255.46875 353.972656 255.425781 353.957031 255.382812 353.941406 C 254.890625 353.773438 254.414062 353.585938 253.945312 353.386719 C 253.820312 353.332031 253.695312 353.28125 253.574219 353.226562 C 253.117188 353.019531 252.667969 352.800781 252.234375 352.570312 C 252.082031 352.488281 251.9375 352.402344 251.792969 352.3125 C 251.5625 352.175781 251.195312 351.953125 250.964844 351.816406 C 250.746094 351.671875 250.523438 351.527344 250.304688 351.378906 C 249.9375 351.121094 249.578125 350.859375 249.230469 350.578125 C 249.105469 350.476562 248.992188 350.371094 248.871094 350.269531 C 248.523438 349.972656 248.1875 349.664062 247.859375 349.347656 C 247.800781 349.292969 247.742188 349.238281 247.6875 349.179688 C 247.335938 348.824219 247 348.449219 246.671875 348.058594 C 246.589844 347.960938 246.515625 347.859375 246.4375 347.757812 C 246.507812 347.84375 246.566406 347.933594 246.636719 348.019531 C 246.605469 347.980469 246.570312 347.949219 246.539062 347.910156 C 245.550781 346.710938 244.824219 345.4375 244.308594 344.136719 C 244.613281 344.878906 244.980469 345.589844 245.402344 346.277344 C 244.414062 344.65625 243.746094 342.871094 243.535156 340.96875 C 242.371094 330.789062 253.328125 324.636719 263.042969 327.972656 C 264.019531 328.261719 264.953125 328.769531 265.90625 329.125 C 266.101562 329.199219 266.324219 329.148438 266.480469 329.007812 C 266.691406 328.820312 266.953125 328.4375 266.789062 328.175781 L 266.742188 328.128906 C 258.742188 320.660156 245.351562 322.171875 239.367188 331.214844 C 232.402344 341.855469 235.347656 354.699219 245.925781 361.457031 C 254.660156 367.101562 265.964844 368.679688 276.261719 366.617188 C 285.90625 364.753906 295.089844 359.5 300.667969 351.808594 C 302.492188 349.402344 303.878906 346.851562 304.894531 344.210938 C 299.359375 342.601562 294.726562 339.738281 291.265625 335.859375"/><path d="M 255.796875 251.054688 C 241.585938 251.054688 227.253906 243.347656 227.253906 234.074219 C 227.253906 229.496094 230.988281 225.761719 235.566406 225.761719 C 240.742188 225.761719 242.792969 229.617188 243.273438 231.183594 C 245.320312 237.445312 249.414062 245.273438 258.328125 245.273438 C 262.421875 245.273438 266.636719 243.347656 266.636719 239.730469 C 266.636719 227.691406 229.90625 224.796875 229.90625 203.722656 C 229.90625 189.871094 244.355469 186.984375 253.871094 186.984375 C 262.902344 186.984375 279.402344 191.679688 279.402344 199.628906 C 279.402344 203.242188 276.511719 206.128906 272.898438 206.128906 C 270.613281 206.128906 268.324219 204.925781 267.359375 203 C 264.589844 197.457031 261.578125 192.761719 254.351562 192.761719 C 250.859375 192.761719 246.886719 193.96875 246.886719 197.941406 C 246.886719 208.296875 284.101562 211.3125 284.101562 231.421875 C 284.101562 244.066406 272.898438 251.054688 255.796875 251.054688"/><path d="M 307.703125 201.433594 C 307.703125 195.652344 312.761719 191.4375 316.734375 191.4375 C 324.925781 191.4375 329.261719 202.636719 329.261719 217.8125 C 329.261719 232.746094 325.648438 243.945312 316.734375 243.945312 C 312.398438 243.945312 307.703125 240.574219 307.703125 233.710938 Z M 286.988281 250.441406 C 292.617188 251.765625 297.757812 254.203125 301.722656 257.773438 C 304.285156 260.074219 305.914062 261.710938 307.703125 264.757812 L 307.703125 246.476562 C 309.628906 248.164062 314.207031 249.730469 318.300781 249.730469 C 335.882812 249.730469 350.699219 237.320312 350.699219 217.8125 C 350.699219 198.421875 335.28125 185.65625 319.625 185.65625 C 314.914062 185.65625 310.203125 188.074219 307.859375 191.335938 C 307.808594 191.40625 307.703125 191.371094 307.703125 191.285156 L 307.703125 191.195312 C 307.703125 189.136719 306.015625 187.460938 303.957031 187.464844 C 297.703125 187.472656 295.050781 194.449219 286.988281 194.449219 C 285.0625 194.449219 283.738281 195.652344 283.738281 197.335938 C 283.738281 200.589844 286.988281 199.386719 286.988281 210.105469 Z M 286.988281 250.441406"/><path d="M 333.808594 318.632812 C 328.875 318.632812 323.945312 322.242188 325.148438 328.015625 C 325.867188 331.625 323.703125 336.316406 318.652344 336.316406 C 310.351562 336.316406 307.824219 329.941406 307.824219 320.316406 L 307.824219 312.453125 L 307.847656 312.453125 L 307.847656 296.695312 L 307.855469 296.695312 L 307.855469 282.179688 C 307.855469 266.285156 295.933594 255.324219 277.746094 255.324219 C 264.742188 255.324219 255.707031 263.511719 255.707031 270.5 C 255.707031 274.472656 258.839844 276.523438 261.730469 276.523438 C 264.742188 276.523438 267.992188 275.316406 267.992188 270.738281 C 267.992188 265.199219 271.242188 261.105469 277.746094 261.105469 C 282.445312 261.105469 285.335938 263.996094 285.335938 267.488281 C 285.335938 273.390625 280.277344 277.605469 271.726562 281.460938 C 263.054688 285.433594 250.890625 291.574219 250.890625 303.015625 C 250.890625 312.773438 257.515625 319.394531 267.269531 319.394531 C 275.21875 319.394531 280.035156 316.144531 282.804688 312.289062 C 283.167969 311.808594 283.289062 311.207031 283.289062 310.605469 C 283.289062 309.160156 281.722656 308.433594 280.519531 309.277344 C 275.21875 313.011719 271.484375 306.992188 271.605469 300.007812 C 271.605469 294.828125 273.652344 289.046875 279.675781 284.832031 C 282.925781 282.421875 285.453125 280.496094 287.140625 278.566406 L 287.140625 286.308594 L 287.136719 286.308594 L 287.136719 313.101562 C 287.136719 331.144531 300.246094 342.089844 318.652344 342.089844 C 332.84375 342.089844 342.109375 334.753906 342.109375 326.8125 C 342.109375 322.363281 338.378906 318.632812 333.808594 318.632812"/><path d="M 373.59375 301.445312 L 373.59375 260.496094 C 373.59375 258.449219 371.910156 256.765625 369.863281 256.765625 C 363.597656 256.765625 360.949219 263.75 352.761719 263.75 C 350.953125 263.75 349.628906 264.957031 349.628906 266.640625 C 349.628906 269.890625 352.878906 268.6875 352.878906 279.285156 L 352.878906 298.191406 C 352.878906 303.851562 347.820312 307.347656 343.125 307.347656 C 338.910156 307.347656 334.816406 304.578125 334.816406 298.191406 L 334.816406 262.105469 C 334.816406 260.058594 333.128906 258.375 331.082031 258.375 C 324.820312 258.375 322.167969 265.359375 313.980469 265.359375 C 312.175781 265.359375 310.847656 266.566406 310.847656 268.25 C 310.847656 271.5 314.148438 271.671875 314.101562 280.894531 L 314.101562 294.339844 C 314.101562 306.976562 318.578125 314.140625 324.988281 317.171875 C 327.238281 315.5625 330.066406 314.640625 333.023438 314.640625 C 336.054688 314.640625 338.828125 315.734375 340.972656 317.542969 C 345.40625 315.992188 349.582031 313.195312 352.878906 309.515625 L 352.878906 314.453125 C 352.878906 315.777344 353.964844 316.980469 355.410156 316.980469 L 373.59375 316.980469 C 375.523438 316.980469 376.847656 315.65625 376.847656 314.089844 C 376.847656 310.839844 373.59375 312.042969 373.59375 301.445312"/><path transform="translate(314.85 359.36)" d="M 1.171875 0 L 1.171875 -7.15625 L 1.828125 -7.15625 L 1.828125 -3.875 L 5.734375 -3.875 L 5.734375 -7.15625 L 6.390625 -7.15625 L 6.390625 0 L 5.734375 0 L 5.734375 -3.296875 L 1.828125 -3.296875 L 1.828125 0 Z M 1.171875 0"/><path transform="translate(322.40 359.36)" d="M 0.46875 0 L 3.28125 -7.15625 L 3.890625 -7.15625 L 6.71875 0 L 6 0 L 5.125 -2.28125 L 2.0625 -2.28125 L 1.171875 0 Z M 2.28125 -2.859375 L 4.90625 -2.859375 L 3.59375 -6.28125 Z M 2.28125 -2.859375"/><path transform="translate(329.58 359.36)" d="M 1.171875 0 L 1.171875 -7.15625 L 1.828125 -7.15625 L 1.828125 0 Z M 1.171875 0"/><path transform="translate(332.57 359.36)" d="M 1.171875 0 L 1.171875 -7.15625 L 3.015625 -7.15625 C 3.484375 -7.15625 3.890625 -7.070312 4.234375 -6.90625 C 4.578125 -6.75 4.84375 -6.519531 5.03125 -6.21875 C 5.21875 -5.914062 5.3125 -5.554688 5.3125 -5.140625 C 5.3125 -4.753906 5.226562 -4.410156 5.0625 -4.109375 C 4.90625 -3.816406 4.679688 -3.582031 4.390625 -3.40625 C 4.109375 -3.226562 3.769531 -3.117188 3.375 -3.078125 L 5.765625 0 L 4.921875 0 L 2.640625 -3.015625 L 1.828125 -3.015625 L 1.828125 0 Z M 1.828125 -3.578125 L 2.859375 -3.578125 C 3.222656 -3.578125 3.535156 -3.640625 3.796875 -3.765625 C 4.066406 -3.890625 4.269531 -4.066406 4.40625 -4.296875 C 4.550781 -4.523438 4.625 -4.796875 4.625 -5.109375 C 4.625 -5.578125 4.46875 -5.941406 4.15625 -6.203125 C 3.84375 -6.472656 3.410156 -6.609375 2.859375 -6.609375 L 1.828125 -6.609375 Z M 1.828125 -3.578125"/><path transform="translate(314.85 373.10)" d="M 1.171875 0 L 1.171875 -7.15625 L 4.78125 -7.15625 L 4.78125 -6.578125 L 1.5625 -6.578125 L 1.828125 -6.765625 L 1.828125 -3.484375 L 1.5625 -3.875 L 4.59375 -3.875 L 4.59375 -3.296875 L 1.5625 -3.296875 L 1.828125 -3.6875 L 1.828125 0 Z M 1.171875 0"/><path transform="translate(319.94 373.10)" d="M 0.46875 0 L 3.28125 -7.15625 L 3.890625 -7.15625 L 6.71875 0 L 6 0 L 5.125 -2.28125 L 2.0625 -2.28125 L 1.171875 0 Z M 2.28125 -2.859375 L 4.90625 -2.859375 L 3.59375 -6.28125 Z M 2.28125 -2.859375"/><path transform="translate(327.12 373.10)" d="M 4.28125 0.140625 C 3.75 0.140625 3.253906 0.046875 2.796875 -0.140625 C 2.335938 -0.328125 1.9375 -0.585938 1.59375 -0.921875 C 1.25 -1.265625 0.976562 -1.660156 0.78125 -2.109375 C 0.59375 -2.554688 0.5 -3.046875 0.5 -3.578125 C 0.5 -4.097656 0.59375 -4.582031 0.78125 -5.03125 C 0.976562 -5.476562 1.25 -5.867188 1.59375 -6.203125 C 1.9375 -6.546875 2.335938 -6.8125 2.796875 -7 C 3.253906 -7.1875 3.75 -7.28125 4.28125 -7.28125 C 4.726562 -7.28125 5.148438 -7.210938 5.546875 -7.078125 C 5.941406 -6.953125 6.289062 -6.773438 6.59375 -6.546875 L 6.28125 -6 C 6.019531 -6.195312 5.722656 -6.351562 5.390625 -6.46875 C 5.054688 -6.582031 4.703125 -6.640625 4.328125 -6.640625 C 3.867188 -6.640625 3.453125 -6.5625 3.078125 -6.40625 C 2.703125 -6.25 2.375 -6.03125 2.09375 -5.75 C 1.820312 -5.46875 1.609375 -5.140625 1.453125 -4.765625 C 1.304688 -4.398438 1.234375 -4.003906 1.234375 -3.578125 C 1.234375 -3.148438 1.304688 -2.75 1.453125 -2.375 C 1.609375 -2 1.820312 -1.671875 2.09375 -1.390625 C 2.375 -1.117188 2.703125 -0.90625 3.078125 -0.75 C 3.453125 -0.59375 3.867188 -0.515625 4.328125 -0.515625 C 4.703125 -0.515625 5.054688 -0.566406 5.390625 -0.671875 C 5.722656 -0.785156 6.019531 -0.945312 6.28125 -1.15625 L 6.59375 -0.59375 C 6.289062 -0.375 5.941406 -0.195312 5.546875 -0.0625 C 5.160156 0.0703125 4.738281 0.140625 4.28125 0.140625 Z M 4.28125 0.140625"/><path transform="translate(334.09 373.10)" d="M 1.171875 0 L 1.171875 -7.15625 L 4.765625 -7.15625 L 4.765625 -6.578125 L 1.828125 -6.578125 L 1.828125 -3.875 L 4.671875 -3.875 L 4.671875 -3.296875 L 1.828125 -3.296875 L 1.828125 -0.578125 L 4.765625 -0.578125 L 4.765625 0 Z M 1.171875 0"/><path transform="translate(314.85 386.84)" d="M 0.859375 0 L 0.859375 -7.15625 L 2.375 -7.15625 C 3.070312 -7.15625 3.613281 -7 4 -6.6875 C 4.382812 -6.375 4.578125 -5.925781 4.578125 -5.34375 C 4.578125 -4.5625 4.234375 -4.023438 3.546875 -3.734375 C 4.078125 -3.660156 4.488281 -3.460938 4.78125 -3.140625 C 5.070312 -2.828125 5.21875 -2.421875 5.21875 -1.921875 C 5.21875 -1.515625 5.125 -1.164062 4.9375 -0.875 C 4.757812 -0.59375 4.503906 -0.375 4.171875 -0.21875 C 3.835938 -0.0703125 3.4375 0 2.96875 0 Z M 1.515625 -3.9375 L 2.265625 -3.9375 C 2.804688 -3.9375 3.222656 -4.050781 3.515625 -4.28125 C 3.804688 -4.519531 3.953125 -4.851562 3.953125 -5.28125 C 3.953125 -5.71875 3.804688 -6.050781 3.515625 -6.28125 C 3.222656 -6.507812 2.804688 -6.625 2.265625 -6.625 L 1.515625 -6.625 Z M 1.515625 -0.53125 L 2.796875 -0.53125 C 3.359375 -0.53125 3.789062 -0.648438 4.09375 -0.890625 C 4.394531 -1.140625 4.546875 -1.488281 4.546875 -1.9375 C 4.546875 -2.382812 4.390625 -2.734375 4.078125 -2.984375 C 3.773438 -3.234375 3.347656 -3.359375 2.796875 -3.359375 L 1.515625 -3.359375 Z M 1.515625 -0.53125"/><path transform="translate(320.47 386.84)" d="M 4.328125 0.140625 C 3.828125 0.140625 3.359375 0.046875 2.921875 -0.140625 C 2.492188 -0.335938 2.113281 -0.601562 1.78125 -0.9375 C 1.445312 -1.28125 1.1875 -1.675781 1 -2.125 C 0.820312 -2.570312 0.734375 -3.054688 0.734375 -3.578125 C 0.734375 -4.085938 0.820312 -4.566406 1 -5.015625 C 1.1875 -5.460938 1.445312 -5.859375 1.78125 -6.203125 C 2.113281 -6.546875 2.492188 -6.8125 2.921875 -7 C 3.359375 -7.1875 3.828125 -7.28125 4.328125 -7.28125 C 4.835938 -7.28125 5.304688 -7.1875 5.734375 -7 C 6.171875 -6.8125 6.554688 -6.546875 6.890625 -6.203125 C 7.222656 -5.859375 7.476562 -5.460938 7.65625 -5.015625 C 7.84375 -4.566406 7.9375 -4.085938 7.9375 -3.578125 C 7.9375 -3.054688 7.84375 -2.570312 7.65625 -2.125 C 7.476562 -1.675781 7.222656 -1.28125 6.890625 -0.9375 C 6.554688 -0.601562 6.171875 -0.335938 5.734375 -0.140625 C 5.304688 0.046875 4.835938 0.140625 4.328125 0.140625 Z M 4.328125 -0.5 C 4.742188 -0.5 5.125 -0.578125 5.46875 -0.734375 C 5.820312 -0.890625 6.128906 -1.109375 6.390625 -1.390625 C 6.660156 -1.671875 6.867188 -1.992188 7.015625 -2.359375 C 7.160156 -2.734375 7.234375 -3.140625 7.234375 -3.578125 C 7.234375 -4.003906 7.160156 -4.40625 7.015625 -4.78125 C 6.867188 -5.15625 6.660156 -5.476562 6.390625 -5.75 C 6.128906 -6.03125 5.820312 -6.25 5.46875 -6.40625 C 5.125 -6.5625 4.742188 -6.640625 4.328125 -6.640625 C 3.921875 -6.640625 3.539062 -6.5625 3.1875 -6.40625 C 2.84375 -6.25 2.535156 -6.03125 2.265625 -5.75 C 2.003906 -5.476562 1.800781 -5.15625 1.65625 -4.78125 C 1.507812 -4.40625 1.4375 -4.003906 1.4375 -3.578125 C 1.4375 -3.140625 1.507812 -2.734375 1.65625 -2.359375 C 1.800781 -1.992188 2.003906 -1.671875 2.265625 -1.390625 C 2.535156 -1.109375 2.84375 -0.890625 3.1875 -0.734375 C 3.539062 -0.578125 3.921875 -0.5 4.328125 -0.5 Z M 4.328125 -0.5"/><path transform="translate(329.14 386.84)" d="M 1.171875 0 L 1.171875 -7.15625 L 2.78125 -7.15625 C 3.28125 -7.15625 3.75 -7.0625 4.1875 -6.875 C 4.632812 -6.695312 5.019531 -6.441406 5.34375 -6.109375 C 5.664062 -5.785156 5.921875 -5.40625 6.109375 -4.96875 C 6.296875 -4.539062 6.390625 -4.078125 6.390625 -3.578125 C 6.390625 -3.066406 6.296875 -2.59375 6.109375 -2.15625 C 5.929688 -1.726562 5.675781 -1.351562 5.34375 -1.03125 C 5.019531 -0.707031 4.640625 -0.453125 4.203125 -0.265625 C 3.765625 -0.0859375 3.289062 0 2.78125 0 Z M 1.828125 -0.59375 L 2.71875 -0.59375 C 3.144531 -0.59375 3.535156 -0.664062 3.890625 -0.8125 C 4.253906 -0.96875 4.566406 -1.179688 4.828125 -1.453125 C 5.097656 -1.722656 5.304688 -2.035156 5.453125 -2.390625 C 5.609375 -2.753906 5.6875 -3.148438 5.6875 -3.578125 C 5.6875 -3.992188 5.609375 -4.382812 5.453125 -4.75 C 5.304688 -5.113281 5.097656 -5.429688 4.828125 -5.703125 C 4.566406 -5.972656 4.253906 -6.179688 3.890625 -6.328125 C 3.523438 -6.484375 3.132812 -6.5625 2.71875 -6.5625 L 1.828125 -6.5625 Z M 1.828125 -0.59375"/><path transform="translate(335.46 386.84)" d="M 2.875 0 L 2.875 -3.09375 L 0.421875 -7.15625 L 1.21875 -7.15625 L 3.203125 -3.796875 L 5.203125 -7.15625 L 6 -7.15625 L 3.53125 -3.09375 L 3.53125 0 Z M 2.875 0"/><path transform="translate(344.11 386.84)" d="M 1.171875 0 L 1.171875 -7.15625 L 3.015625 -7.15625 C 3.484375 -7.15625 3.890625 -7.070312 4.234375 -6.90625 C 4.578125 -6.75 4.84375 -6.519531 5.03125 -6.21875 C 5.21875 -5.914062 5.3125 -5.554688 5.3125 -5.140625 C 5.3125 -4.753906 5.226562 -4.410156 5.0625 -4.109375 C 4.90625 -3.816406 4.679688 -3.582031 4.390625 -3.40625 C 4.109375 -3.226562 3.769531 -3.117188 3.375 -3.078125 L 5.765625 0 L 4.921875 0 L 2.640625 -3.015625 L 1.828125 -3.015625 L 1.828125 0 Z M 1.828125 -3.578125 L 2.859375 -3.578125 C 3.222656 -3.578125 3.535156 -3.640625 3.796875 -3.765625 C 4.066406 -3.890625 4.269531 -4.066406 4.40625 -4.296875 C 4.550781 -4.523438 4.625 -4.796875 4.625 -5.109375 C 4.625 -5.578125 4.46875 -5.941406 4.15625 -6.203125 C 3.84375 -6.472656 3.410156 -6.609375 2.859375 -6.609375 L 1.828125 -6.609375 Z M 1.828125 -3.578125"/><path transform="translate(350.17 386.84)" d="M 1.171875 0 L 1.171875 -7.15625 L 1.828125 -7.15625 L 1.828125 0 Z M 1.171875 0"/><path transform="translate(352.75 386.84)" d="M 2.671875 0 L 2.671875 -6.5625 L 0.484375 -6.5625 L 0.484375 -7.15625 L 5.515625 -7.15625 L 5.515625 -6.5625 L 3.328125 -6.5625 L 3.328125 0 Z M 2.671875 0"/><path transform="translate(358.74 386.84)" d="M 3.546875 0.140625 C 2.722656 0.140625 2.101562 -0.0820312 1.6875 -0.53125 C 1.269531 -0.988281 1.0625 -1.664062 1.0625 -2.5625 L 1.0625 -7.15625 L 1.71875 -7.15625 L 1.71875 -2.703125 C 1.71875 -1.960938 1.867188 -1.410156 2.171875 -1.046875 C 2.472656 -0.691406 2.929688 -0.515625 3.546875 -0.515625 C 4.148438 -0.515625 4.601562 -0.691406 4.90625 -1.046875 C 5.207031 -1.410156 5.359375 -1.960938 5.359375 -2.703125 L 5.359375 -7.15625 L 6.015625 -7.15625 L 6.015625 -2.5625 C 6.015625 -1.664062 5.804688 -0.988281 5.390625 -0.53125 C 4.984375 -0.0820312 4.367188 0.140625 3.546875 0.140625 Z M 3.546875 0.140625"/><path transform="translate(365.82 386.84)" d="M 0.46875 0 L 3.28125 -7.15625 L 3.890625 -7.15625 L 6.71875 0 L 6 0 L 5.125 -2.28125 L 2.0625 -2.28125 L 1.171875 0 Z M 2.28125 -2.859375 L 4.90625 -2.859375 L 3.59375 -6.28125 Z M 2.28125 -2.859375"/><path transform="translate(373.00 386.84)" d="M 1.171875 0 L 1.171875 -7.15625 L 1.828125 -7.15625 L 1.828125 -0.578125 L 4.828125 -0.578125 L 4.828125 0 Z M 1.171875 0"/><path transform="translate(378.30 386.84)" d="M 2.953125 0.140625 C 2.578125 0.140625 2.25 0.0859375 1.96875 -0.015625 C 1.695312 -0.128906 1.460938 -0.265625 1.265625 -0.421875 C 1.066406 -0.585938 0.910156 -0.742188 0.796875 -0.890625 C 0.679688 -1.046875 0.597656 -1.160156 0.546875 -1.234375 L 0.921875 -1.71875 C 0.972656 -1.632812 1.050781 -1.523438 1.15625 -1.390625 C 1.269531 -1.253906 1.40625 -1.113281 1.5625 -0.96875 C 1.726562 -0.832031 1.925781 -0.710938 2.15625 -0.609375 C 2.394531 -0.515625 2.664062 -0.46875 2.96875 -0.46875 C 3.257812 -0.46875 3.519531 -0.519531 3.75 -0.625 C 3.988281 -0.726562 4.179688 -0.882812 4.328125 -1.09375 C 4.472656 -1.300781 4.546875 -1.554688 4.546875 -1.859375 C 4.546875 -2.109375 4.492188 -2.320312 4.390625 -2.5 C 4.296875 -2.675781 4.160156 -2.828125 3.984375 -2.953125 C 3.804688 -3.078125 3.601562 -3.1875 3.375 -3.28125 C 3.15625 -3.382812 2.921875 -3.484375 2.671875 -3.578125 C 2.492188 -3.640625 2.3125 -3.71875 2.125 -3.8125 C 1.9375 -3.90625 1.757812 -4.019531 1.59375 -4.15625 C 1.425781 -4.289062 1.289062 -4.457031 1.1875 -4.65625 C 1.082031 -4.851562 1.03125 -5.085938 1.03125 -5.359375 C 1.03125 -5.617188 1.078125 -5.863281 1.171875 -6.09375 C 1.273438 -6.332031 1.414062 -6.539062 1.59375 -6.71875 C 1.769531 -6.894531 1.976562 -7.03125 2.21875 -7.125 C 2.46875 -7.226562 2.742188 -7.28125 3.046875 -7.28125 C 3.328125 -7.28125 3.585938 -7.234375 3.828125 -7.140625 C 4.066406 -7.046875 4.273438 -6.925781 4.453125 -6.78125 C 4.640625 -6.644531 4.78125 -6.5 4.875 -6.34375 L 4.546875 -5.890625 C 4.460938 -6.023438 4.347656 -6.148438 4.203125 -6.265625 C 4.054688 -6.390625 3.882812 -6.488281 3.6875 -6.5625 C 3.5 -6.644531 3.285156 -6.6875 3.046875 -6.6875 C 2.753906 -6.6875 2.503906 -6.617188 2.296875 -6.484375 C 2.085938 -6.359375 1.929688 -6.195312 1.828125 -6 C 1.722656 -5.800781 1.671875 -5.585938 1.671875 -5.359375 C 1.671875 -5.160156 1.710938 -4.988281 1.796875 -4.84375 C 1.878906 -4.707031 1.988281 -4.585938 2.125 -4.484375 C 2.257812 -4.390625 2.410156 -4.304688 2.578125 -4.234375 C 2.742188 -4.171875 2.910156 -4.109375 3.078125 -4.046875 C 3.359375 -3.941406 3.628906 -3.828125 3.890625 -3.703125 C 4.148438 -3.585938 4.378906 -3.453125 4.578125 -3.296875 C 4.785156 -3.140625 4.945312 -2.945312 5.0625 -2.71875 C 5.175781 -2.488281 5.234375 -2.207031 5.234375 -1.875 C 5.234375 -1.445312 5.132812 -1.082031 4.9375 -0.78125 C 4.738281 -0.476562 4.46875 -0.25 4.125 -0.09375 C 3.78125 0.0625 3.390625 0.140625 2.953125 0.140625 Z M 2.953125 0.140625"/></symbol><symbol id="spau-S" viewBox="0.22 -17.91 15.81 18.30"><path d="M 16.03125 -4.796875 C 16.03125 -9.96875 5.625 -10.90625 5.625 -14.453125 C 5.625 -15.765625 6.828125 -16.375 7.90625 -16.375 C 10.015625 -16.375 10.78125 -14.90625 11.625 -13.5625 C 11.953125 -13.015625 12.4375 -12.75 13.015625 -12.75 C 13.90625 -12.75 14.625 -13.46875 14.625 -14.359375 C 14.625 -14.71875 14.53125 -15.03125 14.3125 -15.3125 C 13.234375 -16.78125 10.625 -17.90625 8.078125 -17.90625 C 5.578125 -17.90625 1.25 -17.0625 1.25 -13.1875 C 1.25 -7.5 11.40625 -6.90625 11.40625 -3 C 11.40625 -1.78125 10.203125 -1.15625 9.203125 -1.15625 C 6.296875 -1.15625 5.21875 -3.15625 4.53125 -4.984375 C 4.171875 -5.921875 3.375 -6.359375 2.609375 -6.359375 C 0.765625 -6.359375 0.21875 -4.40625 0.84375 -3.328125 C 2.609375 -0.21875 6.71875 0.390625 8.671875 0.390625 C 12.78125 0.390625 16.03125 -1.390625 16.03125 -4.796875 Z M 16.03125 -4.796875"/></symbol><symbol id="spau-P" viewBox="0.95 -17.52 15.39 17.52"><path d="M 7.59375 -17.515625 L 1.921875 -17.515625 C 1.34375 -17.515625 0.953125 -17.140625 0.953125 -16.6875 C 0.953125 -15.75 1.921875 -16.078125 1.921875 -13.0625 L 1.921875 -4.453125 C 1.921875 -1.4375 0.953125 -1.78125 0.953125 -0.84375 C 0.953125 -0.390625 1.34375 0 1.921875 0 L 6.5625 0 C 7.140625 0 7.53125 -0.390625 7.53125 -0.84375 C 7.53125 -1.78125 6.5625 -1.4375 6.5625 -4.453125 L 6.5625 -6.1875 L 7.59375 -6.1875 C 12.484375 -6.1875 16.34375 -7.71875 16.34375 -11.84375 C 16.34375 -15.8125 12.484375 -17.515625 7.59375 -17.515625 Z M 6.5625 -7.71875 L 6.5625 -15.96875 L 7.59375 -15.96875 C 10.109375 -15.96875 11.40625 -14.421875 11.40625 -11.84375 C 11.40625 -9.25 10.109375 -7.71875 7.59375 -7.71875 Z M 6.5625 -7.71875"/></symbol><symbol id="spau-A" viewBox="0.23 -17.52 18.11 17.52"><path d="M 16.25 -4.4375 L 10.875 -17.046875 C 10.734375 -17.328125 10.46875 -17.515625 10.15625 -17.515625 L 6.953125 -17.515625 C 6.40625 -17.515625 6.015625 -16.953125 6.234375 -16.421875 L 6.875 -14.90625 L 2.546875 -4.4375 C 1.421875 -1.75 0.234375 -1.75 0.234375 -0.8125 C 0.234375 -0.359375 0.640625 0 1.203125 0 L 2.296875 0 C 2.859375 0 3.265625 -0.359375 3.265625 -0.8125 C 3.265625 -1.75 3.1875 -2.140625 4.140625 -4.4375 L 4.21875 -4.625 L 11.265625 -4.625 L 11.34375 -4.4375 C 12.4375 -1.890625 11.859375 -1.75 11.953125 -0.8125 C 12.03125 -0.125 12.671875 0 13.25 0 L 17.375 0 C 17.921875 0 18.34375 -0.359375 18.34375 -0.8125 C 18.34375 -1.75 17.5 -1.53125 16.25 -4.4375 Z M 4.859375 -6.15625 L 7.6875 -12.984375 L 10.640625 -6.15625 Z M 4.859375 -6.15625"/></symbol><symbol id="spau-U" viewBox="0.84 -17.52 16.84 17.91"><path d="M 16.734375 -6.25 L 16.734375 -13.0625 C 16.734375 -16.078125 17.6875 -15.75 17.6875 -16.6875 C 17.6875 -17.140625 17.3125 -17.515625 16.734375 -17.515625 L 15.203125 -17.515625 C 14.625 -17.515625 14.234375 -17.140625 14.234375 -16.6875 C 14.234375 -15.75 15.203125 -16.078125 15.203125 -13.0625 L 15.203125 -6.25 C 15.203125 -3.234375 13.453125 -1.15625 10.46875 -1.15625 C 8.03125 -1.15625 6.453125 -3.140625 6.453125 -6.421875 L 6.453125 -13.0625 C 6.453125 -16.078125 7.40625 -15.75 7.40625 -16.6875 C 7.40625 -17.140625 7.015625 -17.515625 6.453125 -17.515625 L 1.796875 -17.515625 C 1.21875 -17.515625 0.84375 -17.140625 0.84375 -16.6875 C 0.84375 -15.75 1.796875 -16.078125 1.796875 -13.0625 L 1.796875 -5.65625 C 1.796875 -1.609375 5.515625 0.390625 9.640625 0.390625 C 14.359375 0.390625 16.734375 -2.515625 16.734375 -6.25 Z M 16.734375 -6.25"/></symbol></svg>
+<header class="top" id="top">
+  <a class="xmas-bar js-wa" data-wa="Hola Paula, me interesa la oferta de Navidad del masaje en pareja." href="#" target="_blank" rel="noopener"><span class="star" aria-hidden="true">✦</span><span class="label">Oferta de Navidad</span><span>Masaje en pareja</span><b class="js-xmas-price">Precio especial</b><span class="xmas-cta">Reservar</span></a>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Spau, inicio"><svg viewBox="0 0 151.6 185" role="img"><use href="#spau-mark"/></svg></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#rituales">Rituales</a>
+      <a href="#nilo">Nilo</a>
+      <a href="#pareja">En pareja</a>
+      <a href="#spai">Spai</a>
+      <a href="#carta">Carta</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+    <div class="top-right">
+      <nav class="langs" aria-label="Idioma"><a href="./" hreflang="es" lang="es" aria-current="true">ES</a><a href="ca.html" hreflang="ca" lang="ca">CA</a><a href="en.html" hreflang="en" lang="en">EN</a><a href="fr.html" hreflang="fr" lang="fr">FR</a></nav>
+      <a class="ig" href="https://www.instagram.com/spau.altafulla/" target="_blank" rel="noopener" aria-label="Instagram @spau.altafulla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a class="btn btn-fill js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero panel" id="inicio" style="padding:0">
+    <img class="hero-img" src="img/te-yukiro.webp" alt="Rincón de bienvenida de Spau en Altafulla, con su logo, té y cosmética Yukiro" fetchpriority="high">
+    <div class="wrap">
+      <h1>
+        <span class="label rise">Spa capilar y masajes en Altafulla</span>
+        <span class="display rise d1">Un refugio para parar, <em>soltar</em> y sentir la paz.</span>
+      </h1>
+      <p class="lead rise d2">Rituales de head spa, masajes y belleza con cosmética orgánica, cuencos tibetanos y más de veinte años de manos expertas.</p>
+      <div class="ctas rise d3">
+        <a class="btn btn-fill js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3.5" y="5" width="17" height="15.5" rx="1"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+          Reservar en Treatwell
+        </a>
+        <a class="btn btn-mint js-wa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="hero-meta rise d4">
+        <span><strong class="hstars">★★★★★ 5,0</strong> en Treatwell</span>
+        <span><strong>+20 años</strong> dando masajes</span>
+        <span>Abierto cada día <strong>9:00 – 21:00</strong></span>
+        <span>Carrer de l'Hostal 5, Altafulla</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust panel" aria-label="Spau en cifras">
+    <div class="wrap">
+      <div class="trust-item">
+        <span class="trust-stars" aria-hidden="true"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span>
+        <div class="ring" data-seg="5"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b><span class="count" data-to="5" data-dec="1">5,0</span></b></div>
+        <span class="trust-txt">Valoración en Treatwell</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-kicker">Más de</span>
+        <div class="ring" data-seg="20"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b><span class="count" data-to="20">20</span><small>años</small></b></div>
+        <span class="trust-txt">Dando masajes</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-kicker">Abierto</span>
+        <div class="ring" data-seg="7"><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b><span class="count" data-to="7">7</span><small>días</small></b></div>
+        <span class="trust-txt">A la semana, de 9:00 a 21:00</span>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="rituals panel" id="rituales">
+    <div class="wrap">
+      <div class="rit-intro">
+        <div class="sec-head">
+          <p class="label">Rituales para descender, purificarte y ascender</p>
+          <h2>Cuerpo, rostro y cabello</h2>
+          <p>Nuestros rituales son un viaje por la sabiduría ancestral, de Oriente a África. Una cosmoestética que equilibra la belleza del universo, con plantas y técnicas milenarias de Japón, Corea y la India que avalan nuestra experiencia de más de veinte años.</p>
+        </div>
+        <figure class="dosha">
+          <svg viewBox="0 0 260 400"><circle class="halo" cx="130" cy="200" r="122"/><circle class="halo" cx="130" cy="200" r="104"/><line class="axis" x1="130" y1="20" x2="130" y2="352"/><g class="n n1" transform="translate(130 72)"><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(0.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(22.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(45.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(67.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(90.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(112.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(135.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(157.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(180.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(202.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(225.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(247.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(270.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(292.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(315.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(337.5)"/><circle r="12"/><circle class="dot" r="3"/></g><g class="n n2" transform="translate(130 186)"><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(0.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(45.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(90.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(135.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(180.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(225.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(270.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(315.0)"/><circle r="10"/><circle class="dot" r="3"/></g><g class="n n3" transform="translate(130 296)"><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(0.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(60.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(120.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(180.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(240.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(300.0)"/><circle r="11"/><circle class="dot" r="3"/></g><g class="base" transform="translate(130 372)"><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(-64)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(-32)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(0)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(32)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(64)"/><path d="M-70 0 H70"/></g></svg>
+          <a class="d1" href="#r-cabello"><small>Kesha</small><b>Cabello</b></a>
+          <a class="d2" href="#r-rostro"><small>Mukha</small><b>Rostro</b></a>
+          <a class="d3" href="#r-cuerpo"><small>Sharira</small><b>Cuerpo</b></a>
+        </figure>
+      </div>
+
+      <article class="ritual" id="r-cuerpo">
+        <figure class="arch"><img src="img/cabina.webp" alt="Cabina de masajes de Spau con farolillo rojo y plantas colgantes"></figure>
+        <div class="ritual-text">
+          <p class="label">I · Cuerpo</p>
+          <h3><em>Masajes</em> que te devuelven a ti</h3>
+          <p>Un ritual que libera las tensiones musculares de tu cuerpo mientras desciende el ritmo de tu mente y se armoniza tu energía.</p>
+          <p class="flow">Terapia craneal con Shirodhara · Cuarzos · Cuencos tibetanos · Ventosas · Reflexología podal · Shiatsu</p>
+          <ul>
+            <li><span>Masaje terapéutico · 1 h / 90 min</span><span>50 · 70 €</span></li>
+            <li><span>Masaje detox · 1 h</span><span>55 €</span></li>
+            <li><span>Masaje renovación · 1 h</span><span>55 €</span></li>
+            <li><span>Ritual spa purificación · 90 min</span><span>85 €</span></li>
+            <li><span>Pedicura spa · 1 h</span><span>40 €</span></li>
+            <li class="hl"><span><a href="#pareja">Masaje en pareja</a> <i class="badge">Navidad</i></span><span class="js-xmas-price">Precio especial</span></li>
+          </ul>
+          <a class="more js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar este ritual</a>
+        </div>
+      </article>
+
+      <article class="ritual" id="r-rostro">
+        <figure class="arch"><img src="img/sala.webp" alt="Sala de Spau con camilla, rincón de té y plantas"></figure>
+        <div class="ritual-text">
+          <p class="label">II · Rostro</p>
+          <h3>Rituales <em>faciales</em></h3>
+          <p>Masaje Kobido en los músculos del rostro y la fascia que lo rodea, y una limpieza holística con shiatsu y cosmética orgánica Karicia, que une ciencia y alquimia. Tu piel queda limpia, nutrida e hidratada, y tu estructura facial, relajada.</p>
+          <p class="note">Todos nuestros rituales de rostro se acompañan de Shirodhara, la técnica ayurvédica en la que el aceite cae gota a gota sobre el entrecejo para relajar la zona y la mente.</p>
+          <ul>
+            <li><span>Masaje Kobido · 1 h</span><span>45 €</span></li>
+            <li><span>Limpieza y cosmética facial holística · 1 h</span><span>55 €</span></li>
+          </ul>
+          <a class="more js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar este ritual</a>
+        </div>
+      </article>
+
+      <article class="ritual" id="r-cabello">
+        <figure class="arch"><img src="img/head-spa.webp" alt="Cabina de head spa de Spau con cuencos tibetanos y luz cálida"></figure>
+        <div class="ritual-text">
+          <p class="label">III · Cabello</p>
+          <h3>Spa <em>capilar</em></h3>
+          <p>Rituales japoneses y barros que limpian, calman y reconstruyen el cabello y el cuero cabelludo, y coloración con plantas que respeta tu cabello y tu salud.</p>
+          <p class="flow">KUBO · Algas · Barros · Plantas tintóreas</p>
+          <ul>
+            <li><span>Spa capilar con KUBO · 1 h</span><span>50 €</span></li>
+            <li><span>Spa capilar con KUBO y masaje corporal · 90 min</span><span>75 €</span></li>
+            <li><span>Barros para el cuero cabelludo · 1 h</span><span>55 €</span></li>
+            <li><span>Coloración vegetal</span><span>Según valoración</span></li>
+          </ul>
+          <a class="more js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar este ritual</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="nilo panel" id="nilo">
+    <div class="corners gold" aria-hidden="true"><svg class="c1" viewBox="0 0 15.81 18.3"><use href="#spau-S"/></svg><svg class="c2" viewBox="0 0 15.39 17.52"><use href="#spau-P"/></svg><svg class="c3" viewBox="0 0 18.11 17.52"><use href="#spau-A"/></svg><svg class="c4" viewBox="0 0 16.84 17.91"><use href="#spau-U"/></svg></div>
+    <div class="wrap">
+      <div class="nilo-text">
+        <p class="label">Rituales corporales · Inspiración egipcia</p>
+        <h2>Rituales del <em class="gold-text">Nilo</em></h2>
+        <p class="nilo-lead">Déjate llevar por la magia del Nilo. Descubre nuestros rituales corporales de inspiración egipcia, donde la tradición ancestral se encuentra con la pureza del bienestar para renovar cuerpo y espíritu.</p>
+        <ol class="nilo-steps">
+          <li><b>I</b><strong>Barro</strong><span>Arcillas y barros minerales que purifican, alisan y devuelven a la piel su calor natural.</span></li>
+          <li><b>II</b><strong>Plantas</strong><span>Aceites y extractos botánicos orgánicos, como los que usaban las reinas del Nilo, que nutren y perfuman.</span></li>
+          <li><b>III</b><strong>Ritual</strong><span>Exfoliación, envoltura y masaje lento en penumbra, con un té caliente para volver poco a poco.</span></li>
+        </ol>
+        <div class="ctas">
+          <a class="btn btn-gold js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar un ritual</a>
+          <a class="btn btn-line js-wa" href="#" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        </div>
+      </div>
+      <figure class="nilo-art">
+        <div class="arch"><img src="img/nilo-esfinge.webp" alt="Esfinge egipcia con tocado dorado, inspiración de los rituales corporales de Spau" loading="lazy"></div>
+        <figcaption>Hair · Face · Body rituals</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="pareja panel" id="pareja">
+    <div class="corners" aria-hidden="true"><svg class="c1" viewBox="0 0 15.81 18.3"><use href="#spau-S"/></svg><svg class="c2" viewBox="0 0 15.39 17.52"><use href="#spau-P"/></svg><svg class="c3" viewBox="0 0 18.11 17.52"><use href="#spau-A"/></svg><svg class="c4" viewBox="0 0 16.84 17.91"><use href="#spau-U"/></svg></div>
+    <div class="wrap">
+      <div class="pareja-text">
+        <p class="label">Oferta de Navidad · Para dos</p>
+        <h2>Ritual en <em>pareja</em></h2>
+        <p class="pareja-lead">Comparte la calma. Un ritual para dos en la misma cabina y al mismo tiempo, con luz tenue y todo el tiempo del mundo.</p>
+        <p class="xmas-pill"><span>Masaje en pareja de Navidad</span><b class="js-xmas-price">Precio especial</b></p>
+        <ul class="pareja-list">
+          <li>Misma cabina, mismo momento</li>
+          <li>Para parejas, amigas, madre e hija…</li>
+          <li>El regalo perfecto para estas Navidades</li>
+        </ul>
+        <div class="ctas">
+          <a class="btn btn-mint js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar en pareja</a>
+          <a class="btn btn-line js-wa" href="#" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        </div>
+      </div>
+      <div class="pareja-art" aria-hidden="true">
+        <svg viewBox="0 0 360 380">
+          <path class="a1" d="M40 370 V170 a90 90 0 0 1 180 0 V370"/>
+          <path class="a2" d="M140 370 V170 a90 90 0 0 1 180 0 V370"/>
+          <line x1="10" y1="370" x2="350" y2="370"/>
+        </svg>
+        <span class="two">2</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="spai panel" id="spai">
+    <div class="corners gold" aria-hidden="true"><svg class="c1" viewBox="0 0 15.81 18.3"><use href="#spau-S"/></svg><svg class="c2" viewBox="0 0 15.39 17.52"><use href="#spau-P"/></svg><svg class="c3" viewBox="0 0 18.11 17.52"><use href="#spau-A"/></svg><svg class="c4" viewBox="0 0 16.84 17.91"><use href="#spau-U"/></svg></div>
+    <div class="wrap">
+      <div class="spai-art" aria-hidden="true">
+        <div class="spai-arches"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="spai-five gold-text">5<small>personas como máximo</small></div>
+      </div>
+      <div class="spai-text">
+        <p class="label">Nuevo · Spa privado</p>
+        <h2>Spai, tu <em>spa privado</em></h2>
+        <p class="spai-lead">Alquila Spau solo para vosotros. Ven con hasta cinco personas, cerramos la puerta y el espacio es vuestro: cada uno elige su tratamiento y el tiempo corre más despacio.</p>
+        <ul class="spai-list">
+          <li>De 2 a 5 personas, con el spa en exclusiva</li>
+          <li>Tratamientos a elegir: spa capilar, masajes, facial o rituales del Nilo</li>
+          <li>Ideal para cumpleaños, despedidas o un día entre amigas</li>
+        </ul>
+        <div class="ctas">
+          <a class="btn btn-gold js-wa" data-wa="Hola Paula, me gustaría información sobre Spai, el spa privado para grupos." href="#" target="_blank" rel="noopener">Pedir presupuesto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="carta panel" id="carta">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">La carta</p>
+        <h2>Todos los tratamientos</h2>
+        <p>Precios por sesión. Si dudas qué elegir, escríbenos y te recomendamos un ritual.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Categorías de tratamientos">
+        <button class="tab" role="tab" id="tab-todos" aria-selected="true" data-cat="todos">Todos</button>
+        <button class="tab" role="tab" id="tab-cuerpo" aria-selected="false" data-cat="cuerpo">Cuerpo</button>
+        <button class="tab" role="tab" id="tab-rostro" aria-selected="false" data-cat="rostro">Rostro</button>
+        <button class="tab" role="tab" id="tab-cabello" aria-selected="false" data-cat="cabello">Cabello</button>
+        <button class="tab" role="tab" id="tab-spai" aria-selected="false" data-cat="spai">Spai</button>
+      </div>
+      <div class="menu" id="menu" role="tabpanel" aria-live="polite"></div>
+      <p class="carta-note"><strong>Llega puntual.</strong> La hora de tu cita es la de llegada al centro. Te rogamos llegar en punto para no solaparte con los tratamientos anteriores ni posteriores.</p>
+      <div class="carta-foot">
+        <span>Pago con tarjeta o efectivo · Atendemos en castellano y català</span>
+        <a class="btn btn-fill js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Ver disponibilidad</a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="visit panel" id="visitanos">
+    <div class="wrap">
+      <figure class="arch"><img src="img/fachada.webp" alt="Fachada de piedra de Spau en Carrer de l'Hostal, Altafulla"></figure>
+      <div>
+        <p class="label">Visítanos</p>
+        <h2>Te esperamos en <em>Altafulla</em></h2>
+        <dl class="info">
+          <div><dt>Dirección</dt><dd>Carrer de l'Hostal 5, 43893 Altafulla, Tarragona<br><a href="https://www.google.com/maps/search/?api=1&query=Carrer%20de%20l%27Hostal%205%20Altafulla%2043893" target="_blank" rel="noopener">Cómo llegar</a></dd></div>
+          <div><dt>Horario</dt><dd>Lunes a domingo, de 9:00 a 21:00, con cita previa</dd></div>
+          <div><dt>En bus</dt><dd>A 5 minutos a pie de la parada Piscines Altafulla</dd></div>
+          <div><dt>Cerca de</dt><dd>Torredembarra, Tamarit y Tarragona</dd></div>
+        </dl>
+        <div class="ctas">
+          <a class="btn btn-fill js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar cita</a>
+          <a class="btn btn-mint js-wa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-line" href="https://www.instagram.com/spau.altafulla/" target="_blank" rel="noopener" style="color:var(--on-ink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>Instagram</a>
+        </div>
+        <p class="phone-line">WhatsApp <b id="phone">+34 600 000 000</b><span class="tag">provisional</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq panel" id="preguntas">
+    <div class="wrap">
+      <div class="sec-head" style="margin-bottom:40px">
+        <p class="label">Antes de venir</p>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <details>
+        <summary>¿Qué es un spa capilar o head spa?</summary>
+        <p>Es un ritual para el cuero cabelludo y el cabello que combina limpieza profunda, barros o mascarillas, masaje craneal y tratamientos reparadores. En Spau lo hacemos con cosmética orgánica Yukiro y keratina KUBO. Relaja la mente y deja el cabello más sano y brillante.</p>
+      </details>
+      <details>
+        <summary>¿Qué masaje me conviene si tengo contracturas?</summary>
+        <p>El masaje terapéutico, de 1 hora o 90 minutos, libera la tensión muscular con técnicas como ventosas, reflexología podal, shiatsu o terapia craneal con Shirodhara, que también ayuda con las migrañas.</p>
+      </details>
+      <details>
+        <summary>¿Cómo reservo cita en Spau?</summary>
+        <p>Reserva online a cualquier hora en Treatwell, o escríbenos por WhatsApp. Abrimos todos los días de 9:00 a 21:00 con cita previa.</p>
+      </details>
+      <details>
+        <summary>¿A qué hora tengo que llegar?</summary>
+        <p>La hora de tu cita es la de llegada al centro. Te rogamos llegar en punto para no solaparte con los tratamientos anteriores ni posteriores.</p>
+      </details>
+      <details>
+        <summary>¿Puedo venir en pareja?</summary>
+        <p>Sí. El masaje en pareja es para dos personas en la misma cabina y al mismo tiempo, y en Navidad tiene precio especial. Puedes reservarlo en Treatwell o escribirnos por WhatsApp y te lo organizamos. También es un regalo perfecto.</p>
+      </details>
+      <details>
+        <summary>¿Puedo alquilar el spa para un grupo?</summary>
+        <p>Sí, con Spai. Alquilas Spau en exclusiva para hasta cinco personas y cada una elige su tratamiento. Escríbenos por WhatsApp con la fecha y el número de personas y te preparamos un presupuesto.</p>
+      </details>
+      <details>
+        <summary>¿Vengo desde Torredembarra o Tarragona?</summary>
+        <p>Spau está en Carrer de l'Hostal 5, en Altafulla, a pocos minutos de Torredembarra, Tamarit y Tarragona, y a 5 minutos a pie de la parada de bus Piscines.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot panel">
+  <div class="wrap">
+    <div class="foot-poster"><div class="corners" aria-hidden="true"><svg class="c1" viewBox="0 0 15.81 18.3"><use href="#spau-S"/></svg><svg class="c2" viewBox="0 0 15.39 17.52"><use href="#spau-P"/></svg><svg class="c3" viewBox="0 0 18.11 17.52"><use href="#spau-A"/></svg><svg class="c4" viewBox="0 0 16.84 17.91"><use href="#spau-U"/></svg></div><a class="logo" href="#inicio" aria-label="Spau · Hair, face, body rituals"><svg viewBox="0 0 160 205" role="img"><use href="#spau-lockup"/></svg></a></div>
+    <div class="foot-cols">
+      <div><h3>Spau</h3><p>Spa capilar y masajes<br>en Altafulla, Tarragona</p></div>
+      <div><h3>Dónde</h3><p>Carrer de l'Hostal 5<br>43893 Altafulla</p></div>
+      <div><h3>Reservas</h3><a class="js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Treatwell</a><a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/spau.altafulla/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Spau · Altafulla</span><span>Lunes a domingo · 9:00 – 21:00</span></div>
+  </div>
+</footer>
+
+<div class="float">
+<a class="wa-dot ig-dot" href="https://www.instagram.com/spau.altafulla/" target="_blank" rel="noopener" aria-label="Instagram @spau.altafulla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a class="wa-dot js-wa" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg></a>
+<a class="wa js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener" aria-label="Reservar en Treatwell">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>
+  <span>Reservar en Treatwell</span>
+</a>
+</div>
+
+<div class="mbar">
+  <a class="btn btn-fill js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">Reservar cita</a>
+  <a class="btn ig-m" href="https://www.instagram.com/spau.altafulla/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></a>
+  <a class="btn wa-m js-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
+</div>
+
+<script>
+// ---- Configuración: número de WhatsApp en formato internacional, solo dígitos ----
+const WHATSAPP = "34600000000"; // PROVISIONAL, pendiente de Paula
+// ---- Oferta de Navidad: precio del masaje en pareja. Vacío = "Precio especial" ----
+const XMAS_PRICE = ""; // p. ej. "90 €"
+const WA_TEXT = "Hola Paula, me gustaría reservar o pedir información sobre los rituales de Spau.";
+document.querySelectorAll(".js-wa").forEach(a => { a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(a.dataset.wa || WA_TEXT); });
+
+// Cabecera: transparente sobre el hero, sólida al bajar
+const header = document.getElementById("top");
+const onScroll = () => header.classList.toggle("solid", scrollY > 60);
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+// Carta (catálogo "Rituales para descender, purificarte y ascender", diciembre 2026)
+const MENU = [
+  {cat:"cuerpo", name:"Masaje en pareja · Oferta de Navidad", meta:"Masaje terapéutico para dos, en la misma cabina y al mismo tiempo", price:"Precio especial", xmas:true},
+  {cat:"spai", name:"Spai · spa privado", meta:"El espacio en exclusiva para hasta 5 personas", price:"Consultar", featured:true},
+  {cat:"cuerpo", name:"Masaje terapéutico", meta:"Terapia craneal con Shirodhara, cuarzos, cuencos tibetanos, ventosas, reflexología podal y shiatsu · 1 h 50 € · 90 min 70 €", price:"desde 50 €"},
+  {cat:"cuerpo", name:"Masaje detox", meta:"Aceites esenciales en zonas de celulitis, con ventosas o maderoterapia · 1 h · Con presoterapia (25 min) +20 €", price:"55 €"},
+  {cat:"cuerpo", name:"Masaje renovación", meta:"Exfoliación corporal y facial con sal marina y romero, y masaje con aceite de almendras orgánico · 1 h", price:"55 €"},
+  {cat:"cuerpo", name:"Ritual spa purificación", meta:"Envoltura de barros con algas y plantas, exfoliación, masaje activador y ventosas o maderoterapia · 90 min · Con presoterapia (25 min) +20 €", price:"85 €"},
+  {cat:"cuerpo", name:"Pedicura spa", meta:"Sales de Epsom, mascarilla y piedras calientes, limado, corte y esmaltado natural · 1 h", price:"40 €"},
+  {cat:"cuerpo", name:"Depilación con cera", meta:"Cera caliente y templada (cera de azúcar)", price:"Consultar"},
+  {cat:"rostro", name:"Masaje Kobido", meta:"Músculos del rostro, fascia, cervicales y pectoral. Opción de masaje intrabucal para ATM y bruxismo · 1 h", price:"45 €"},
+  {cat:"rostro", name:"Limpieza y cosmética facial holística", meta:"Shiatsu y técnicas orientales con cosmética orgánica Karicia. Estimula el colágeno de forma natural · 1 h", price:"55 €"},
+  {cat:"cabello", name:"Spa capilar con KUBO", meta:"Ritual japonés que reconstruye el cabello con algas · 1 h 50 € · 90 min con masaje corporal 75 €", price:"desde 50 €"},
+  {cat:"cabello", name:"Barros para el cuero cabelludo", meta:"Limpia, calma y fortalece, y aporta luminosidad. Para irritación, descamación o caspa · 1 h", price:"55 €"},
+  {cat:"cabello", name:"Coloración vegetal", meta:"Para cabellos con canas, con plantas tintóreas, pigmentos y minerales", price:"Según valoración"},
+  {cat:"cabello", name:"Tratamientos anticaída", meta:"Te asesoramos y te recomendamos el tuyo", price:"Consultar"}
+];
+if (XMAS_PRICE) MENU[0].price = XMAS_PRICE;
+document.querySelectorAll(".js-xmas-price").forEach(el => { if (XMAS_PRICE) el.textContent = XMAS_PRICE; });
+const menuEl = document.getElementById("menu");
+function renderMenu(cat){
+  menuEl.innerHTML = MENU.filter(i => cat === "todos" || i.cat === cat).map(i =>
+    `<div class="item${i.featured ? " featured" : ""}${i.xmas ? " xmas" : ""}"><h3>${i.name}</h3><span class="dots"></span><span class="price">${i.price}</span><span class="meta">${i.meta}</span></div>`).join("");
+}
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
+  document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x === t));
+  renderMenu(t.dataset.cat);
+}));
+renderMenu("todos");
+
+// Secciones apiladas: cada una se queda quieta y la siguiente sube por encima
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const panels = [...document.querySelectorAll(".panel")];
+function layoutPanels(){
+  const vh = innerHeight;
+  panels.forEach((p,i) => { p.style.zIndex = i + 1; p.style.top = Math.min(0, vh - p.offsetHeight) + "px"; });
+  depth();
+}
+let ticking = false;
+function depth(){
+  ticking = false;
+  const vh = innerHeight;
+  for (let i = 0; i < panels.length - 1; i++){
+    const t = panels[i+1].getBoundingClientRect().top;
+    const k = Math.max(0, Math.min(1, 1 - t / vh));
+    const p = panels[i];
+    if (k <= 0 || k >= 1){ p.style.filter = ""; p.style.transform = ""; continue; }
+    p.style.filter = "brightness(" + (1 - .45*k).toFixed(3) + ")";
+    p.style.transform = reduce ? "" : "scale(" + (1 - .05*k).toFixed(4) + ")";
+  }
+}
+addEventListener("scroll", () => { if (!ticking){ ticking = true; requestAnimationFrame(depth); } }, {passive:true});
+addEventListener("resize", layoutPanels);
+document.querySelectorAll("details").forEach(d => d.addEventListener("toggle", layoutPanels));
+document.fonts && document.fonts.ready.then(layoutPanels);
+addEventListener("load", layoutPanels);
+layoutPanels();
+
+// Cifras: anillos, estrellas y números que se animan cada vez que aparecen
+const trust = document.querySelector(".trust");
+const rings = [...trust.querySelectorAll(".ring")];
+rings.forEach(r => {
+  const n = +r.dataset.seg, gap = n > 10 ? 4 : 9, R = 92, svg = r.querySelector("svg");
+  for (let i = 0; i < n; i++){
+    const a0 = (i / n) * 360 + gap/2, a1 = ((i + 1) / n) * 360 - gap/2;
+    const pt = a => [100 + R*Math.cos(a*Math.PI/180), 100 + R*Math.sin(a*Math.PI/180)];
+    const [x0,y0] = pt(a0), [x1,y1] = pt(a1);
+    const path = document.createElementNS("http://www.w3.org/2000/svg","path");
+    path.setAttribute("d", `M${x0.toFixed(2)} ${y0.toFixed(2)} A${R} ${R} 0 ${a1-a0>180?1:0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}`);
+    path.classList.add("on");
+    svg.appendChild(path);
+  }
+});
+let timers = [];
+function resetCounts(){
+  timers.forEach(clearTimeout); timers = [];
+  trust.classList.add("pre");
+  trust.querySelectorAll(".trust-stars i").forEach(s => s.classList.add("off"));
+  trust.querySelectorAll(".ring path").forEach(p => p.classList.remove("on"));
+  rings.forEach(r => r.classList.remove("lit"));
+  trust.querySelectorAll(".count").forEach(el => el.textContent = (0).toFixed(+(el.dataset.dec||0)).replace(".", ","));
+}
+function runCounts(){
+  const dur = 2000;
+  trust.classList.remove("pre");
+  trust.querySelectorAll(".trust-stars i").forEach((s,i) => timers.push(setTimeout(() => s.classList.remove("off"), 300 + i*(dur-300)/5)));
+  rings.forEach(r => {
+    const segs = [...r.querySelectorAll("path")];
+    segs.forEach((p,i) => timers.push(setTimeout(() => p.classList.add("on"), 300 + i*(dur-300)/segs.length)));
+    timers.push(setTimeout(() => r.classList.add("lit"), 300));
+  });
+  trust.querySelectorAll(".count").forEach(el => {
+    const to = +el.dataset.to, dec = +(el.dataset.dec || 0), t0 = performance.now() + 300;
+    const fmt = v => v.toFixed(dec).replace(".", ",");
+    (function step(now){
+      const k = Math.max(0, Math.min(1, (now - t0) / (dur - 300))), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fmt(to * e);
+      if (k < 1) requestAnimationFrame(step);
+    })(performance.now());
+  });
+}
+if (!reduce && "IntersectionObserver" in window){
+  let shown = false;
+  new IntersectionObserver(es => {
+    const e = es[0];
+    if (e.isIntersecting && e.intersectionRatio >= .3 && !shown){ shown = true; resetCounts(); requestAnimationFrame(() => requestAnimationFrame(runCounts)); }
+    else if (!e.isIntersecting && shown){ shown = false; resetCounts(); }
+  }, {threshold:[0,.3]}).observe(trust);
+}
+</script>

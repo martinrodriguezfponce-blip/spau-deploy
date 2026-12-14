@@ -369,3 +369,9 @@ T.update({
 "Tratamientos anticaída": ("Tractaments anticaiguda", "Hair loss treatments", "Soins antichute"),
 "Te asesoramos y te recomendamos el tuyo": ("T'assessorem i et recomanem el teu", "We'll advise you and recommend the right one", "Nous vous conseillons le soin adapté"),
 })
+T.update({
+"Masaje terapéutico de espalda en una cabina de Spau": ("Massatge terapèutic d'esquena en una cabina de Spau", "Therapeutic back massage in a treatment room at Spau", "Massage thérapeutique du dos dans une cabine de Spau"),
+"Ritual facial con rodillo en Spau": ("Ritual facial amb corró a Spau", "Facial ritual with a roller at Spau", "Rituel visage au rouleau chez Spau"),
+"Tratamiento de barros en el cabello y el cuero cabelludo en Spau": ("Tractament de fangs al cabell i el cuir cabellut a Spau", "Clay treatment for the hair and scalp at Spau", "Soin aux argiles des cheveux et du cuir chevelu chez Spau"),
+"Paula frente a la fachada de piedra de Spau en Carrer de l'Hostal, Altafulla": ("La Paula davant la façana de pedra de Spau al Carrer de l'Hostal, Altafulla", "Paula outside Spau's stone façade on Carrer de l'Hostal, Altafulla", "Paula devant la façade en pierre de Spau, Carrer de l'Hostal, Altafulla"),
+})

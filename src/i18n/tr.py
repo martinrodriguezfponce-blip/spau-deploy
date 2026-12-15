@@ -375,3 +375,22 @@ T.update({
 "Tratamiento de barros en el cabello y el cuero cabelludo en Spau": ("Tractament de fangs al cabell i el cuir cabellut a Spau", "Clay treatment for the hair and scalp at Spau", "Soin aux argiles des cheveux et du cuir chevelu chez Spau"),
 "Paula frente a la fachada de piedra de Spau en Carrer de l'Hostal, Altafulla": ("La Paula davant la façana de pedra de Spau al Carrer de l'Hostal, Altafulla", "Paula outside Spau's stone façade on Carrer de l'Hostal, Altafulla", "Paula devant la façade en pierre de Spau, Carrer de l'Hostal, Altafulla"),
 })
+T.update({
+"y sentir la": ("i sentir la", "and feel at", "et retrouver la"),
+"paz.": ("pau.", "peace.", "paix."),
+"Un espacio privado: aquí no compartes la experiencia con nadie más. Rituales de head spa, masajes y belleza con cosmética orgánica, cuencos tibetanos y más de veinte años de manos expertas.":
+ ("Un espai privat: aquí no comparteixes l'experiència amb ningú més. Rituals de head spa, massatges i bellesa amb cosmètica orgànica, bols tibetans i més de vint anys de mans expertes.",
+  "A private space: here you never share the experience with anyone else. Head spa rituals, massages and beauty treatments with organic cosmetics, Tibetan singing bowls and more than twenty years of expert hands.",
+  "Un espace privé : ici, vous ne partagez l'expérience avec personne d'autre. Rituels de head spa, massages et soins beauté avec une cosmétique bio, des bols tibétains et plus de vingt ans de mains expertes."),
+"Espacio": ("Espai", "A", "Espace"),
+"privado": ("privat", "private", "privé"),
+"solo para ti": ("només per a tu", "space just for you", "rien que pour vous"),
+"Masajes": ("Massatges", "Body", "Massages"),
+"corporales": ("corporals", "massages", "corporels"),
+"Ancestrales": ("Ancestrals", "Ancestral", "Ancestraux"),
+"Rituales corporales · Sabiduría ancestral": ("Rituals corporals · Saviesa ancestral", "Body rituals · Ancestral wisdom", "Rituels du corps · Sagesse ancestrale"),
+"Rituales ancestrales": ("Rituals ancestrals", "Ancestral rituals", "Rituels ancestraux"),
+"Barros, plantas y aceites con siglos de sabiduría para renovar cuerpo y espíritu.": ("Fangs, plantes i olis amb segles de saviesa per renovar cos i esperit.", "Clays, plants and oils with centuries of wisdom to renew body and spirit.", "Argiles, plantes et huiles riches de siècles de sagesse pour renouveler le corps et l'esprit."),
+"Aceites y extractos botánicos orgánicos que nutren y perfuman la piel.": ("Olis i extractes botànics orgànics que nodreixen i perfumen la pell.", "Organic botanical oils and extracts that nourish and scent the skin.", "Huiles et extraits botaniques bio qui nourrissent et parfument la peau."),
+"Tratamientos a elegir: spa capilar, masajes, facial o rituales ancestrales": ("Tractaments a escollir: spa capil·lar, massatges, facial o rituals ancestrals", "Choose your treatments: head spa, massages, facials or ancestral rituals", "Soins au choix : spa capillaire, massages, soin du visage ou rituels ancestraux"),
+})

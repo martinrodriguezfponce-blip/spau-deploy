@@ -10,7 +10,7 @@ Precio de la oferta de Navidad: constante `XMAS_PRICE` en el `<script>` de la p�
 
 ## Reservas online (sin Treatwell)
 
-- `reservar.html` (fuente en `src/reservar.html`, con el logo inyectado): página pública `/reservar` en ES/CA/EN/FR.
+- `reservar.html` (copia de `src/reservar.html`): página pública `/reservar` en ES/CA/EN/FR.
 - `admin.html` (fuente en `src/admin.html`): agenda privada en `/admin`, con contraseña (`ADMIN_PASSWORD` en Vercel). Permite ver y anular citas, y bloquear horas o apuntar citas que lleguen por teléfono o Treatwell.
 - `api/`: funciones de Vercel. `api/_config.js` tiene horario, servicios, duraciones, precios, descanso entre citas, antelación mínima, etc.
 - Las citas se guardan en un almacén **Vercel Blob privado** conectado al proyecto (`BLOB_READ_WRITE_TOKEN`).

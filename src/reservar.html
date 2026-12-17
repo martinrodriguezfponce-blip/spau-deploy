@@ -29,7 +29,7 @@ button{font:inherit;color:inherit}
 .top{border-bottom:1px solid var(--rule);background:var(--linen);position:sticky;top:0;z-index:5}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--oxblood)}
-.logo svg{height:40px;width:auto;fill:currentColor}
+.logo img{height:40px;width:auto;display:block}
 .logo span{font-size:.8125rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 .langs{display:flex;gap:2px}
 .langs button{background:none;border:0;padding:6px 8px;font-size:.8125rem;letter-spacing:.16em;cursor:pointer;color:var(--muted)}
@@ -107,11 +107,10 @@ textarea{min-height:90px;resize:vertical}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!--SPAU_MARK--></svg>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo js-home" href="/"><svg viewBox="0 0 151.6 185" role="img" aria-label="Spau"><use href="#spau-mark"/></svg><span>Altafulla</span></a>
+    <a class="logo js-home" href="/"><img src="/favicon.svg" alt="Spau" width="33" height="40"><span>Altafulla</span></a>
     <nav class="langs" aria-label="Idioma">
       <button type="button" data-lang="es">ES</button><button type="button" data-lang="ca">CA</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button>
     </nav>

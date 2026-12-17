@@ -394,3 +394,90 @@ T.update({
 "Aceites y extractos botánicos orgánicos que nutren y perfuman la piel.": ("Olis i extractes botànics orgànics que nodreixen i perfumen la pell.", "Organic botanical oils and extracts that nourish and scent the skin.", "Huiles et extraits botaniques bio qui nourrissent et parfument la peau."),
 "Tratamientos a elegir: spa capilar, masajes, facial o rituales ancestrales": ("Tractaments a escollir: spa capil·lar, massatges, facial o rituals ancestrals", "Choose your treatments: head spa, massages, facials or ancestral rituals", "Soins au choix : spa capillaire, massages, soin du visage ou rituels ancestraux"),
 })
+T.update({
+"Nuestros tratamientos": ("Els nostres tractaments", "Our treatments", "Nos soins"),
+"Rituales para descender, purificarte y ascender": ("Rituals per descendir, purificar-te i ascendir", "Rituals to descend, purify and ascend", "Rituels pour descendre, se purifier et s'élever"),
+"Nuestros rituales spa son una experiencia que te hará viajar a través de sabiduría ancestral desde Oriente hasta África. Una cosmoestética que equilibra la belleza del universo. Plantas y técnicas milenarias japonesas, coreanas y de la India que avalan nuestra experiencia de más de 20 años.":
+ ("Els nostres rituals spa són una experiència que et farà viatjar a través de la saviesa ancestral des d'Orient fins a l'Àfrica. Una cosmoestètica que equilibra la bellesa de l'univers. Plantes i tècniques mil·lenàries japoneses, coreanes i de l'Índia que avalen la nostra experiència de més de 20 anys.",
+  "Our spa rituals are an experience that takes you on a journey through ancestral wisdom, from the East to Africa. A cosmo-aesthetic that balances the beauty of the universe. Age-old Japanese, Korean and Indian plants and techniques, backed by our more than 20 years of experience.",
+  "Nos rituels spa sont une expérience qui vous fera voyager à travers la sagesse ancestrale, de l'Orient jusqu'à l'Afrique. Une cosmo-esthétique qui équilibre la beauté de l'univers. Des plantes et des techniques millénaires japonaises, coréennes et indiennes, fortes de plus de 20 ans d'expérience."),
+"Las horas agendadas son las de llegada al centro, por lo que se ruega llegar en punto para no solaparse con tratamientos anteriores ni posteriores.":
+ ("Les hores agendades són les d'arribada al centre, per la qual cosa es prega arribar puntual per no solapar-se amb tractaments anteriors ni posteriors.",
+  "Booked times are arrival times at the spa, so please arrive on time to avoid overlapping with the treatments before or after yours.",
+  "Les heures réservées sont les heures d'arrivée au centre : merci d'arriver à l'heure pour ne pas empiéter sur les soins précédents ou suivants."),
+"I": ("I","I","I"), "II": ("II","II","II"), "III": ("III","III","III"),
+"Reservar en Treatwell": ("Reservar a Treatwell", "Book on Treatwell", "Réserver sur Treatwell"),
+"Un ritual que liberará las tensiones musculares de tu cuerpo al mismo tiempo que hará que descienda también el ritmo de tu mente y se armonice tu energía, con técnicas como:":
+ ("Un ritual que alliberarà les tensions musculars del teu cos alhora que farà que baixi també el ritme de la teva ment i s'harmonitzi la teva energia, amb tècniques com:",
+  "A ritual that will release the muscle tension in your body while also slowing the rhythm of your mind and harmonising your energy, with techniques such as:",
+  "Un rituel qui libère les tensions musculaires du corps tout en ralentissant le rythme de l'esprit et en harmonisant votre énergie, avec des techniques comme :"),
+"Terapia craneal con ritual ayurvédico Shirodhara para migrañas, terapia con cuarzos, terapia con cuencos tibetanos, ventosas, reflexología podal y acupresión (shiatsu), y reflexología podal que ayuda al sueño y al bienestar general.":
+ ("Teràpia cranial amb ritual ayurvèdic Shirodhara per a migranyes, teràpia amb quars, teràpia amb bols tibetans, ventoses, reflexologia podal i acupressió (shiatsu), i reflexologia podal que ajuda al son i al benestar general.",
+  "Cranial therapy with the Ayurvedic Shirodhara ritual for migraines, crystal therapy, Tibetan singing bowl therapy, cupping, foot reflexology and acupressure (shiatsu), and foot reflexology to support sleep and general wellbeing.",
+  "Thérapie crânienne avec le rituel ayurvédique Shirodhara contre les migraines, thérapie aux quartz, thérapie aux bols tibétains, ventouses, réflexologie plantaire et acupression (shiatsu), et réflexologie plantaire qui favorise le sommeil et le bien-être général."),
+"Sesión de 1 hora": ("Sessió d'1 hora", "1-hour session", "Séance d'1 heure"),
+"Sesión de 90 min": ("Sessió de 90 min", "90-minute session", "Séance de 90 min"),
+"Masaje activo en zonas de acumulación de celulitis con aceites esenciales que estimulan la circulación y ayudan a la desaparición de tejido graso. Se acompañará de uso de ventosas para drenar o maderoterapia.":
+ ("Massatge actiu a les zones d'acumulació de cel·lulitis amb olis essencials que estimulen la circulació i ajuden a la desaparició del teixit gras. S'acompanyarà de l'ús de ventoses per drenar o maderoteràpia.",
+  "An active massage on areas where cellulite builds up, with essential oils that stimulate circulation and help reduce fatty tissue. Accompanied by cupping for drainage or wood therapy.",
+  "Massage actif sur les zones de cellulite, aux huiles essentielles qui stimulent la circulation et aident à éliminer les tissus graisseux. Accompagné de ventouses drainantes ou de madérothérapie."),
+"Se podrá complementar con 25 min de presoterapia": ("Es pot complementar amb 25 min de pressoteràpia", "Can be combined with 25 min of pressotherapy", "Possibilité d'ajouter 25 min de pressothérapie"),
+"Se podrá completar con 25 min de presoterapia": ("Es pot completar amb 25 min de pressoteràpia", "Can be completed with 25 min of pressotherapy", "Possibilité de compléter avec 25 min de pressothérapie"),
+"+20 €": ("+20 €", "+€20", "+20 €"),
+"Exfoliación corporal y facial con sal de mar, romero y otros aceites esenciales para limpiar la capa superficial y las células muertas, con un acabado de masaje con aceite de almendras orgánico para nutrir la piel, acompañado de aceites esenciales anticelulíticos y drenantes.":
+ ("Exfoliació corporal i facial amb sal de mar, romaní i altres olis essencials per netejar la capa superficial i les cèl·lules mortes, amb un acabat de massatge amb oli d'ametlles orgànic per nodrir la pell, acompanyat d'olis essencials anticel·lulítics i drenants.",
+  "Body and face exfoliation with sea salt, rosemary and other essential oils to cleanse the surface layer and dead skin cells, finished with an organic almond oil massage to nourish the skin, with anti-cellulite and draining essential oils.",
+  "Gommage du corps et du visage au sel marin, au romarin et à d'autres huiles essentielles pour nettoyer la couche superficielle et les cellules mortes, suivi d'un massage à l'huile d'amande bio pour nourrir la peau, avec des huiles essentielles anticellulite et drainantes."),
+"Envoltura corporal con barros compuestos de algas y diferentes plantas para zonas específicas.":
+ ("Embolcall corporal amb fangs compostos d'algues i diferents plantes per a zones específiques.", "Body wrap with clays made of seaweed and different plants for specific areas.", "Enveloppement corporel aux argiles composées d'algues et de différentes plantes pour des zones ciblées."),
+"Todo acompañado de exfoliación corporal, masaje activador y aceites esenciales, ventosas o maderoterapia.":
+ ("Tot acompanyat d'exfoliació corporal, massatge activador i olis essencials, ventoses o maderoteràpia.", "All accompanied by body exfoliation, an activating massage and essential oils, cupping or wood therapy.", "Le tout accompagné d'un gommage du corps, d'un massage activant et d'huiles essentielles, de ventouses ou de madérothérapie."),
+"Lavado de pies con sales de Epsom, que aportan magnesio, y plantas relajantes.":
+ ("Rentat de peus amb sals d'Epsom, que aporten magnesi, i plantes relaxants.", "Foot bath with Epsom salts, which provide magnesium, and relaxing plants.", "Bain de pieds aux sels d'Epsom, riches en magnésium, et aux plantes relaxantes."),
+"Exfoliación e hidratación a base de mascarillas y piedras calientes.":
+ ("Exfoliació i hidratació a base de mascaretes i pedres calentes.", "Exfoliation and hydration with masks and hot stones.", "Gommage et hydratation à base de masques et de pierres chaudes."),
+"Limado y corte básico con retirada de pieles para acabar con un suave esmaltado natural.":
+ ("Llimat i tall bàsic amb retirada de pells per acabar amb un suau esmaltat natural.", "Filing and basic trim with cuticle removal, finished with a soft natural polish.", "Limage et coupe de base avec retrait des cuticules, pour finir par un vernis naturel tout en douceur."),
+"Depilaciones con cera caliente y templada": ("Depilacions amb cera calenta i tèbia", "Hot and warm waxing", "Épilations à la cire chaude et tiède"),
+"Cera de azúcar.": ("Cera de sucre.", "Sugar wax.", "Cire au sucre."),
+"Precio": ("Preu", "Price", "Prix"),
+"Masaje en los músculos del rostro acompañado de tratamiento de la fascia que lo rodea: la zona de cervicales y pectoral, o incluso la zona dorsal si se requiere.":
+ ("Massatge als músculs del rostre acompanyat de tractament de la fàscia que l'envolta: la zona de cervicals i pectoral, o fins i tot la zona dorsal si cal.",
+  "Massage of the facial muscles together with treatment of the surrounding fascia: the neck and chest area, or even the upper back if needed.",
+  "Massage des muscles du visage accompagné d'un travail du fascia qui l'entoure : cervicales et pectoraux, voire le haut du dos si nécessaire."),
+"Podemos trabajar el rostro con masaje intrabucal para aliviar problemas de ATM y bruxismo.":
+ ("Podem treballar el rostre amb massatge intrabucal per alleujar problemes d'ATM i bruxisme.", "We can also work the face with intraoral massage to relieve jaw joint (TMJ) problems and teeth grinding.", "Nous pouvons travailler le visage par massage intrabuccal pour soulager les troubles de l'ATM et le bruxisme."),
+"Ritual facial que combina técnicas de shiatsu y orientales junto con cosmética holística orgánica de la marca Karicia, que combina ciencia con alquimia. Tu piel quedará limpia, nutrida e hidratada y tu estructura facial relajada, estimulando la formación de colágeno de manera natural.":
+ ("Ritual facial que combina tècniques de shiatsu i orientals amb cosmètica holística orgànica de la marca Karicia, que combina ciència i alquímia. La teva pell quedarà neta, nodrida i hidratada i la teva estructura facial relaxada, estimulant la formació de col·lagen de manera natural.",
+  "A facial ritual combining shiatsu and Eastern techniques with organic holistic cosmetics by Karicia, a brand that blends science and alchemy. Your skin will be clean, nourished and hydrated and your facial structure relaxed, naturally stimulating collagen production.",
+  "Rituel du visage qui associe le shiatsu et des techniques orientales à la cosmétique holistique bio de la marque Karicia, entre science et alchimie. Votre peau sera nette, nourrie et hydratée et vos traits détendus, en stimulant naturellement la production de collagène."),
+"Todos nuestros rituales de rostro se acompañan de la técnica ayurvédica Shirodhara para relajar la zona y la mente a través de la caída gota a gota de aceite en la glándula pineal.":
+ ("Tots els nostres rituals de rostre s'acompanyen de la tècnica ayurvèdica Shirodhara per relaxar la zona i la ment a través de la caiguda gota a gota d'oli a la glàndula pineal.",
+  "All our face rituals include the Ayurvedic Shirodhara technique, which relaxes the area and the mind as oil falls drop by drop onto the pineal gland.",
+  "Tous nos rituels visage s'accompagnent de la technique ayurvédique Shirodhara, qui détend la zone et l'esprit grâce à l'huile versée goutte à goutte sur la glande pinéale."),
+"Tratamiento spa capilar con Kubo": ("Tractament spa capil·lar amb Kubo", "Kubo head spa treatment", "Soin spa capillaire Kubo"),
+"Ritual japonés que aporta y reconstruye el cabello a través de algas.": ("Ritual japonès que aporta i reconstrueix el cabell a través d'algues.", "A Japanese ritual that nourishes and rebuilds the hair with seaweed.", "Rituel japonais qui nourrit et reconstruit le cheveu grâce aux algues."),
+"90 min (incluye masaje de todo el cuerpo)": ("90 min (inclou massatge de tot el cos)", "90 min (includes a full-body massage)", "90 min (massage du corps entier inclus)"),
+"Tratamiento de barros para el cuero cabelludo": ("Tractament de fangs per al cuir cabellut", "Scalp clay treatment", "Soin aux argiles pour le cuir chevelu"),
+"Tratamiento que limpia el cuero cabelludo, lo calma y lo fortalece aportando luminosidad. Especialmente indicado para problemas de irritación, descamación o caspa.":
+ ("Tractament que neteja el cuir cabellut, el calma i l'enforteix aportant lluminositat. Especialment indicat per a problemes d'irritació, descamació o caspa.",
+  "A treatment that cleanses, soothes and strengthens the scalp, adding shine. Especially suited to irritation, flaking or dandruff.",
+  "Soin qui nettoie, apaise et fortifie le cuir chevelu en apportant de l'éclat. Particulièrement indiqué en cas d'irritation, de desquamation ou de pellicules."),
+"Coloración del cabello": ("Coloració del cabell", "Hair colouring", "Coloration des cheveux"),
+"Tratamiento de coloración para cabellos con canas a base de plantas tintóreas o pigmentos y minerales respetuosos con el cabello y la salud general.":
+ ("Tractament de coloració per a cabells amb canes a base de plantes tintòries o pigments i minerals respectuosos amb el cabell i la salut general.",
+  "Colouring treatment for grey hair using dye plants or pigments and minerals that respect your hair and your overall health.",
+  "Soin de coloration pour cheveux blancs à base de plantes tinctoriales ou de pigments et minéraux respectueux du cheveu et de la santé."),
+"En función de valoración previa": ("Segons valoració prèvia", "After a prior assessment", "Selon évaluation préalable"),
+"Estaremos encantados de asesorarte y recomendarte.": ("Estarem encantats d'assessorar-te i recomanar-te.", "We'll be happy to advise you and recommend the right treatment.", "Nous serons ravis de vous conseiller et de vous orienter."),
+"Oferta de Navidad: masaje para dos, en la misma cabina y al mismo tiempo.": ("Oferta de Nadal: massatge per a dos, a la mateixa cabina i alhora.", "Christmas offer: a massage for two, in the same room at the same time.", "Offre de Noël : massage à deux, dans la même cabine et en même temps."),
+"Para dos": ("Per a dos", "For two", "Pour deux"),
+"Para dos, en la misma cabina y al mismo tiempo": ("Per a dos, a la mateixa cabina i alhora", "For two, in the same room at the same time", "À deux, dans la même cabine et en même temps"),
+"1 hora 50 € · 90 min 70 €": ("1 hora 50 € · 90 min 70 €", "1 hour €50 · 90 min €70", "1 heure 50 € · 90 min 70 €"),
+"1 hora · Con 25 min de presoterapia +20 €": ("1 hora · Amb 25 min de pressoteràpia +20 €", "1 hour · With 25 min of pressotherapy +€20", "1 heure · Avec 25 min de pressothérapie +20 €"),
+"1 hora": ("1 hora", "1 hour", "1 heure"),
+"90 min · Con 25 min de presoterapia +20 €": ("90 min · Amb 25 min de pressoteràpia +20 €", "90 min · With 25 min of pressotherapy +€20", "90 min · Avec 25 min de pressothérapie +20 €"),
+"1 hora 50 € · 90 min con masaje de todo el cuerpo 75 €": ("1 hora 50 € · 90 min amb massatge de tot el cos 75 €", "1 hour €50 · 90 min with full-body massage €75", "1 heure 50 € · 90 min avec massage du corps entier 75 €"),
+"Para cabellos con canas": ("Per a cabells amb canes", "For grey hair", "Pour cheveux blancs"),
+"Resumen de precios. Encontrarás la descripción completa de cada tratamiento en Cuerpo, Rostro y Cabello.": ("Resum de preus. Trobaràs la descripció completa de cada tractament a Cos, Rostre i Cabell.", "Price summary. You'll find the full description of each treatment under Body, Face and Hair.", "Résumé des prix. Vous trouverez la description complète de chaque soin dans Corps, Visage et Cheveux."),
+})

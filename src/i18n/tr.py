@@ -526,3 +526,17 @@ T.update({
 "Hola Paula, quiero información sobre las tarjetas regalo de Navidad de Spau.": ("Hola Paula, vull informació sobre les targetes regal de Nadal de Spau.", "Hi Paula, I'd like information about the Spau Christmas gift cards.", "Bonjour Paula, je voudrais des informations sur les cartes cadeaux de Noël de Spau."),
 })
 # --- fin Campaña de Navidad ---
+
+# Reserva online propia (sin Treatwell)
+T.update({
+"Reservar online": ("Reservar en línia", "Book online", "Réserver en ligne"),
+"Reserva online": ("Reserva en línia", "Book online", "Réserver en ligne"),
+"Reserva online a cualquier hora desde esta web, o escríbenos por WhatsApp. Abrimos todos los días de 9:00 a 21:00 con cita previa.":
+ ("Reserva en línia a qualsevol hora des d'aquest web, o escriu-nos per WhatsApp. Obrim cada dia de 9:00 a 21:00 amb cita prèvia.",
+  "Book online any time on this website, or message us on WhatsApp. We're open every day from 9 am to 9 pm by appointment.",
+  "Réservez en ligne à toute heure sur ce site, ou écrivez-nous sur WhatsApp. Nous sommes ouverts tous les jours de 9 h à 21 h sur rendez-vous."),
+"Sí. El masaje en pareja es para dos personas en la misma cabina y al mismo tiempo, y en Navidad tiene precio especial. Puedes reservarlo online o escribirnos por WhatsApp y te lo organizamos. También es un regalo perfecto.":
+ ("Sí. El massatge en parella és per a dues persones a la mateixa cabina i alhora, i per Nadal té preu especial. Pots reservar-lo en línia o escriure'ns per WhatsApp i te l'organitzem. També és un regal perfecte.",
+  "Yes. The couples massage is for two people in the same room at the same time, and it has a special price this Christmas. Book it online or message us on WhatsApp and we'll arrange it. It also makes a perfect gift.",
+  "Oui. Le massage en duo se fait à deux, dans la même cabine et en même temps, et il est à prix spécial pour Noël. Réservez en ligne ou écrivez-nous sur WhatsApp et nous l'organisons. C'est aussi un cadeau parfait."),
+})

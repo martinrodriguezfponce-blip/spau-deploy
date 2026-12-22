@@ -23,16 +23,39 @@ export const CATEGORIES = {
   cuerpo: ['Cuerpo', 'Cos', 'Body', 'Corps'],
   rostro: ['Rostro', 'Rostre', 'Face', 'Visage'],
   cabello: ['Cabello', 'Cabell', 'Hair', 'Cheveux'],
+  asesoramiento: ['Asesoramiento', 'Assessorament', 'Consultations', 'Conseils'],
 };
 
-const CONSULTAR = ['Consultar', 'Consultar', 'On request', 'Sur demande'];
-const PRESO = [' + presoterapia', ' + pressoteràpia', ' + pressotherapy', ' + pressothérapie'];
+const CONSULTAR = ['Consultar', 'Consultar', 'On request', 'Sur demande'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
+const PRESO = [' + presoterapia', ' + pressoteràpia', ' + pressotherapy', ' + pressothérapie'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
 const add = (a, b) => a.map((s, i) => s + b[i]);
 
-const T_TERAP = ['Masaje terapéutico', 'Massatge terapèutic', 'Therapeutic massage', 'Massage thérapeutique'];
-const T_DETOX = ['Masaje detox', 'Massatge detox', 'Detox massage', 'Massage détox'];
-const T_PURIF = ['Ritual spa purificación', 'Ritual spa purificació', 'Purifying spa ritual', 'Rituel spa purification'];
-const T_KUBO = ['Spa capilar con Kubo', 'Spa capil·lar amb Kubo', 'Kubo head spa', 'Spa capillaire Kubo'];
+const T_TERAP = ['Masaje terapéutico', 'Massatge terapèutic', 'Therapeutic massage', 'Massage thérapeutique'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
+const T_DETOX = ['Masaje detox', 'Massatge detox', 'Detox massage', 'Massage détox'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
+const T_PURIF = ['Ritual spa purificación', 'Ritual spa purificació', 'Purifying spa ritual', 'Rituel spa purification'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
+const T_PIERNAS = ['Ritual piernas ligeras', 'Ritual cames lleugeres', 'Light legs ritual', 'Rituel jambes légères'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
+const T_KUBO = ['Spa capilar con Kubo', 'Spa capil·lar amb Kubo', 'Kubo head spa', 'Spa capillaire Kubo'  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
+];
 
 export const SERVICES = [
   { id: 'terapeutico-60', cat: 'cuerpo', min: 60, price: '50 €', name: T_TERAP },
@@ -42,8 +65,10 @@ export const SERVICES = [
   { id: 'renovacion-60', cat: 'cuerpo', min: 60, price: '55 €', name: ['Masaje renovación', 'Massatge renovació', 'Renewal massage', 'Massage renouveau'] },
   { id: 'purificacion-90', cat: 'cuerpo', min: 90, price: '85 €', name: T_PURIF },
   { id: 'purificacion-preso', cat: 'cuerpo', min: 115, price: '105 €', name: add(T_PURIF, PRESO) },
+  { id: 'piernas-60', cat: 'cuerpo', min: 60, price: '60 €', name: T_PIERNAS },
+  { id: 'piernas-preso', cat: 'cuerpo', min: 85, price: '80 €', name: add(T_PIERNAS, PRESO) },
   { id: 'pedicura-60', cat: 'cuerpo', min: 60, price: '40 €', name: ['Pedicura spa', 'Pedicura spa', 'Spa pedicure', 'Pédicure spa'] },
-  { id: 'depilacion', cat: 'cuerpo', min: 30, price: CONSULTAR, name: ['Depilación con cera', 'Depilació amb cera', 'Waxing', 'Épilation à la cire'] },
+  { id: 'depilacion', cat: 'cuerpo', min: 30, price: ['Según zonas', 'Segons zones', 'Depends on area', 'Selon les zones'], name: ['Depilación con cera', 'Depilació amb cera', 'Waxing', 'Épilation à la cire'] },
   { id: 'pareja-90', cat: 'cuerpo', min: 90, price: ['Precio especial', 'Preu especial', 'Special price', 'Prix spécial'], name: ['Masaje en pareja (para dos)', 'Massatge en parella (per a dos)', 'Couples massage (for two)', 'Massage en duo (pour deux)'] },
   { id: 'kobido-60', cat: 'rostro', min: 60, price: '45 €', name: ['Masaje Kobido', 'Massatge Kobido', 'Kobido massage', 'Massage Kobido'] },
   { id: 'facial-60', cat: 'rostro', min: 60, price: '55 €', name: ['Limpieza y cosmética facial holística', 'Neteja i cosmètica facial holística', 'Holistic facial cleanse', 'Soin du visage holistique'] },
@@ -52,4 +77,7 @@ export const SERVICES = [
   { id: 'barros-60', cat: 'cabello', min: 60, price: '55 €', name: ['Barros para el cuero cabelludo', 'Fangs per al cuir cabellut', 'Scalp clay treatment', 'Soin aux argiles du cuir chevelu'] },
   { id: 'anticaida', cat: 'cabello', min: 60, price: CONSULTAR, name: ['Tratamiento anticaída', 'Tractament anticaiguda', 'Hair loss treatment', 'Soin antichute'] },
   { id: 'coloracion', cat: 'cabello', min: 90, price: ['Según valoración', 'Segons valoració', 'After assessment', 'Selon évaluation'], name: ['Coloración vegetal del cabello', 'Coloració vegetal del cabell', 'Plant-based hair colouring', 'Coloration végétale'] },
+  { id: 'estiramientos-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Estiramientos personalizados', 'Estiraments personalitzats', 'Personalised stretching', 'Étirements personnalisés'] },
+  { id: 'diagnostico-45', cat: 'asesoramiento', min: 45, price: '30 €', name: ['Diagnóstico de piel y cabello con microcámara', 'Diagnòstic de pell i cabell amb microcàmera', 'Skin and hair micro-camera diagnosis', 'Diagnostic peau et cheveux par microcaméra'] },
+  { id: 'dieta-45', cat: 'asesoramiento', min: 45, price: '35 €', name: ['Dieta personalizada', 'Dieta personalitzada', 'Personalised diet plan', 'Régime personnalisé'] },
 ];

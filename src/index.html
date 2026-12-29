@@ -478,6 +478,9 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
 .vinc{margin-top:12px}
 .vopts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px;font-size:clamp(.95rem,1.15vw,1.05rem);line-height:1.5}
 .vopts li{position:relative;padding-left:26px}
+.vopts .vp{display:block;margin-top:2px;font-family:var(--ff-display);font-size:1.3em;font-weight:500;font-variant-numeric:tabular-nums}
+.vprice{margin:12px 0 0;font-family:var(--ff-display);font-size:clamp(1.15rem,1.5vw,1.35rem);font-weight:500}
+.v-amor .vprice{text-shadow:0 1px 2px rgba(120,50,20,.35)}
 .vopts li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;border-radius:50%;background:#fff}
 .vlist{gap:4px;margin-top:4px}
 .vlist li{padding-left:16px}
@@ -520,7 +523,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
     <div class="wrap">
       <h1>
         <span class="label rise">Spa capilar y masajes en Altafulla</span>
-        <span class="display rise d1">Un refugio para parar, <em>soltar</em> y sentir la <em>paz.</em></span>
+        <span class="display rise d1">Un refugio para <em>parar</em>, <em>soltar</em> y sentir la <em>paz.</em></span>
       </h1>
       <p class="lead rise d2">Un espacio privado: aquí no compartes la experiencia con nadie más. Rituales de head spa, masajes y belleza con cosmética orgánica, cuencos tibetanos y más de veinte años de manos expertas.</p>
       <div class="ctas rise d3">
@@ -559,7 +562,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
           <div class="vbody">
             <p class="vk">Opciones de tratamiento</p>
             <p class="vsub">(elegir solo una)</p>
-            <ul class="vopts"><li>Tratamiento reparador cabello con keratina vegetal.</li><li>Tratamiento reparador cabello con keratina vegetal + masaje de cabeza a pies.</li></ul>
+            <ul class="vopts"><li>Tratamiento reparador cabello con keratina vegetal.<span class="vp">50 €</span></li><li>Tratamiento reparador cabello con keratina vegetal + masaje de cabeza a pies.<span class="vp">75 €</span></li></ul>
             <a class="vbtn js-wa" data-wa="Hola Paula, quiero regalar Esperanza, la tarjeta regalo de Navidad de Spau." href="#" target="_blank" rel="noopener">Regalar por WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-esperanza.webp" alt="" loading="lazy" width="424" height="646">
@@ -570,7 +573,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
           <div class="vbody">
             <p class="vk">Opciones de tratamiento</p>
             <p class="vsub">(elegir solo una)</p>
-            <ul class="vopts"><li>Masaje ritual terapéutico 1 hora.</li><li>Masaje ritual terapéutico 1 hora y media.</li></ul>
+            <ul class="vopts"><li>Masaje ritual terapéutico 1 hora.<span class="vp">50 €</span></li><li>Masaje ritual terapéutico 1 hora y media.<span class="vp">70 €</span></li></ul>
             <a class="vbtn js-wa" data-wa="Hola Paula, quiero regalar Paz, la tarjeta regalo de Navidad de Spau." href="#" target="_blank" rel="noopener">Regalar por WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-paz.webp" alt="" loading="lazy" width="424" height="646">
@@ -581,7 +584,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
           <div class="vbody">
             <p class="vk">Opciones de tratamiento</p>
             <p class="vsub">(elegir solo una)</p>
-            <ul class="vopts"><li>Masaje cráneo-facial Kobido.</li><li>Limpieza facial cosmética holística.</li></ul>
+            <ul class="vopts"><li>Masaje cráneo-facial Kobido.<span class="vp">45 €</span></li><li>Limpieza facial cosmética holística.<span class="vp">55 €</span></li></ul>
             <a class="vbtn js-wa" data-wa="Hola Paula, quiero regalar Alegría, la tarjeta regalo de Navidad de Spau." href="#" target="_blank" rel="noopener">Regalar por WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-alegria.webp" alt="" loading="lazy" width="424" height="646">
@@ -594,6 +597,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
             <p class="vsub">Ritual en pareja · 90 minutos.</p>
             <p class="vinc">Incluye:</p>
             <ul class="vopts vlist"><li>Circuito.</li><li>Pies en sales de Epsom.</li><li>Masaje.</li><li>Spa capilar.</li></ul>
+            <p class="vprice js-amor-price">Precio especial</p>
             <a class="vbtn js-wa" data-wa="Hola Paula, quiero regalar Amor, la tarjeta regalo de Navidad de Spau (ritual en pareja)." href="#" target="_blank" rel="noopener">Regalar por WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-amor.webp" alt="" loading="lazy" width="424" height="646">

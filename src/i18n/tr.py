@@ -647,3 +647,4 @@ T.update({
 "Hair spa": ("Hair spa", "Hair spa", "Hair spa"),
 "Masaje de todo el cuerpo": ("Massatge de tot el cos", "Full-body massage", "Massage du corps entier"),
 })
+T.update({"110&nbsp;€ en total · 55&nbsp;€ por persona": ("110&nbsp;€ en total · 55&nbsp;€ per persona", "€110 in total · €55 per person", "110&nbsp;€ au total · 55&nbsp;€ par personne")})

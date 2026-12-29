@@ -614,3 +614,10 @@ T.update({
 "Dietas personalizadas": ("Dietes personalitzades", "Personalised diet plans", "Régimes personnalisés"),
 "Sesión de asesoramiento · 45 min": ("Sessió d'assessorament · 45 min", "Coaching session · 45 min", "Séance de conseil · 45 min"),
 })
+
+# Portada: "parar" en verde (29 dic)
+T.update({
+"Un refugio para": ("Un refugi per", "A refuge to", "Un refuge pour"),
+"parar": ("aturar-se", "pause", "s'arrêter"),
+"Precio especial": T.get("Precio especial", ("Preu especial", "Special price", "Prix spécial")),
+})

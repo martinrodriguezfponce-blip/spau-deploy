@@ -495,6 +495,9 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
 .vinc{margin-top:12px}
 .vopts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px;font-size:clamp(.95rem,1.15vw,1.05rem);line-height:1.5}
 .vopts li{position:relative;padding-left:26px}
+.vopts .vp{display:block;margin-top:2px;font-family:var(--ff-display);font-size:1.3em;font-weight:500;font-variant-numeric:tabular-nums}
+.vprice{margin:12px 0 0;font-family:var(--ff-display);font-size:clamp(1.15rem,1.5vw,1.35rem);font-weight:500}
+.v-amor .vprice{text-shadow:0 1px 2px rgba(120,50,20,.35)}
 .vopts li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;border-radius:50%;background:#fff}
 .vlist{gap:4px;margin-top:4px}
 .vlist li{padding-left:16px}
@@ -539,7 +542,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
     <div class="wrap">
       <h1>
         <span class="label rise">Spa capil·lar i massatges a Altafulla</span>
-        <span class="display rise d1">Un refugi per aturar-se, <em>deixar anar</em> i sentir la <em>pau.</em></span>
+        <span class="display rise d1">Un refugi per <em>aturar-se</em>, <em>deixar anar</em> i sentir la <em>pau.</em></span>
       </h1>
       <p class="lead rise d2">Un espai privat: aquí no comparteixes l'experiència amb ningú més. Rituals de head spa, massatges i bellesa amb cosmètica orgànica, bols tibetans i més de vint anys de mans expertes.</p>
       <div class="ctas rise d3">
@@ -578,7 +581,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
           <div class="vbody">
             <p class="vk">Opcions de tractament</p>
             <p class="vsub">(triar-ne només una)</p>
-            <ul class="vopts"><li>Tractament reparador del cabell amb queratina vegetal.</li><li>Tractament reparador del cabell amb queratina vegetal + massatge de cap a peus.</li></ul>
+            <ul class="vopts"><li>Tractament reparador del cabell amb queratina vegetal.<span class="vp">50 €</span></li><li>Tractament reparador del cabell amb queratina vegetal + massatge de cap a peus.<span class="vp">75 €</span></li></ul>
             <a class="vbtn js-wa" data-wa="Hola Paula, vull regalar Esperança, la targeta regal de Nadal de Spau." href="#" target="_blank" rel="noopener">Regalar per WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-esperanza.webp" alt="" loading="lazy" width="424" height="646">
@@ -589,7 +592,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
           <div class="vbody">
             <p class="vk">Opcions de tractament</p>
             <p class="vsub">(triar-ne només una)</p>
-            <ul class="vopts"><li>Massatge ritual terapèutic 1 hora.</li><li>Massatge ritual terapèutic 1 hora i mitja.</li></ul>
+            <ul class="vopts"><li>Massatge ritual terapèutic 1 hora.<span class="vp">50 €</span></li><li>Massatge ritual terapèutic 1 hora i mitja.<span class="vp">70 €</span></li></ul>
             <a class="vbtn js-wa" data-wa="Hola Paula, vull regalar Pau, la targeta regal de Nadal de Spau." href="#" target="_blank" rel="noopener">Regalar per WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-paz.webp" alt="" loading="lazy" width="424" height="646">
@@ -600,7 +603,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
           <div class="vbody">
             <p class="vk">Opcions de tractament</p>
             <p class="vsub">(triar-ne només una)</p>
-            <ul class="vopts"><li>Massatge cranio-facial Kobido.</li><li>Neteja facial cosmètica holística.</li></ul>
+            <ul class="vopts"><li>Massatge cranio-facial Kobido.<span class="vp">45 €</span></li><li>Neteja facial cosmètica holística.<span class="vp">55 €</span></li></ul>
             <a class="vbtn js-wa" data-wa="Hola Paula, vull regalar Alegria, la targeta regal de Nadal de Spau." href="#" target="_blank" rel="noopener">Regalar per WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-alegria.webp" alt="" loading="lazy" width="424" height="646">
@@ -613,6 +616,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
             <p class="vsub">Ritual en parella · 90 minuts.</p>
             <p class="vinc">Inclou:</p>
             <ul class="vopts vlist"><li>Circuit.</li><li>Peus en sals d'Epsom.</li><li>Massatge.</li><li>Spa capil·lar.</li></ul>
+            <p class="vprice js-amor-price">Preu especial</p>
             <a class="vbtn js-wa" data-wa="Hola Paula, vull regalar Amor, la targeta regal de Nadal de Spau (ritual en parella)." href="#" target="_blank" rel="noopener">Regalar per WhatsApp</a>
           </div>
           <img class="vbust" src="img/xmas-amor.webp" alt="" loading="lazy" width="424" height="646">

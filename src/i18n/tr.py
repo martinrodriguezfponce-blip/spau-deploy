@@ -621,3 +621,29 @@ T.update({
 "parar": ("aturar-se", "pause", "s'arrêter"),
 "Precio especial": T.get("Precio especial", ("Preu especial", "Special price", "Prix spécial")),
 })
+
+# Cuatro cambios (29 dic)
+T.update({
+"Spa boutique en el centro histórico de Altafulla.": ("Spa boutique al centre històric d'Altafulla.", "A boutique spa in the historic centre of Altafulla.", "Spa boutique dans le centre historique d'Altafulla."),
+"Tu lugar de paz y espacio privado para una atención exclusiva a ti o a tus acompañantes, si decides compartir la experiencia.":
+ ("El teu lloc de pau i espai privat per a una atenció exclusiva a tu o als teus acompanyants, si decideixes compartir l'experiència.",
+  "Your place of peace and a private space for exclusive care, just for you or for your companions if you choose to share the experience.",
+  "Votre lieu de paix et un espace privé pour une attention exclusive, rien que pour vous ou vos accompagnants si vous choisissez de partager l'expérience."),
+"Hair spa / masaje / tratamientos faciales y corporales.": ("Hair spa / massatge / tractaments facials i corporals.", "Hair spa / massage / facial and body treatments.", "Hair spa / massage / soins du visage et du corps."),
+"Especialización y asesoramiento en alta gama de cosmética orgánica y más de 20 años de experiencia en el sector nos avalan.":
+ ("Ens avalen l'especialització i l'assessorament en cosmètica orgànica d'alta gamma i més de 20 anys d'experiència en el sector.",
+  "Our expertise and advice in high-end organic cosmetics, and more than 20 years of experience in the field, speak for us.",
+  "Notre spécialisation et nos conseils en cosmétique bio haut de gamme, et plus de 20 ans d'expérience dans le secteur, sont notre garantie."),
+"para ti y los tuyos": ("per a tu i els teus", "space for you and yours", "pour vous et vos proches"),
+"Rituales para": ("Rituals per", "Rituals to", "Rituels pour"),
+"descender": ("descendir", "descend", "descendre"),
+"purificarte": ("purificar-te", "purify", "se purifier"),
+"ascender": ("ascendir", "ascend", "s'élever"),
+"y": ("i", "and", "et"),
+"90&nbsp;min · 55&nbsp;€ por persona ·": ("90&nbsp;min · 55&nbsp;€ per persona ·", "90&nbsp;min · €55 per person ·", "90&nbsp;min · 55&nbsp;€ par personne ·"),
+"110&nbsp;€ en total": ("110&nbsp;€ en total", "€110 in total", "110&nbsp;€ au total"),
+"El tratamiento incluye:": ("El tractament inclou:", "The treatment includes:", "Le soin comprend :"),
+"Pies en remojo": ("Peus en remull", "Foot soak", "Bain de pieds"),
+"Hair spa": ("Hair spa", "Hair spa", "Hair spa"),
+"Masaje de todo el cuerpo": ("Massatge de tot el cos", "Full-body massage", "Massage du corps entier"),
+})

@@ -130,12 +130,14 @@ em{font-style:italic}
 .hero::after{content:"";position:absolute;inset:0;background:
   linear-gradient(0deg,rgba(43,27,23,.92) 0%,rgba(43,27,23,.72) 34%,rgba(43,27,23,.18) 68%,rgba(43,27,23,.35) 100%),
   linear-gradient(90deg,rgba(43,27,23,.45) 0%,rgba(43,27,23,0) 60%)}
+@media (max-width:700px){.hero::after{background:linear-gradient(0deg,rgba(43,27,23,.92) 0%,rgba(43,27,23,.78) 45%,rgba(43,27,23,.6) 80%,rgba(43,27,23,.45) 100%)}}
 .hero .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:clamp(56px,9vw,104px);display:grid;gap:30px}
 .hero h1{display:grid;gap:22px}
 .hero h1 .label{color:var(--mint);font-family:var(--ff-body);font-weight:400}
 .hero h1 .display{font-size:var(--step-4);line-height:1.02;max-width:12.5ch}
 .hero h1 .display em{color:var(--mint)}
-.hero .lead{max-width:44ch;color:var(--on-ink-muted);font-size:var(--step-1)}
+.hero .lead{max-width:44ch;color:var(--on-ink-muted);font-size:var(--step-1);text-shadow:0 1px 2px rgba(20,12,10,.45),0 0 18px rgba(43,27,23,.7)}
+.hero .lead p+p{margin-top:.5em}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
 .hero-meta{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:22px;padding-top:26px;border-top:1px solid rgba(242,233,222,.22);font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted)}
 .hero-meta strong{color:var(--on-ink);font-weight:400}
@@ -224,7 +226,8 @@ section.panel,footer.panel{position:sticky;top:0;transform-origin:50% 0}
 .pareja h2 em{color:var(--mint)}
 .pareja-lead{font-size:var(--step-1);color:var(--on-ink)}
 .pareja-list{list-style:none;padding:0;margin:0;border-top:1px solid rgba(242,233,222,.22)}
-.pareja-list li{padding:14px 0 14px 26px;border-bottom:1px solid rgba(242,233,222,.22);position:relative;color:var(--on-ink-muted)}
+.pareja-list li{padding:14px 0 14px 26px;border-bottom:1px solid rgba(242,233,222,.22);position:relative;color:rgba(242,233,222,.92)}
+.pareja-inc-t{margin:0 0 6px;color:var(--on-ink)}
 .pareja-list li::before{content:"";position:absolute;left:0;top:1.35em;width:10px;height:10px;border-radius:50%;border:1px solid var(--mint)}
 .pareja .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 .pareja .btn-line{color:var(--on-ink)}
@@ -366,7 +369,7 @@ section.panel,footer.panel{position:sticky;top:0;transform-origin:50% 0}
 .ritual-text .trt li{padding:9px 0;border-bottom:1px dotted var(--rule)}
 .ritual-text .trt li:last-child{border-bottom:0}
 .xmas-trt{background:rgba(142,34,41,.05);border:1px solid rgba(142,34,41,.25);padding:20px 20px 8px;margin-bottom:12px}
-.note-arr{font-size:.92rem;border-left:2px solid var(--gold);padding-left:14px}
+.rit-intro h2 .ox{color:var(--oxblood)}
 @media (max-width:860px){.ritual.full .arch{position:relative;top:auto}}
 .carta-foot{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;margin-top:56px;padding-top:34px;border-top:1px solid rgba(242,233,222,.16);color:var(--on-ink-muted);font-size:.95rem}
 .carta .btn-fill{background:var(--mint);border-color:var(--mint);color:var(--ink)}
@@ -544,7 +547,12 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
         <span class="label rise">Spa capillaire et massages à Altafulla</span>
         <span class="display rise d1">Un refuge pour <em>s'arrêter</em>, <em>lâcher prise</em> et retrouver la <em>paix.</em></span>
       </h1>
-      <p class="lead rise d2">Un espace privé : ici, vous ne partagez l'expérience avec personne d'autre. Rituels de head spa, massages et soins beauté avec une cosmétique bio, des bols tibétains et plus de vingt ans de mains expertes.</p>
+      <div class="lead rise d2">
+        <p>Spa boutique dans le centre historique d'Altafulla.</p>
+        <p>Votre lieu de paix et un espace privé pour une attention exclusive, rien que pour vous ou vos accompagnants si vous choisissez de partager l'expérience.</p>
+        <p>Hair spa / massage / soins du visage et du corps.</p>
+        <p>Notre spécialisation et nos conseils en cosmétique bio haut de gamme, et plus de 20 ans d'expérience dans le secteur, sont notre garantie.</p>
+      </div>
       <div class="ctas rise d3">
         <a class="btn btn-fill js-tw" href="https://www.treatwell.es/establecimiento/spa-capilar-y-masajes-spau/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3.5" y="5" width="17" height="15.5" rx="1"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
@@ -557,7 +565,7 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
       </div>
       <div class="hero-meta rise d4">
         <span><strong class="hstars">★★★★★ 5,0</strong> sur Treatwell</span>
-        <span>Espace <strong>privé</strong> rien que pour vous</span>
+        <span>Espace <strong>privé</strong> pour vous et vos proches</span>
         <span><strong>+20 ans</strong> de massages</span>
         <span>Ouvert tous les jours <strong>9:00 – 21:00</strong></span>
         <span>Carrer de l'Hostal 5, Altafulla</span>
@@ -657,9 +665,8 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
       <div class="rit-intro">
         <div class="sec-head">
           <p class="label">Nos soins</p>
-          <h2>Rituels pour descendre, se purifier et s'élever</h2>
+          <h2>Rituels pour <span class="ox">descendre</span>, <span class="ox">se purifier</span> et <span class="ox">s'élever</span></h2>
           <p>Nos rituels spa sont une expérience qui vous fera voyager à travers la sagesse ancestrale, de l'Orient jusqu'à l'Afrique. Une cosmo-esthétique qui équilibre la beauté de l'univers. Des plantes et des techniques millénaires japonaises, coréennes et indiennes, fortes de plus de 20 ans d'expérience.</p>
-          <p class="note-arr">Les heures réservées sont les heures d'arrivée au centre : merci d'arriver à l'heure pour ne pas empiéter sur les soins précédents ou suivants.</p>
         </div>
         <figure class="dosha">
           <svg viewBox="0 0 260 400"><circle class="halo" cx="130" cy="200" r="122"/><circle class="halo" cx="130" cy="200" r="104"/><line class="axis" x1="130" y1="20" x2="130" y2="352"/><g class="n n1" transform="translate(130 72)"><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(0.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(22.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(45.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(67.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(90.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(112.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(135.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(157.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(180.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(202.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(225.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(247.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(270.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(292.5)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(315.0)"/><path d="M0 -15.0 C 9.0 -25.1 7.2 -38.2 0 -44.0 C -7.2 -38.2 -9.0 -25.1 0 -15.0 Z" transform="rotate(337.5)"/><circle r="12"/><circle class="dot" r="3"/></g><g class="n n2" transform="translate(130 186)"><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(0.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(45.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(90.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(135.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(180.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(225.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(270.0)"/><path d="M0 -12.0 C 10.0 -19.7 8.0 -29.6 0 -34.0 C -8.0 -29.6 -10.0 -19.7 0 -12.0 Z" transform="rotate(315.0)"/><circle r="10"/><circle class="dot" r="3"/></g><g class="n n3" transform="translate(130 296)"><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(0.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(60.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(120.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(180.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(240.0)"/><path d="M0 -12.0 C 13.0 -21.1 10.4 -32.8 0 -38.0 C -10.4 -32.8 -13.0 -21.1 0 -12.0 Z" transform="rotate(300.0)"/><circle r="11"/><circle class="dot" r="3"/></g><g class="base" transform="translate(130 372)"><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(-64)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(-32)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(0)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(32)"/><path d="M0 0.0 C 11.0 -11.9 8.8 -27.2 0 -34.0 C -8.8 -27.2 -11.0 -11.9 0 0.0 Z" transform="rotate(64)"/><path d="M-70 0 H70"/></g></svg>
@@ -812,7 +819,15 @@ details p{color:var(--muted);padding-bottom:26px;max-width:66ch}
         <p class="label">Offre de Noël · Pour deux</p>
         <h2>Rituel en <em>duo</em></h2>
         <p class="pareja-lead">Partagez le calme. Un rituel à deux dans la même cabine et au même moment, sous une lumière tamisée et avec tout le temps du monde.</p>
-        <p class="xmas-pill"><span>Massage en duo de Noël</span><b class="js-xmas-price">Prix spécial</b></p>
+        <p class="xmas-pill"><span>90&nbsp;min · 55&nbsp;€ par personne ·</span><b>110&nbsp;€ au total</b></p>
+        <div class="pareja-inc">
+          <p class="pareja-inc-t">Le soin comprend :</p>
+          <ul class="pareja-list">
+            <li>Bain de pieds</li>
+            <li>Hair spa</li>
+            <li>Massage du corps entier</li>
+          </ul>
+        </div>
         <ul class="pareja-list">
           <li>Même cabine, même moment</li>
           <li>Pour les couples, les amies, mère et fille…</li>

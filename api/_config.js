@@ -48,7 +48,7 @@ export const SERVICES = [
   { id: 'piernas-preso', cat: 'cuerpo', min: 85, price: '80 €', name: add(T_PIERNAS, PRESO) },
   { id: 'pedicura-60', cat: 'cuerpo', min: 60, price: '40 €', name: ['Pedicura spa', 'Pedicura spa', 'Spa pedicure', 'Pédicure spa'] },
   { id: 'depilacion', cat: 'cuerpo', min: 30, price: ['Según zonas', 'Segons zones', 'Depends on area', 'Selon les zones'], name: ['Depilación con cera', 'Depilació amb cera', 'Waxing', 'Épilation à la cire'] },
-  { id: 'pareja-90', cat: 'cuerpo', min: 90, price: ['Precio especial', 'Preu especial', 'Special price', 'Prix spécial'], name: ['Masaje en pareja (para dos)', 'Massatge en parella (per a dos)', 'Couples massage (for two)', 'Massage en duo (pour deux)'] },
+  { id: 'pareja-90', cat: 'cuerpo', min: 90, price: '110 €', name: ['Masaje en pareja (para dos)', 'Massatge en parella (per a dos)', 'Couples massage (for two)', 'Massage en duo (pour deux)'] },
   { id: 'kobido-60', cat: 'rostro', min: 60, price: '45 €', name: ['Masaje Kobido', 'Massatge Kobido', 'Kobido massage', 'Massage Kobido'] },
   { id: 'facial-60', cat: 'rostro', min: 60, price: '55 €', name: ['Limpieza y cosmética facial holística', 'Neteja i cosmètica facial holística', 'Holistic facial cleanse', 'Soin du visage holistique'] },
   { id: 'kubo-60', cat: 'cabello', min: 60, price: '50 €', name: T_KUBO },

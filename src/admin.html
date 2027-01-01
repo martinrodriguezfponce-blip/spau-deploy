@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agenda · Spau</title>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{--linen:#F7F2EB;--sand:#EDE3D6;--ink:#2B1B17;--oxblood:#8E2229;--mint:#AFCDA4;--muted:#76635A;--rule:#D9CBBB;--on-ink:#F2E9DE}
+*{box-sizing:border-box}html,body{margin:0}[hidden]{display:none!important}
+body{background:var(--linen);color:var(--ink);font-family:Jost,Arial,sans-serif;font-weight:300;line-height:1.5}
+.wrap{width:min(100% - 32px,860px);margin-inline:auto;padding-block:28px 60px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:2rem;margin:0 0 4px;color:var(--oxblood)}
+h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:1.25rem;margin:30px 0 10px}
+h2::first-letter{text-transform:uppercase}
+.muted{color:var(--muted)}
+input,select,textarea{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--rule);padding:10px 12px}
+label{display:grid;gap:4px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.btn{font:inherit;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;min-height:44px;padding:0 20px;border:1px solid var(--ink);background:var(--ink);color:var(--on-ink);cursor:pointer}
+.btn.line{background:none;color:var(--ink)}
+.btn.small{min-height:34px;padding:0 12px;font-size:.72rem}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:18px 0}
+.card{background:#fff;border:1px solid var(--rule);padding:14px 16px;margin:0 0 8px;display:grid;grid-template-columns:110px 1fr auto;gap:4px 16px;align-items:start}
+.card.m{background:var(--sand);border-style:dashed}
+.card .h{font-family:Fraunces,Georgia,serif;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.card b{font-weight:500}
+.card a{color:var(--oxblood)}
+.tag{display:inline-block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:2px 8px;border-radius:99px;background:var(--mint);margin-left:6px;vertical-align:2px}
+.card.m .tag{background:var(--rule)}
+details{background:var(--sand);padding:14px 16px;margin:18px 0}
+summary{cursor:pointer;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.err{color:var(--oxblood)}
+@media (max-width:560px){.card{grid-template-columns:1fr}.card .act{justify-self:start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Agenda de Spau</h1>
+  <p class="muted">Reservas hechas desde la web. Aquí también puedes bloquear horas o apuntar citas que te lleguen por teléfono, WhatsApp o Treatwell, para que no se puedan reservar online.</p>
+
+  <form id="login" class="bar">
+    <label>Contraseña<input type="password" name="pw" autocomplete="current-password" required></label>
+    <button class="btn">Entrar</button>
+    <span class="err" id="loginErr" hidden>Contraseña incorrecta.</span>
+  </form>
+
+  <div id="panel" hidden>
+    <details id="blockBox">
+      <summary>Bloquear horas o apuntar una cita de fuera</summary>
+      <form id="block">
+        <div class="grid">
+          <label>Día<input type="date" name="fecha" required></label>
+          <label>Desde<input type="time" name="desde" step="900" value="09:00" required></label>
+          <label>Hasta<input type="time" name="hasta" step="900" value="21:00" required></label>
+        </div>
+        <div class="grid"><label style="grid-column:1/-1">Nota (p. ej. «María, Kobido, Treatwell» o «Cerrado»)<input name="nota" maxlength="300"></label></div>
+        <div class="bar"><button class="btn">Guardar</button><span id="blockMsg" class="muted"></span></div>
+      </form>
+    </details>
+
+    <div class="bar">
+      <label>Desde<input type="date" id="from"></label>
+      <label>Hasta<input type="date" id="to"></label>
+      <button class="btn line" id="reload">Ver</button>
+      <button class="btn line" id="logout" type="button">Salir</button>
+    </div>
+    <div id="list"></div>
+  </div>
+</div>
+<script>
+const $ = (s) => document.querySelector(s);
+let key = sessionStorage.getItem('spau-admin') || '';
+const api = (method, body, query = '') => fetch('/api/admin' + query, { method, headers: { 'x-admin-key': key, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+const fmt = (d) => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd, 12)).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }); };
+const hhmm = (min) => String(Math.floor(min / 60)).padStart(2, '0') + ':' + String(min % 60).padStart(2, '0');
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function addDays(date, n) { const [y, m, d] = date.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10); }
+
+async function load() {
+  const q = `?desde=${$('#from').value || ''}&hasta=${$('#to').value || ''}`;
+  const r = await api('GET', null, q);
+  if (r.status === 401) { sessionStorage.removeItem('spau-admin'); $('#panel').hidden = true; $('#login').hidden = false; $('#loginErr').hidden = !key; return; }
+  const data = await r.json();
+  $('#login').hidden = true; $('#panel').hidden = false;
+  if (!$('#from').value) { $('#from').value = data.today; $('#to').value = addDays(data.today, 30); }
+  if (!document.querySelector('#block [name=fecha]').value) document.querySelector('#block [name=fecha]').value = data.today;
+  const box = $('#list');
+  box.innerHTML = '';
+  if (!data.items.length) { box.innerHTML = '<p class="muted">No hay citas ni bloqueos en estas fechas.</p>'; return; }
+  let day = '';
+  for (const it of data.items) {
+    if (it.date !== day) { day = it.date; const h = document.createElement('h2'); h.textContent = fmt(day); box.appendChild(h); }
+    const c = document.createElement('div');
+    c.className = 'card ' + it.kind;
+    const tel = (it.telefono || '').replace(/[^\d+]/g, '');
+    const wa = tel.replace(/^\+/, '').replace(/^(\d{9})$/, '34$1');
+    c.innerHTML = it.kind === 'c'
+      ? `<div class="h">${hhmm(it.start)}–${hhmm(it.start + it.dur)}</div>
+         <div><b>${esc(it.nombre)}</b><span class="tag">Web</span><br>${esc(it.servicioNombre)} · ${it.dur} min<br>
+         <a href="tel:${esc(tel)}">${esc(it.telefono)}</a> · <a href="https://wa.me/${esc(wa)}" target="_blank" rel="noopener">WhatsApp</a>${it.email ? ` · <a href="mailto:${esc(it.email)}">${esc(it.email)}</a>` : ''}
+         ${it.notas ? `<br><span class="muted">«${esc(it.notas)}»</span>` : ''}</div>`
+      : `<div class="h">${hhmm(it.start)}–${hhmm(it.start + it.dur)}</div><div><b>${esc(it.nota || 'Bloqueado')}</b><span class="tag">Bloqueo</span></div>`;
+    const act = document.createElement('div');
+    act.className = 'act';
+    const del = document.createElement('button');
+    del.className = 'btn line small';
+    del.textContent = it.kind === 'c' ? 'Anular' : 'Quitar';
+    del.addEventListener('click', async () => {
+      const what = it.kind === 'c' ? `la cita de ${it.nombre} (${fmt(it.date)}, ${hhmm(it.start)})` : `el bloqueo del ${fmt(it.date)} (${hhmm(it.start)})`;
+      if (!confirm(`¿Seguro que quieres borrar ${what}? No se puede deshacer.`)) return;
+      await api('DELETE', { pathname: it.pathname });
+      load();
+    });
+    act.appendChild(del);
+    c.appendChild(act);
+    box.appendChild(c);
+  }
+}
+$('#login').addEventListener('submit', (e) => { e.preventDefault(); key = e.target.pw.value; sessionStorage.setItem('spau-admin', key); load(); });
+$('#logout').addEventListener('click', () => { key = ''; sessionStorage.removeItem('spau-admin'); location.reload(); });
+$('#reload').addEventListener('click', load);
+$('#block').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const body = Object.fromEntries(new FormData(e.target).entries());
+  const r = await api('POST', body);
+  const d = await r.json().catch(() => ({}));
+  $('#blockMsg').textContent = r.ok ? (d.clashes ? `Guardado. Ojo: coincide con ${d.clashes} cita(s) que ya había.` : 'Guardado.') : 'No se ha podido guardar. Revisa las horas.';
+  if (r.ok) { e.target.nota.value = ''; load(); }
+});
+if (key) load();
+</script>
+</body>
+</html>

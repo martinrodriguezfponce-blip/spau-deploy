@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reservar cita · Spau Altafulla</title>
+<meta name="description" content="Reserva online tu cita en Spau, spa capilar y masajes en Altafulla. Elige el ritual, el día y la hora.">
+<meta name="theme-color" content="#F7F2EB">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,100,1;1,9..144,300..800,100,1&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{
+  --linen:#F7F2EB;--sand:#EDE3D6;--ink:#2B1B17;--oxblood:#8E2229;--clay:#6B2A20;--mint:#AFCDA4;
+  --muted:#76635A;--rule:#D9CBBB;--on-ink:#F2E9DE;
+  --ff-display:"Fraunces","Iowan Old Style",Georgia,serif;
+  --ff-body:"Jost","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+[hidden]{display:none!important}
+body{background:var(--linen);color:var(--ink);font-family:var(--ff-body);font-size:1.0625rem;font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100svh}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{width:min(100% - 40px,920px);margin-inline:auto}
+
+.top{border-bottom:1px solid var(--rule);background:var(--linen);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--oxblood)}
+.logo img{height:40px;width:auto;display:block}
+.logo span{font-size:.8125rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.langs{display:flex;gap:2px}
+.langs button{background:none;border:0;padding:6px 8px;font-size:.8125rem;letter-spacing:.16em;cursor:pointer;color:var(--muted)}
+.langs button[aria-current="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+
+h1{font-family:var(--ff-display);font-weight:400;font-variation-settings:"SOFT" 100,"WONK" 0;font-size:clamp(2.3rem,6vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:clamp(32px,6vw,64px) 0 10px}
+h1 em{color:var(--oxblood)}
+.intro{color:var(--muted);margin:0 0 clamp(28px,5vw,48px);max-width:56ch}
+
+.steps{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 28px;font-size:.8125rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.steps li{flex:1;border-top:2px solid var(--rule);padding-top:10px}
+.steps li.on{border-color:var(--oxblood);color:var(--ink)}
+.steps li.done{border-color:var(--ink)}
+
+h2{font-family:var(--ff-display);font-weight:400;font-size:clamp(1.5rem,3vw,2rem);margin:0 0 18px}
+.cat{margin:0 0 30px}
+.cat h3{font-size:.8125rem;letter-spacing:.24em;text-transform:uppercase;font-weight:400;color:var(--oxblood);margin:0 0 6px}
+.svc{display:grid;grid-template-columns:1fr auto;gap:2px 16px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);padding:16px 4px;cursor:pointer;transition:background .3s var(--ease)}
+.svc:hover,.svc:focus-visible{background:var(--sand);outline:none}
+.svc b{font-family:var(--ff-display);font-weight:500;font-size:1.15rem}
+.svc small{color:var(--muted);font-size:.9rem}
+.svc .p{grid-row:1/3;grid-column:2;align-self:center;font-family:var(--ff-display);font-weight:600;color:var(--oxblood);white-space:nowrap}
+
+.chosen{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;background:var(--sand);padding:16px 20px;margin:0 0 28px}
+.chosen b{font-family:var(--ff-display);font-weight:500;font-size:1.1rem}
+.chosen .muted{color:var(--muted)}
+.link{background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px;color:var(--oxblood);font-size:.95rem}
+
+.cal-head,.cal{max-width:480px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px}
+.cal-head strong{font-family:var(--ff-display);font-weight:500;font-size:1.25rem}
+.cal-nav{display:flex;gap:6px}
+.cal-nav button{width:40px;height:40px;border:1px solid var(--rule);background:none;cursor:pointer;border-radius:50%}
+.cal-nav button:disabled{opacity:.3;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:0 0 30px}
+.cal .dow{text-align:center;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:4px}
+.day{aspect-ratio:1;min-height:40px;max-height:62px;border:1px solid var(--rule);background:#fff8;cursor:pointer;font-variant-numeric:tabular-nums;font-size:1rem;transition:background .2s,color .2s}
+.day:disabled{background:none;border-color:transparent;color:#bfb2a6;cursor:default}
+.day:not(:disabled):hover{border-color:var(--ink)}
+.day[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.day.today{font-weight:500;text-decoration:underline;text-underline-offset:4px}
+
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:8px;margin:0 0 30px}
+.slot{min-height:46px;border:1px solid var(--ink);background:none;cursor:pointer;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.slot:hover{background:var(--sand)}
+.slot[aria-pressed="true"]{background:var(--oxblood);border-color:var(--oxblood);color:#fff}
+.note{color:var(--muted);font-size:.95rem}
+
+form{display:grid;gap:18px;max-width:560px}
+label{display:grid;gap:6px;font-size:.8125rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+input,textarea{font:inherit;font-size:1.05rem;color:var(--ink);background:#fff;border:1px solid var(--rule);padding:12px 14px;border-radius:0;letter-spacing:0;text-transform:none}
+input:focus,textarea:focus{outline:2px solid var(--oxblood);outline-offset:1px;border-color:transparent}
+textarea{min-height:90px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.legal{font-size:.85rem;color:var(--muted);text-transform:none;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;font-size:.8125rem;letter-spacing:.22em;text-transform:uppercase;font-weight:400;text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:var(--on-ink);cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:var(--oxblood);border-color:var(--oxblood)}
+.btn:disabled{opacity:.5;cursor:wait}
+.btn.line{background:none;color:var(--ink)}
+.btn.line:hover{background:var(--sand)}
+.err{color:var(--oxblood);font-weight:400;margin:0}
+
+.done{text-align:left;max-width:620px}
+.done .ok{width:64px;height:64px;border-radius:50%;background:var(--mint);display:grid;place-items:center;margin:0 0 20px}
+.done dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:18px 0 26px;padding:18px 20px;background:var(--sand)}
+.done dt{font-size:.8125rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);align-self:center}
+.done dd{margin:0;font-family:var(--ff-display);font-size:1.1rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+
+.foot{margin-top:clamp(50px,8vw,90px);border-top:1px solid var(--rule);padding-block:24px 40px;color:var(--muted);font-size:.9rem}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+.spin{display:inline-block;width:18px;height:18px;border:2px solid var(--rule);border-top-color:var(--oxblood);border-radius:50%;animation:spin 1s linear infinite;vertical-align:-3px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:560px){.logo span{display:none}.steps{font-size:.68rem;letter-spacing:.12em}.cal{gap:4px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo js-home" href="/"><img src="/favicon.svg" alt="Spau" width="33" height="40"><span>Altafulla</span></a>
+    <nav class="langs" aria-label="Idioma">
+      <button type="button" data-lang="es">ES</button><button type="button" data-lang="ca">CA</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="fr">FR</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <h1 data-t="title"></h1>
+  <p class="intro" data-t="intro"></p>
+
+  <ol class="steps" aria-hidden="true"><li data-s="1" data-t="s1"></li><li data-s="2" data-t="s2"></li><li data-s="3" data-t="s3"></li></ol>
+
+  <section id="step1">
+    <h2 data-t="pick"></h2>
+    <div id="services"><p class="note"><span class="spin"></span></p></div>
+  </section>
+
+  <section id="step2" hidden>
+    <div class="chosen"><div><b class="js-svc-name"></b> <span class="muted js-svc-meta"></span></div><button class="link" type="button" data-go="1" data-t="change"></button></div>
+    <h2 data-t="when"></h2>
+    <div class="cal-head"><strong id="month"></strong><div class="cal-nav"><button type="button" id="prev" aria-label="‹">‹</button><button type="button" id="next" aria-label="›">›</button></div></div>
+    <div class="cal" id="cal"></div>
+    <div id="slotsBox" hidden>
+      <h2 id="slotsTitle"></h2>
+      <div class="slots" id="slots"></div>
+    </div>
+  </section>
+
+  <section id="step3" hidden>
+    <div class="chosen"><div><b class="js-svc-name"></b><br><span class="js-when"></span></div><button class="link" type="button" data-go="2" data-t="change"></button></div>
+    <h2 data-t="details"></h2>
+    <form id="form" novalidate>
+      <label><span data-t="name"></span><input name="nombre" autocomplete="name" required maxlength="80"></label>
+      <label><span data-t="phone"></span><input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30"></label>
+      <label><span data-t="email"></span><input name="email" type="email" autocomplete="email" maxlength="120"></label>
+      <label><span data-t="notes"></span><textarea name="notas" maxlength="500"></textarea></label>
+      <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+      <p class="legal" data-t="legal"></p>
+      <p class="err" id="formErr" role="alert" hidden></p>
+      <div><button class="btn" type="submit" id="submit" data-t="confirm"></button></div>
+    </form>
+  </section>
+
+  <section id="step4" class="done" hidden>
+    <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2B1B17" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2 data-t="thanks"></h2>
+    <p data-t="thanksText"></p>
+    <dl id="summary"></dl>
+    <div class="actions">
+      <a class="btn" id="ics" download="spau-cita.ics" data-t="addCal"></a>
+      <a class="btn line" id="waDone" target="_blank" rel="noopener" data-t="waMsg"></a>
+    </div>
+    <p class="note"><span data-t="cancelInfo"></span> <a id="cancelLink" href="#"></a></p>
+  </section>
+
+  <section id="cancelBox" hidden>
+    <h2 data-t="cancelTitle"></h2>
+    <p id="cancelText"></p>
+    <div class="actions"><button class="btn" type="button" id="cancelBtn" data-t="cancelBtn"></button><a class="btn line js-home" href="/" data-t="back"></a></div>
+    <p class="err" id="cancelErr" role="alert" hidden></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Spau · Carrer de l'Hostal 5, Altafulla</span>
+    <span><a class="js-wa" target="_blank" rel="noopener" data-t="waHelp"></a></span>
+  </div>
+</footer>
+
+<script>
+const I18N = {
+  es: { title: 'Reserva tu <em>momento</em>', intro: 'Elige el ritual, el día y la hora. Recibirás la confirmación al momento.',
+    s1: 'Ritual', s2: 'Día y hora', s3: 'Tus datos', pick: '¿Qué te apetece?', change: 'Cambiar', when: 'Elige el día',
+    times: 'Horas libres el', none: 'No quedan horas libres este día. Prueba con otro.', loading: 'Buscando horas…',
+    details: 'Tus datos', name: 'Nombre y apellido', phone: 'Teléfono (WhatsApp)', email: 'Email (opcional)', notes: 'Algo que debamos saber (opcional)',
+    legal: 'Usaremos tus datos solo para gestionar tu cita. Si no puedes venir, anúlala con el enlace que verás al reservar o escríbenos.',
+    confirm: 'Confirmar reserva', sending: 'Reservando…', thanks: '¡Reserva confirmada!',
+    thanksText: 'Te esperamos en Spau. Guarda esta página o añade la cita a tu calendario.',
+    addCal: 'Añadir al calendario', waMsg: 'Avisar por WhatsApp', cancelInfo: 'Si no puedes venir:', cancelLinkText: 'anular la cita',
+    service: 'Ritual', date: 'Día', hour: 'Hora', who: 'A nombre de', min: 'min',
+    errContact: 'Revisa el nombre y el teléfono.', errEmail: 'El email no parece correcto.', errTaken: 'Vaya, alguien acaba de coger esa hora. Elige otra, por favor.',
+    errGeneric: 'No hemos podido guardar la reserva. Inténtalo de nuevo o escríbenos por WhatsApp.',
+    waHelp: '¿Dudas? Escríbenos por WhatsApp', waText: 'Hola Paula, acabo de reservar {s} el {d} a las {h} a nombre de {n}.',
+    cancelTitle: 'Anular cita', cancelQ: '¿Seguro que quieres anular tu cita del {d}?', cancelBtn: 'Sí, anular', back: 'Volver a la web',
+    cancelled: 'Tu cita está anulada. Gracias por avisar.', cancelErr: 'No encontramos esta cita. Puede que ya esté anulada.' },
+  ca: { title: 'Reserva el teu <em>moment</em>', intro: "Tria el ritual, el dia i l'hora. Rebràs la confirmació a l'instant.",
+    s1: 'Ritual', s2: 'Dia i hora', s3: 'Les teves dades', pick: 'Què et ve de gust?', change: 'Canviar', when: 'Tria el dia',
+    times: 'Hores lliures el', none: 'No queden hores lliures aquest dia. Prova un altre dia.', loading: 'Buscant hores…',
+    details: 'Les teves dades', name: 'Nom i cognom', phone: 'Telèfon (WhatsApp)', email: 'Email (opcional)', notes: "Alguna cosa que hàgim de saber (opcional)",
+    legal: "Farem servir les teves dades només per gestionar la cita. Si no pots venir, anul·la-la amb l'enllaç que veuràs en reservar o escriu-nos.",
+    confirm: 'Confirmar reserva', sending: 'Reservant…', thanks: 'Reserva confirmada!',
+    thanksText: "T'esperem a Spau. Desa aquesta pàgina o afegeix la cita al teu calendari.",
+    addCal: 'Afegir al calendari', waMsg: 'Avisar per WhatsApp', cancelInfo: 'Si no pots venir:', cancelLinkText: 'anul·lar la cita',
+    service: 'Ritual', date: 'Dia', hour: 'Hora', who: 'A nom de', min: 'min',
+    errContact: 'Revisa el nom i el telèfon.', errEmail: "L'email no sembla correcte.", errTaken: "Vaja, algú acaba d'agafar aquesta hora. Tria'n una altra, si us plau.",
+    errGeneric: "No hem pogut desar la reserva. Torna-ho a provar o escriu-nos per WhatsApp.",
+    waHelp: 'Dubtes? Escriu-nos per WhatsApp', waText: 'Hola Paula, acabo de reservar {s} el {d} a les {h} a nom de {n}.',
+    cancelTitle: 'Anul·lar cita', cancelQ: 'Segur que vols anul·lar la cita del {d}?', cancelBtn: 'Sí, anul·lar', back: 'Tornar al web',
+    cancelled: 'La teva cita està anul·lada. Gràcies per avisar.', cancelErr: 'No trobem aquesta cita. Potser ja està anul·lada.' },
+  en: { title: 'Book your <em>moment</em>', intro: "Choose the ritual, the day and the time. You'll get your confirmation straight away.",
+    s1: 'Ritual', s2: 'Date & time', s3: 'Your details', pick: 'What would you like?', change: 'Change', when: 'Choose a day',
+    times: 'Free times on', none: 'No free times left on this day. Please try another.', loading: 'Looking for times…',
+    details: 'Your details', name: 'Full name', phone: 'Phone (WhatsApp)', email: 'Email (optional)', notes: 'Anything we should know (optional)',
+    legal: "We'll only use your details to manage your appointment. If you can't come, cancel it with the link shown after booking or message us.",
+    confirm: 'Confirm booking', sending: 'Booking…', thanks: 'Booking confirmed!',
+    thanksText: 'We look forward to seeing you at Spau. Keep this page or add the appointment to your calendar.',
+    addCal: 'Add to calendar', waMsg: 'Let us know on WhatsApp', cancelInfo: "If you can't come:", cancelLinkText: 'cancel the appointment',
+    service: 'Ritual', date: 'Date', hour: 'Time', who: 'Name', min: 'min',
+    errContact: 'Please check your name and phone number.', errEmail: "That email doesn't look right.", errTaken: 'Someone has just taken that time. Please choose another one.',
+    errGeneric: "We couldn't save your booking. Please try again or message us on WhatsApp.",
+    waHelp: 'Questions? Message us on WhatsApp', waText: 'Hi Paula, I have just booked {s} on {d} at {h}, name: {n}.',
+    cancelTitle: 'Cancel appointment', cancelQ: 'Do you want to cancel your appointment on {d}?', cancelBtn: 'Yes, cancel', back: 'Back to the website',
+    cancelled: 'Your appointment has been cancelled. Thank you for letting us know.', cancelErr: "We couldn't find this appointment. It may already be cancelled." },
+  fr: { title: 'Réservez votre <em>moment</em>', intro: "Choisissez le rituel, le jour et l'heure. Vous recevrez la confirmation immédiatement.",
+    s1: 'Rituel', s2: 'Jour et heure', s3: 'Vos coordonnées', pick: 'Que désirez-vous ?', change: 'Modifier', when: 'Choisissez le jour',
+    times: 'Heures libres le', none: "Plus d'heures libres ce jour-là. Essayez un autre jour.", loading: 'Recherche des heures…',
+    details: 'Vos coordonnées', name: 'Nom et prénom', phone: 'Téléphone (WhatsApp)', email: 'E-mail (facultatif)', notes: 'Une information utile pour nous (facultatif)',
+    legal: "Vos données servent uniquement à gérer votre rendez-vous. Si vous ne pouvez pas venir, annulez-le avec le lien affiché après la réservation ou écrivez-nous.",
+    confirm: 'Confirmer la réservation', sending: 'Réservation…', thanks: 'Réservation confirmée !',
+    thanksText: 'Nous vous attendons chez Spau. Gardez cette page ou ajoutez le rendez-vous à votre agenda.',
+    addCal: "Ajouter à l'agenda", waMsg: 'Prévenir par WhatsApp', cancelInfo: 'Si vous ne pouvez pas venir :', cancelLinkText: 'annuler le rendez-vous',
+    service: 'Rituel', date: 'Jour', hour: 'Heure', who: 'Au nom de', min: 'min',
+    errContact: 'Vérifiez le nom et le téléphone.', errEmail: "L'e-mail ne semble pas correct.", errTaken: "Quelqu'un vient de prendre cette heure. Choisissez-en une autre, s'il vous plaît.",
+    errGeneric: "Nous n'avons pas pu enregistrer la réservation. Réessayez ou écrivez-nous sur WhatsApp.",
+    waHelp: 'Des questions ? Écrivez-nous sur WhatsApp', waText: "Bonjour Paula, je viens de réserver {s} le {d} à {h} au nom de {n}.",
+    cancelTitle: 'Annuler le rendez-vous', cancelQ: 'Voulez-vous annuler votre rendez-vous du {d} ?', cancelBtn: 'Oui, annuler', back: 'Retour au site',
+    cancelled: 'Votre rendez-vous est annulé. Merci de nous avoir prévenus.', cancelErr: 'Rendez-vous introuvable. Il est peut-être déjà annulé.' },
+};
+const LANGS = ['es', 'ca', 'en', 'fr'];
+const LI = { es: 0, ca: 1, en: 2, fr: 3 };
+const HOME = { es: '/', ca: '/ca', en: '/en', fr: '/fr' };
+const LOCALE = { es: 'es-ES', ca: 'ca-ES', en: 'en-GB', fr: 'fr-FR' };
+const qs = new URLSearchParams(location.search);
+let lang = qs.get('lang');
+if (!LANGS.includes(lang)) lang = localStorage.getItem('spau-lang');
+if (!LANGS.includes(lang)) lang = (navigator.language || 'es').slice(0, 2);
+if (!LANGS.includes(lang)) lang = 'es';
+
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const t = (k, vars) => (I18N[lang][k] || '').replace(/\{(\w)\}/g, (_, v) => (vars || {})[v] ?? '');
+const state = { info: null, svc: null, date: null, time: null, month: null, booking: null };
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  localStorage.setItem('spau-lang', lang);
+  $$('[data-t]').forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  $$('.langs button').forEach((b) => b.setAttribute('aria-current', String(b.dataset.lang === lang)));
+  $$('.js-home').forEach((a) => { a.href = HOME[lang]; });
+  $('#cancelLink').textContent = t('cancelLinkText');
+  if (state.info) { renderServices(); renderChosen(); renderCal(); if (state.date) loadSlots(); if (state.booking) renderDone(); }
+  setWa();
+}
+function setWa(text) {
+  const num = state.info ? state.info.whatsapp : '34622577871';
+  $$('.js-wa').forEach((a) => { a.href = 'https://wa.me/' + num; });
+  if (text) $('#waDone').href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(text);
+}
+$$('.langs button').forEach((b) => b.addEventListener('click', () => { lang = b.dataset.lang; applyLang(); }));
+
+function go(step) {
+  [1, 2, 3, 4].forEach((n) => { $('#step' + n).hidden = n !== step; });
+  $$('.steps li').forEach((li) => { const s = +li.dataset.s; li.className = s === step ? 'on' : s < step ? 'done' : ''; });
+  $('.steps').hidden = step === 4;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+$$('[data-go]').forEach((b) => b.addEventListener('click', () => go(+b.dataset.go)));
+
+const priceOf = (s) => (Array.isArray(s.price) ? s.price[LI[lang]] : s.price);
+const nameOf = (s) => s.name[LI[lang]];
+const fmtDate = (d, opts = { weekday: 'long', day: 'numeric', month: 'long' }) => {
+  const [y, m, dd] = d.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, dd, 12)).toLocaleDateString(LOCALE[lang], { ...opts, timeZone: 'UTC' });
+};
+
+function renderServices() {
+  const box = $('#services');
+  box.innerHTML = '';
+  for (const [cat, names] of Object.entries(state.info.categories)) {
+    const list = state.info.services.filter((s) => s.cat === cat);
+    if (!list.length) continue;
+    const sec = document.createElement('div');
+    sec.className = 'cat';
+    sec.innerHTML = `<h3>${names[LI[lang]]}</h3>`;
+    for (const s of list) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'svc';
+      b.innerHTML = `<b></b><span class="p"></span><small>${s.min} ${t('min')}</small>`;
+      b.querySelector('b').textContent = nameOf(s);
+      b.querySelector('.p').textContent = priceOf(s);
+      b.addEventListener('click', () => pickService(s));
+      sec.appendChild(b);
+    }
+    box.appendChild(sec);
+  }
+}
+function pickService(s) {
+  state.svc = s; state.time = null;
+  renderChosen(); renderCal(); go(2);
+  if (state.date) loadSlots();
+}
+function renderChosen() {
+  if (!state.svc) return;
+  $$('.js-svc-name').forEach((el) => { el.textContent = nameOf(state.svc); });
+  $$('.js-svc-meta').forEach((el) => { el.textContent = `· ${state.svc.min} ${t('min')} · ${priceOf(state.svc)}`; });
+  if (state.date && state.time) $$('.js-when').forEach((el) => { el.textContent = `${fmtDate(state.date)} · ${state.time}`; });
+}
+
+const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+function addDays(date, n) { const [y, m, d] = date.split('-').map(Number); const x = new Date(Date.UTC(y, m - 1, d + n)); return iso(x.getUTCFullYear(), x.getUTCMonth() + 1, x.getUTCDate()); }
+function renderCal() {
+  const info = state.info;
+  const today = info.today;
+  const last = addDays(today, info.maxDaysAhead);
+  if (!state.month) state.month = today.slice(0, 7);
+  const [y, m] = state.month.split('-').map(Number);
+  const ml = new Date(Date.UTC(y, m - 1, 1, 12)).toLocaleDateString(LOCALE[lang], { month: 'long', timeZone: 'UTC' });
+  $('#month').textContent = ml.charAt(0).toUpperCase() + ml.slice(1) + ' ' + y;
+  $('#prev').disabled = state.month <= today.slice(0, 7);
+  $('#next').disabled = state.month >= last.slice(0, 7);
+  const cal = $('#cal');
+  cal.innerHTML = '';
+  for (let i = 0; i < 7; i++) {
+    const d = document.createElement('div');
+    d.className = 'dow';
+    d.textContent = new Date(Date.UTC(2024, 0, 1 + i, 12)).toLocaleDateString(LOCALE[lang], { weekday: 'short', timeZone: 'UTC' }).replace('.', '');
+    cal.appendChild(d);
+  }
+  const first = (new Date(Date.UTC(y, m - 1, 1)).getUTCDay() + 6) % 7;
+  for (let i = 0; i < first; i++) cal.appendChild(document.createElement('span'));
+  const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  for (let d = 1; d <= days; d++) {
+    const date = iso(y, m, d);
+    const wd = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'day' + (date === today ? ' today' : '');
+    b.textContent = d;
+    b.setAttribute('aria-label', fmtDate(date));
+    b.setAttribute('aria-pressed', String(date === state.date));
+    b.disabled = date < today || date > last || info.closedWeekdays.includes(wd) || info.closedDates.includes(date);
+    b.addEventListener('click', () => { state.date = date; state.time = null; renderCal(); loadSlots(); });
+    cal.appendChild(b);
+  }
+}
+$('#prev').addEventListener('click', () => { const [y, m] = state.month.split('-').map(Number); state.month = iso(m === 1 ? y - 1 : y, m === 1 ? 12 : m - 1, 1).slice(0, 7); renderCal(); });
+$('#next').addEventListener('click', () => { const [y, m] = state.month.split('-').map(Number); state.month = iso(m === 12 ? y + 1 : y, m === 12 ? 1 : m + 1, 1).slice(0, 7); renderCal(); });
+
+let slotReq = 0;
+async function loadSlots() {
+  const box = $('#slots');
+  $('#slotsBox').hidden = false;
+  $('#slotsTitle').textContent = `${t('times')} ${fmtDate(state.date)}`;
+  box.innerHTML = `<p class="note"><span class="spin"></span> ${t('loading')}</p>`;
+  const req = ++slotReq;
+  try {
+    const r = await fetch(`/api/disponibilidad?fecha=${state.date}&servicio=${encodeURIComponent(state.svc.id)}`);
+    const data = await r.json();
+    if (req !== slotReq) return;
+    box.innerHTML = '';
+    if (!data.slots || !data.slots.length) { box.innerHTML = `<p class="note">${t('none')}</p>`; return; }
+    for (const h of data.slots) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'slot'; b.textContent = h;
+      b.setAttribute('aria-pressed', String(h === state.time));
+      b.addEventListener('click', () => { state.time = h; renderChosen(); go(3); $('#form [name=nombre]').focus({ preventScroll: true }); });
+      box.appendChild(b);
+    }
+  } catch { if (req === slotReq) box.innerHTML = `<p class="err">${t('errGeneric')}</p>`; }
+  if (window.innerWidth < 700) $('#slotsBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+$('#form').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const f = new FormData(ev.target);
+  const body = Object.fromEntries(f.entries());
+  const err = $('#formErr');
+  err.hidden = true;
+  if (body.nombre.trim().length < 2 || body.telefono.replace(/\D/g, '').length < 9) { err.textContent = t('errContact'); err.hidden = false; return; }
+  const btn = $('#submit');
+  btn.disabled = true; btn.textContent = t('sending');
+  try {
+    const r = await fetch('/api/reservas', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...body, servicio: state.svc.id, fecha: state.date, hora: state.time, lang }) });
+    const data = await r.json().catch(() => ({}));
+    if (r.ok && data.ok) {
+      state.booking = { ...data, nombre: body.nombre.trim() };
+      localStorage.setItem('spau-last-booking', JSON.stringify({ ...state.booking, svc: state.svc.id }));
+      renderDone(); go(4);
+    } else if (r.status === 409) {
+      err.textContent = t('errTaken'); err.hidden = false; state.time = null; setTimeout(() => { go(2); loadSlots(); }, 1800);
+    } else {
+      err.textContent = t(data.error === 'contact' ? 'errContact' : data.error === 'email' ? 'errEmail' : 'errGeneric'); err.hidden = false;
+    }
+  } catch { err.textContent = t('errGeneric'); err.hidden = false; }
+  btn.disabled = false; btn.textContent = t('confirm');
+});
+
+function renderDone() {
+  const b = state.booking;
+  const s = state.svc;
+  const rows = [[t('service'), nameOf(s)], [t('date'), fmtDate(b.fecha)], [t('hour'), `${b.hora} – ${b.fin}`], [t('who'), b.nombre]];
+  $('#summary').innerHTML = '';
+  for (const [k, v] of rows) { const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; $('#summary').append(dt, dd); }
+  setWa(t('waText', { s: nameOf(s), d: fmtDate(b.fecha), h: b.hora, n: b.nombre }));
+  const cancelUrl = `${location.origin}/reservar?lang=${lang}&anular=${b.fecha}.${b.id}.${b.token}`;
+  $('#cancelLink').href = cancelUrl;
+  const stamp = (d, h) => d.replace(/-/g, '') + 'T' + h.replace(':', '') + '00';
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Spau Altafulla//Reservas//ES', 'BEGIN:VEVENT',
+    `UID:${b.id}@spau-altafulla`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+    `DTSTART;TZID=Europe/Madrid:${stamp(b.fecha, b.hora)}`, `DTEND;TZID=Europe/Madrid:${stamp(b.fecha, b.fin)}`,
+    `SUMMARY:Spau · ${nameOf(s)}`, "LOCATION:Spau\\, Carrer de l'Hostal 5\\, 43893 Altafulla", `DESCRIPTION:${t('cancelInfo')} ${cancelUrl}`,
+    'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  $('#ics').href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+}
+
+async function cancelFlow(code) {
+  const [fecha, id, token] = code.split('.');
+  $$('#app > section, .steps').forEach((el) => { el.hidden = true; });
+  $('#cancelBox').hidden = false;
+  $('#cancelText').textContent = t('cancelQ', { d: fecha ? fmtDate(fecha) : '' });
+  $('#cancelBtn').addEventListener('click', async () => {
+    const btn = $('#cancelBtn');
+    btn.disabled = true;
+    try {
+      const r = await fetch('/api/reservas', { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ fecha, id, token }) });
+      if (r.ok) { $('#cancelText').textContent = t('cancelled'); btn.hidden = true; }
+      else { $('#cancelErr').textContent = t('cancelErr'); $('#cancelErr').hidden = false; }
+    } catch { $('#cancelErr').textContent = t('errGeneric'); $('#cancelErr').hidden = false; }
+    btn.disabled = false;
+  });
+}
+
+(async function init() {
+  applyLang();
+  if (qs.get('anular')) { cancelFlow(qs.get('anular')); return; }
+  go(1);
+  try {
+    const r = await fetch('/api/disponibilidad');
+    state.info = await r.json();
+    setWa();
+    renderServices();
+    const pre = state.info.services.find((s) => s.id === qs.get('servicio'));
+    if (pre) pickService(pre);
+  } catch { $('#services').innerHTML = `<p class="err">${t('errGeneric')}</p>`; }
+})();
+</script>
+</body>
+</html>

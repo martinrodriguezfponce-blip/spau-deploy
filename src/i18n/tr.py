@@ -648,3 +648,7 @@ T.update({
 "Masaje de todo el cuerpo": ("Massatge de tot el cos", "Full-body massage", "Massage du corps entier"),
 })
 T.update({"110&nbsp;€ en total · 55&nbsp;€ por persona": ("110&nbsp;€ en total · 55&nbsp;€ per persona", "€110 in total · €55 per person", "110&nbsp;€ au total · 55&nbsp;€ par personne")})
+T.update({
+"Entrada de Spau en Altafulla, con el cartel del logo y una mesa con tarros de plantas y aceites": ("Entrada de Spau a Altafulla, amb el cartell del logotip i una tauleta amb pots de plantes i olis", "The entrance to Spau in Altafulla, with the logo sign and a table of jars of herbs and oils", "L'entrée de Spau à Altafulla, avec l'enseigne du logo et une table garnie de bocaux de plantes et d'huiles"),
+"Espacio para talleres": ("Espai per a tallers", "A space for workshops", "Un espace pour des ateliers"),
+})
